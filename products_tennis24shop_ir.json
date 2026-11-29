@@ -19122,7 +19122,17 @@
             "7": 0,
             "8": 0,
             "9": 0,
-            "10": 0
+            "10": 0,
+            "11سال": 0,
+            "12سال": 0,
+            "13سال": 0,
+            "6.5": 0,
+            "7.5": 0,
+            "8.5": 0,
+            "9.5": 0,
+            "10.5": 0,
+            "11.5": 0,
+            "12.5": 0
         }
     },
     {
@@ -19133,9 +19143,9 @@
         "our_url": "https://tennis24shop.ir/?p=13797",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=13797",
         "our_price_lir": 5500,
-        "our_stock_status": "outofstock",
+        "our_stock_status": "instock",
         "our_sizes": {
-            "42": 0,
+            "42": 999,
             "36": 0,
             "37": 0,
             "38": 0,
@@ -19154,10 +19164,23 @@
         "url": "https://www.opsarsport.com/urun/asics",
         "our_url": "https://tennis24shop.ir/?p=13835",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=13835",
-        "our_price_lir": 4500,
+        "our_price_lir": 2399,
         "our_stock_status": "outofstock",
         "our_sizes": {
-            "45": 0
+            "45": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 0,
+            "11سال": 0,
+            "12سال": 0,
+            "6.5": 0,
+            "7.5": 0,
+            "8.5": 0,
+            "9.5": 0,
+            "10.5": 0,
+            "11.5": 0
         }
     },
     {
@@ -19170,7 +19193,7 @@
         "our_price_lir": 3300,
         "our_stock_status": "outofstock",
         "our_sizes": {
-            "32.5": 0,
+            "32.5": 999,
             "35": 0,
             "33": 0,
             "36": 0,
@@ -37614,6 +37637,24 @@
             "سال10-8": 0,
             "سال12-10": 0,
             "سال15-14": 99
+        }
+    },
+    {
+        "id": 87143,
+        "title": "کفش تنیس مردانه نایک  Zoom Vapor Pro 3 – سفید",
+        "sku": "FZ2161-102",
+        "url": "https://www.raketci.com/urun/nike-zoom-vapor-pro-3-erkek-tenis-ayakkabisi-beyaz-2/",
+        "our_url": "https://tennis24shop.ir/?p=87143",
+        "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=87143",
+        "our_price_lir": 7799,
+        "our_stock_status": "instock",
+        "our_sizes": {
+            "40": 99,
+            "40.5": 99,
+            "41": 0,
+            "42.5": 99,
+            "44": 99,
+            "45": 99
         }
     }
 ]
