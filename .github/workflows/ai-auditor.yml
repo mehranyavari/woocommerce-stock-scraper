@@ -14,12 +14,12 @@ on:
       products_file:
         description: 'فایل محصولات ووکامرس'
         required: false
-        default: 'products_tennis24shop_com.json'
+        default: 'products_tennis24shop_ir.json'
         type: string
       stock_file:
         description: 'فایل دیتای اسکرپ شده'
         required: false
-        default: 'stock-data_tennis24shop_com.json'
+        default: 'stock-data_tennis24shop_ir.json'
         type: string
       limit:
         description: 'حداکثر تعداد محصولات (خالی بگذارید تا همه بررسی شوند)'
@@ -57,7 +57,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          ARGS="--products=${{ github.event.inputs.products_file || 'products_tennis24shop_com.json' }} --stock=${{ github.event.inputs.stock_file || 'stock-data_tennis24shop_com.json' }} --model=${{ github.event.inputs.model || 'gemini-flash-lite-latest' }}"
+          ARGS="--products=${{ github.event.inputs.products_file || 'products_tennis24shop_ir.json' }} --stock=${{ github.event.inputs.stock_file || 'stock-data_tennis24shop_ir.json' }} --model=${{ github.event.inputs.model || 'gemini-flash-lite-latest' }}"
           
           if [ -n "${{ github.event.inputs.limit }}" ]; then
             ARGS="$ARGS --limit=${{ github.event.inputs.limit }}"

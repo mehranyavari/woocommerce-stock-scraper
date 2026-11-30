@@ -6,7 +6,7 @@ on:
       json_file:
         description: 'نام فایل JSON محصولات'
         required: false
-        default: 'products_tennis24shop_com.json'
+        default: 'products_tennis24shop_ir.json'
         type: string
       mode:
         description: 'حالت اجرا (Mode)'
@@ -79,7 +79,7 @@ jobs:
           else
             JSON_FILE="${{ github.event.inputs.json_file }}"
             if [ -z "$JSON_FILE" ]; then
-              JSON_FILE="products_tennis24shop_com.json"
+              JSON_FILE="products_tennis24shop_ir.json"
             fi
             ARGS="$ARGS --json=$JSON_FILE"
           fi
