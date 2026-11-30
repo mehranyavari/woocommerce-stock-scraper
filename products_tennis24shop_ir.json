@@ -27669,10 +27669,13 @@
         "our_url": "https://tennis24shop.ir/?p=37071",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=37071",
         "our_price_lir": 8500,
-        "our_stock_status": "outofstock",
+        "our_stock_status": "instock",
         "our_sizes": {
-            "44.5": 0
-        }
+            "44.5": 0,
+            "41.5": 99,
+            "42": 99
+        },
+        "secondary_url": "https://www.meritspor.com.tr/asics-court-ff-3-novak-toprak-kort-clay-erkek-tenis-ayakkabisi"
     },
     {
         "id": 37109,
