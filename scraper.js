@@ -2203,7 +2203,24 @@ async function main() {
         connectOptions.customConfig = { executablePath: browserPath };
     }
 
-    const { browser } = await connect(connectOptions);
+    let { browser } = await connect(connectOptions);
+
+    // Watchdog: if the browser/proxy path stalls, every later navigation times out
+    // (seen on 2026-11-30: from 06:40 UTC all requests failed with ERR_TIMED_OUT and
+    // no new CONNECT reached the proxy). Relaunch the browser after a run of
+    // network failures instead of failing the rest of the products.
+    const NET_FAIL_RE = /ERR_TIMED_OUT|ERR_PROXY|ERR_TUNNEL|ERR_CONNECTION|Navigation timeout|ERR_NO_SUPPORTED_PROXIES|Target closed|Session closed|Protocol error/i;
+    const MAX_CONSECUTIVE_NET_FAILS = 9;
+    let consecutiveNetFails = 0;
+    let restarts = 0;
+    async function restartBrowser(reason) {
+        restarts++;
+        console.log(`♻️ Restarting browser (#${restarts}): ${reason}`);
+        try { await browser.close(); } catch (e) {}
+        await new Promise(r => setTimeout(r, 5000));
+        ({ browser } = await connect(connectOptions));
+        consecutiveNetFails = 0;
+    }
 
     for (const file of files) {
         const siteName = file.replace('products_', '').replace('.json', '');
@@ -2253,6 +2270,11 @@ async function main() {
             const chunkPromises = chunk.map(async (product) => {
                 const result = await processProduct(browser, product);
                 const status = applyScrapedProduct(results, product, result);
+                if (status === 'success') {
+                    consecutiveNetFails = 0;
+                } else if (status !== 'skipped' && NET_FAIL_RE.test(String(result && result.error || ''))) {
+                    consecutiveNetFails++;
+                }
 
                 if (status === 'skipped') {
                     console.log(`⏩ Skipped & Removed: ${product.id}`);
@@ -2266,6 +2288,19 @@ async function main() {
             });
 
             await Promise.all(chunkPromises);
+
+            if (consecutiveNetFails >= MAX_CONSECUTIVE_NET_FAILS) {
+                await restartBrowser(`${consecutiveNetFails} network failures in a row`);
+            } else if (i > 0 && i % 300 === 0) {
+                // Periodic restart keeps the browser's socket pool and memory fresh.
+                await restartBrowser('periodic restart');
+            }
+
+            // Checkpoint so a timeout/cancel still leaves fresh data to commit.
+            if (i % 60 === 0) {
+                fs.writeFileSync(outputFile, JSON.stringify(results, null, 2));
+            }
+
             await new Promise(r => setTimeout(r, 2000));
         }
 

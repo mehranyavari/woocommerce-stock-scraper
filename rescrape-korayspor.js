@@ -203,8 +203,8 @@ async function scrapeKoraysporProduct(browser, url) {
 async function main() {
     useProxy = !process.argv.includes('--no-proxy');
 
-    const productsFile = 'products_tennis24shop_com.json';
-    const stockFile = 'stock-data_tennis24shop_com.json';
+    const productsFile = 'products_tennis24shop_ir.json';
+    const stockFile = 'stock-data_tennis24shop_ir.json';
 
     if (!fs.existsSync(productsFile)) {
         console.error(`❌ فایل محصولات (${productsFile}) یافت نشد.`);

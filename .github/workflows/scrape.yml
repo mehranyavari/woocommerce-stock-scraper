@@ -40,8 +40,12 @@ jobs:
       
       - name: Run scraper
         run: node scraper.js
+        # Stop before GitHub's 6h job limit so the results still get committed.
+        timeout-minutes: 320
+        continue-on-error: true
       
       - name: Commit and push results
+        if: always()
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"

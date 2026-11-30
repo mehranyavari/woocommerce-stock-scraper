@@ -8,8 +8,8 @@
  * قیمت عادی (Regular Price) و قیمت با تخفیف (Offer Price) را با احتساب KDV استخراج می‌کند.
  * 
  * نحوه استفاده:
- * 1. اسکرپ از روی فایل products_tennis24shop_com.json:
- *    node raketspor-price-scraper.js --json=products_tennis24shop_com.json
+ * 1. اسکرپ از روی فایل products_tennis24shop_ir.json:
+ *    node raketspor-price-scraper.js --json=products_tennis24shop_ir.json
  * 
  * 2. اسکرپ خودکار تمام فایل‌های محصولات موجود در پروژه (products_*.json و products.json):
  *    node raketspor-price-scraper.js
@@ -421,13 +421,13 @@ async function main() {
         targetItems = await fetchRaketsporSitemapUrls(limit);
     }
 
-    // اگر فایل مشخص نشده بود، ابتدا در products_tennis24shop_com.json و سایر فایل‌های products_*.json جستجو کن
+    // اگر فایل مشخص نشده بود، ابتدا در products_tennis24shop_ir.json و سایر فایل‌های products_*.json جستجو کن
     if (!customJsonSpecified && !isSitemap && targetItems.length === 0) {
         const candidateFiles = [];
         
-        // اولویت اول: products_tennis24shop_com.json
-        if (fs.existsSync('products_tennis24shop_com.json')) {
-            candidateFiles.push('products_tennis24shop_com.json');
+        // اولویت اول: products_tennis24shop_ir.json
+        if (fs.existsSync('products_tennis24shop_ir.json')) {
+            candidateFiles.push('products_tennis24shop_ir.json');
         }
 
         // سایر فایل‌های products_*.json و products.json

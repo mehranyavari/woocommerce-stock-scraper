@@ -1078,8 +1078,8 @@ function generateHtmlDashboard(auditResults, executiveSummary, outputFile) {
 async function main() {
     const args = process.argv.slice(2);
 
-    let productsFile = 'products_tennis24shop_com.json';
-    let stockFile = 'stock-data_tennis24shop_com.json';
+    let productsFile = 'products_tennis24shop_ir.json';
+    let stockFile = 'stock-data_tennis24shop_ir.json';
     let modelName = CONFIG.default_model;
     let limit = Infinity; // پیش‌فرض: بررسی تمام محصولات
     let runAI = true;
