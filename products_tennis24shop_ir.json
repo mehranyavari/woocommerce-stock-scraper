@@ -326,14 +326,14 @@
         "our_url": "https://tennis24shop.ir/?p=2239",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=2239",
         "our_price_lir": 2090,
-        "our_stock_status": "instock",
+        "our_stock_status": "outofstock",
         "our_sizes": {
-            "36": 5,
-            "37": 5,
-            "38": 5,
-            "39": 5,
-            "40": 5,
-            "41": 5
+            "36": 0,
+            "37": 0,
+            "38": 0,
+            "39": 0,
+            "40": 0,
+            "41": 0
         }
     },
     {
@@ -10582,7 +10582,7 @@
         "our_price_lir": 230,
         "our_stock_status": "instock",
         "our_sizes": {
-            "35/38": 0,
+            "35/38": 5,
             "39/42": 5,
             "43/46": 5
         }
@@ -11090,11 +11090,11 @@
         "our_url": "https://tennis24shop.ir/?p=65380",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=65380",
         "our_price_lir": 230,
-        "our_stock_status": "outofstock",
+        "our_stock_status": "instock",
         "our_sizes": {
-            "39/42": 0,
-            "43/46": 0,
-            "35/38": 0
+            "39/42": 5,
+            "43/46": 5,
+            "35/38": 5
         }
     },
     {
@@ -13470,7 +13470,7 @@
             "30": 5,
             "31": 5,
             "32": 0,
-            "33": 5,
+            "33": 0,
             "34": 0,
             "35": 0,
             "36": 5,
@@ -17187,7 +17187,9 @@
             "45.5": 999,
             "40": 0,
             "47": 999,
-            "38.5": 0
+            "38.5": 0,
+            "46": 0,
+            "40.5": 0
         }
     },
     {
@@ -17264,7 +17266,7 @@
             "45.5": 999,
             "44.5": 0,
             "44": 999,
-            "42.5": 999,
+            "42.5": 0,
             "42": 0,
             "39": 0,
             "40": 0,
@@ -17882,7 +17884,13 @@
         "our_stock_status": "instock",
         "our_sizes": {
             "42": 999,
-            "46": 999
+            "46": 999,
+            "43": 0,
+            "44": 0,
+            "45": 0,
+            "42.5": 0,
+            "44.5": 0,
+            "45.5": 0
         }
     },
     {
@@ -19279,7 +19287,10 @@
             "44.5": 999,
             "45": 999,
             "45.5": 999,
-            "46": 0
+            "46": 0,
+            "40": 0,
+            "42": 0,
+            "47": 0
         }
     },
     {
@@ -19358,8 +19369,11 @@
             "45": 999,
             "45.5": 999,
             "42": 0,
-            "39": 0,
-            "38.5": 999
+            "39": 999,
+            "38.5": 999,
+            "40": 0,
+            "46": 0,
+            "47": 0
         },
         "secondary_url": "https://www.opsarsport.com/urun/nikecourt-air-zoom-vapor-pro-2-sert-kort-erkek-tenis-ayakkabisi"
     },
@@ -19527,7 +19541,7 @@
             "44.5": 999,
             "45.5": 0,
             "۳۶": 999,
-            "38": 999,
+            "38": 0,
             "36.5": 999,
             "37.5": 999
         },
@@ -21302,7 +21316,7 @@
         "our_url": "https://tennis24shop.ir/?p=21617",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=21617",
         "our_price_lir": 3000,
-        "our_stock_status": "instock",
+        "our_stock_status": "outofstock",
         "our_sizes": {
             "37": 0,
             "37.5": 0,
@@ -21311,7 +21325,7 @@
             "39.5": 0,
             "40": 0,
             "40.5": 0,
-            "41.5": 999
+            "41.5": 0
         }
     },
     {
@@ -32984,16 +32998,16 @@
         "our_url": "https://tennis24shop.ir/?p=73564",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=73564",
         "our_price_lir": 2090,
-        "our_stock_status": "instock",
+        "our_stock_status": "outofstock",
         "our_sizes": {
-            "چند رنگ": 5,
-            "40": 5,
-            "41": 5,
-            "42": 5,
-            "43": 5,
-            "44": 5,
-            "45": 5,
-            "46": 5
+            "چند رنگ": 0,
+            "40": 0,
+            "41": 0,
+            "42": 0,
+            "43": 0,
+            "44": 0,
+            "45": 0,
+            "46": 0
         }
     },
     {
@@ -35658,7 +35672,7 @@
         "our_stock_status": "instock",
         "our_sizes": {
             "سبز": 5,
-            "XS": 0,
+            "XS": 5,
             "S": 0,
             "M": 0,
             "L": 5,
