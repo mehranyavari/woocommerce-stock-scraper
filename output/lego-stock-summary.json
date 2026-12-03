@@ -333,7 +333,7 @@
     "name": "10295 LEGO Creator Expert Porsche 911",
     "price": 10499,
     "in_stock": true,
-    "quantity": 2
+    "quantity": 1
   },
   "5020": {
     "id": "5020",
@@ -368,7 +368,7 @@
     "name": "854124 LEGO Star Wars™ Mandalorian™ Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 2
   },
   "5056": {
     "id": "5056",
@@ -928,7 +928,7 @@
     "name": "10353 LEGO® Icons Williams Racing FW14B ve Nigel Mansell",
     "price": 4799,
     "in_stock": true,
-    "quantity": 4
+    "quantity": 3
   },
   "10354": {
     "id": "10354",
@@ -1068,7 +1068,7 @@
     "name": "10375 LEGO® Icons Ejderhanı Nasıl Eğitirsin: Dişsiz",
     "price": 4299,
     "in_stock": true,
-    "quantity": 2
+    "quantity": 1
   },
   "10391": {
     "id": "10391",
@@ -2062,7 +2062,7 @@
     "name": "11209 LEGO® Disney Junior Marvel Ultron Iron Man’e Karşı",
     "price": 1159,
     "in_stock": true,
-    "quantity": 11
+    "quantity": 10
   },
   "11211": {
     "id": "11211",
@@ -2103,8 +2103,8 @@
     "id": "11217",
     "name": "11217 LEGO® Bluey Parçalarla İnşa Edilen Bluey Ailesi",
     "price": 4199,
-    "in_stock": true,
-    "quantity": 18
+    "in_stock": false,
+    "quantity": 0
   },
   "11221": {
     "id": "11221",
@@ -2531,7 +2531,7 @@
     "name": "21270 LEGO® Minecraft Mooshroom Evi",
     "price": 2999,
     "in_stock": true,
-    "quantity": 5
+    "quantity": 4
   },
   "21271": {
     "id": "21271",
@@ -2565,8 +2565,8 @@
     "id": "21275",
     "name": "21275 LEGO® Minecraft® TNT Büyük Orman Evi",
     "price": 1799,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "21276": {
     "id": "21276",
@@ -3252,7 +3252,7 @@
     "name": "30687 LEGO® Bluey Bluey Çay Partisi",
     "price": 299,
     "in_stock": true,
-    "quantity": 23
+    "quantity": 22
   },
   "30688": {
     "id": "30688",
@@ -3420,7 +3420,7 @@
     "name": "30713 LEGO® Bluey Bingo ile Şık Restoran",
     "price": 299,
     "in_stock": true,
-    "quantity": 28
+    "quantity": 27
   },
   "30714": {
     "id": "30714",
@@ -3644,7 +3644,7 @@
     "name": "31140 LEGO® Creator Sihirli Tek Boynuzlu At",
     "price": 579,
     "in_stock": true,
-    "quantity": 6
+    "quantity": 5
   },
   "31142": {
     "id": "31142",
@@ -4316,7 +4316,7 @@
     "name": "40674 LEGO® Disney Classic Stiç",
     "price": 939,
     "in_stock": true,
-    "quantity": 21
+    "quantity": 20
   },
   "40675": {
     "id": "40675",
@@ -4631,7 +4631,7 @@
     "name": "40921 LEGO® LEGO Iconic Büyük Mavi Astronot Minifigürü",
     "price": 3799,
     "in_stock": true,
-    "quantity": 55
+    "quantity": 54
   },
   "40922": {
     "id": "40922",
@@ -4645,7 +4645,7 @@
     "name": "40953 LEGO® LEGO Iconic Londra Otobüsü",
     "price": 1499,
     "in_stock": true,
-    "quantity": 48
+    "quantity": 49
   },
   "40954": {
     "id": "40954",
@@ -5198,7 +5198,7 @@
     "name": "42198 LEGO® Technic Arazi Uçağı",
     "price": 1649,
     "in_stock": true,
-    "quantity": 2
+    "quantity": 1
   },
   "42199": {
     "id": "42199",
@@ -5240,7 +5240,7 @@
     "name": "42204 LEGO® Technic Fast and Furious Toyota Supra MK4",
     "price": 3599,
     "in_stock": true,
-    "quantity": 13
+    "quantity": 12
   },
   "42205": {
     "id": "42205",
@@ -5387,7 +5387,7 @@
     "name": "42226 LEGO® Technic BMW M4 GT3 EVO Yarış Arabası",
     "price": 3899,
     "in_stock": true,
-    "quantity": 304
+    "quantity": 303
   },
   "42227": {
     "id": "42227",
@@ -5940,7 +5940,7 @@
     "name": "42676 LEGO® Friends Su Parkında Eğlence",
     "price": 1799,
     "in_stock": true,
-    "quantity": 11
+    "quantity": 10
   },
   "42677": {
     "id": "42677",
@@ -6157,14 +6157,14 @@
     "name": "43012 LEGO® Editions Cristiano Ronaldo – Unutulmaz Futbol Anları",
     "price": 1799,
     "in_stock": true,
-    "quantity": 2
+    "quantity": 1
   },
   "43013": {
     "id": "43013",
     "name": "43013 LEGO® Editions Kylian Mbappé – Unutulmaz Futbol Anları",
     "price": 1799,
     "in_stock": true,
-    "quantity": 1
+    "quantity": 2
   },
   "43014": {
     "id": "43014",
@@ -6899,7 +6899,7 @@
     "name": "60312 LEGO® City Polis Arabası",
     "price": 579,
     "in_stock": true,
-    "quantity": 24
+    "quantity": 23
   },
   "60316": {
     "id": "60316",
@@ -7536,7 +7536,7 @@
     "name": "60457 LEGO® City Özel Polis Arabası Garajı",
     "price": 2999,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 2
   },
   "60458": {
     "id": "60458",
@@ -7599,7 +7599,7 @@
     "name": "60466 LEGO® City Sarı Buldozer",
     "price": 3599,
     "in_stock": true,
-    "quantity": 2
+    "quantity": 1
   },
   "60467": {
     "id": "60467",
@@ -9930,7 +9930,7 @@
     "name": "76279 LEGO® Marvel Örümcek Adam Yarış Arabası ve Venom Green Goblin",
     "price": 1999,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 2
   },
   "76280": {
     "id": "76280",
@@ -10090,8 +10090,8 @@
     "id": "76307",
     "name": "76307 LEGO® Marvel Iron Man Robotu, Ultron’a Karşı",
     "price": 869,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "76308": {
     "id": "76308",
@@ -10305,10 +10305,10 @@
   },
   "76339": {
     "id": "76339",
-    "name": "لگو 76339 LEGO® | Marvel Fantastik Dörtlü H.E.R.B.I.E. - کد 8159",
-    "price": 0,
-    "in_stock": false,
-    "quantity": 0
+    "name": "76339 LEGO® | Marvel Fantastik Dörtlü H.E.R.B.I.E.",
+    "price": 4199,
+    "in_stock": true,
+    "quantity": 46
   },
   "76341": {
     "id": "76341",
@@ -10336,7 +10336,7 @@
     "name": "76344 LEGO® | Marvel Iron Man Mark 3 Koleksiyoncu Versiyonu",
     "price": 7899,
     "in_stock": true,
-    "quantity": 4
+    "quantity": 3
   },
   "76346": {
     "id": "76346",
@@ -10384,8 +10384,8 @@
     "id": "76417",
     "name": "76417 LEGO® Harry Potter™ Gringotts™ Büyücü Bankası – Koleksiyoncu Versiyonu",
     "price": 26499,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "76418": {
     "id": "76418",
@@ -10812,7 +10812,7 @@
     "name": "76917 LEGO® Speed Champions Daha Hızlı Daha Öfkeli Nissan Skyline GT-R (R34)",
     "price": 1699,
     "in_stock": true,
-    "quantity": 13
+    "quantity": 12
   },
   "76918": {
     "id": "76918",
@@ -10853,8 +10853,8 @@
     "id": "76923",
     "name": "76923 LEGO® Speed Champions Lamborghini Lambo V12 Vision GT Süper Araba",
     "price": 1699,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "76924": {
     "id": "76924",
@@ -11400,14 +11400,14 @@
     "name": "77240 LEGO® Speed Champions Bugatti Centodieci Hiper Spor Araba",
     "price": 1699,
     "in_stock": true,
-    "quantity": 2
+    "quantity": 1
   },
   "77241": {
     "id": "77241",
     "name": "77241 LEGO® Speed Champions Daha Hızlı Daha Öfkeli Honda S2000",
     "price": 1699,
     "in_stock": true,
-    "quantity": 539
+    "quantity": 538
   },
   "77242": {
     "id": "77242",
@@ -11421,7 +11421,7 @@
     "name": "77243 LEGO® Speed Champions Oracle Red Bull Racing RB20 F1® Yarış Arabası",
     "price": 1699,
     "in_stock": true,
-    "quantity": 12
+    "quantity": 11
   },
   "77244": {
     "id": "77244",
@@ -11477,7 +11477,7 @@
     "name": "77251 LEGO® Speed Champions McLaren F1® Team MCL38 Yarış Arabası",
     "price": 1699,
     "in_stock": true,
-    "quantity": 101
+    "quantity": 100
   },
   "77252": {
     "id": "77252",
@@ -11512,7 +11512,7 @@
     "name": "77256 LEGO® Speed Champions Geleceğe Dönüş’ten Zaman Makinesi",
     "price": 1699,
     "in_stock": true,
-    "quantity": 140
+    "quantity": 139
   },
   "77257": {
     "id": "77257",
@@ -11862,7 +11862,7 @@
     "name": "854234 LEGO® Iconic Biber Kız Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 335
+    "quantity": 334
   },
   "854235": {
     "id": "854235",
@@ -12072,7 +12072,7 @@
     "name": "854306 LEGO® Iconic Mantar Kız Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 41
+    "quantity": 40
   },
   "854307": {
     "id": "854307",
@@ -12184,14 +12184,14 @@
     "name": "990110 Build a Minifigure (BAM) 3'lü Set No: 110",
     "price": 349,
     "in_stock": true,
-    "quantity": 102
+    "quantity": 100
   },
   "990120": {
     "id": "990120",
     "name": "990120 Build a Minifigure (BAM) 3'lü Set No: 120",
     "price": 349,
     "in_stock": true,
-    "quantity": 105
+    "quantity": 100
   },
   "990130": {
     "id": "990130",
@@ -12205,7 +12205,7 @@
     "name": "990140 Build a Minifigure (BAM) 3'lü Set No: 140",
     "price": 349,
     "in_stock": true,
-    "quantity": 43
+    "quantity": 41
   },
   "40011730": {
     "id": "40011730",
