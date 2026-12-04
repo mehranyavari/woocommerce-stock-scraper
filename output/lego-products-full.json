@@ -62,14 +62,13 @@
   {
     "id": "42210",
     "product_id": 1122,
-    "name": "42210 LEGO® Technic Daha Hızlı Daha Öfkeli Nissan Skyline GT-R (R34) Araba",
+    "name": "لگو 42210 LEGO® Technic Daha Hızlı Daha Öfkeli Nissan Skyline GT-R (R34) Araba",
     "sku": "42210",
-    "price": 8499,
-    "offer_price": null,
+    "price": 0,
     "quantity": 0,
     "in_stock": false,
     "url": "https://lego.tr/product/42210-lego-technic-daha-hizli-daha-ofkeli-nissan-skyline-gt-r-r34-araba",
-    "category": "Technic™"
+    "error": "Navigation timeout of 60000 ms exceeded"
   },
   {
     "id": "75408",
@@ -138,7 +137,7 @@
     "sku": "77243",
     "price": 1699,
     "offer_price": null,
-    "quantity": 11,
+    "quantity": 10,
     "in_stock": true,
     "url": "https://lego.tr/product/77243-lego-speed-champions-oracle-red-bull-racing-rb20-f1-yaris-arabasi",
     "category": "Speed Champions"
@@ -3570,7 +3569,7 @@
     "sku": "42221",
     "price": 3599,
     "offer_price": null,
-    "quantity": 22,
+    "quantity": 28,
     "in_stock": true,
     "url": "https://lego.tr/42221-lego-technic-nasa-artemis-uzay-firlatma-sistemi-roketi",
     "category": "Technic™"
@@ -5022,7 +5021,7 @@
     "sku": "5274",
     "price": 379,
     "offer_price": null,
-    "quantity": 39,
+    "quantity": 38,
     "in_stock": true,
     "url": "https://lego.tr/product/854112-lego-disney-daisy-duck-anahtarlik",
     "category": "Anahtarlıklar"
@@ -5786,13 +5785,14 @@
   {
     "id": "71812",
     "product_id": 5533,
-    "name": "لگو 71812 LEGO® NINJAGO Kai'nin Ninja Tırmanma Robotu",
+    "name": "71812 LEGO® NINJAGO Kai'nin Ninja Tırmanma Robotu",
     "sku": "71812",
-    "price": 0,
+    "price": 4499,
+    "offer_price": null,
     "quantity": 0,
     "in_stock": false,
     "url": "https://lego.tr/product/71812-lego-ninjago-kainin-ninja-tirmanma-robotu",
-    "error": "Navigation timeout of 60000 ms exceeded"
+    "category": "NINJAGO®"
   },
   {
     "id": "71811",
@@ -7085,8 +7085,8 @@
     "sku": "77240",
     "price": 1699,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 1,
+    "in_stock": true,
     "url": "https://lego.tr/product/77240-lego-speed-champions-bugatti-centodieci-hiper-spor-araba",
     "category": "Speed Champions"
   },
@@ -9749,7 +9749,7 @@
     "sku": "10309",
     "price": 2999,
     "offer_price": null,
-    "quantity": 210,
+    "quantity": 218,
     "in_stock": true,
     "url": "https://lego.tr/product/10309-lego-creator-sukulentler",
     "category": "Botanical Collection"
@@ -9929,8 +9929,8 @@
     "sku": "40747",
     "price": 939,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 3,
+    "in_stock": true,
     "url": "https://lego.tr/product/40747-lego-iconic-nergis",
     "category": "25"
   },
@@ -12389,7 +12389,7 @@
     "sku": "31163",
     "price": 1459,
     "offer_price": null,
-    "quantity": 2,
+    "quantity": 1,
     "in_stock": true,
     "url": "https://lego.tr/product/31163-lego-creator-oyunbaz-kedi",
     "category": "Creator 3-in-1"
@@ -13369,14 +13369,14 @@
   {
     "id": "10450",
     "product_id": 11115,
-    "name": "10450 LEGO® DUPLO® Hopsy'nin Kale Oyunu",
+    "name": "لگو 10450 LEGO® DUPLO® Hopsy'nin Kale Oyunu",
     "sku": "10450",
-    "price": 2399,
+    "price": 0,
     "offer_price": null,
-    "quantity": 3,
-    "in_stock": true,
+    "quantity": 0,
+    "in_stock": false,
     "url": "https://lego.tr/product/10450-lego-duplo-hopsynin-kale-oyunu",
-    "category": "LEGO® DUPLO®"
+    "category": "LEGO"
   },
   {
     "id": "10448",
@@ -18917,7 +18917,7 @@
     "sku": "11503",
     "price": 5399,
     "offer_price": null,
-    "quantity": 63,
+    "quantity": 69,
     "in_stock": true,
     "url": "https://lego.tr/11503-lego-botanicals-cicek-duvari",
     "category": "Botanical Collection"
@@ -19385,7 +19385,7 @@
     "sku": "31378",
     "price": 2099,
     "offer_price": null,
-    "quantity": 62,
+    "quantity": 72,
     "in_stock": true,
     "url": "https://lego.tr/31378-lego-creator-uzay-kesif-teleskobu",
     "category": "Creator 3-in-1"
@@ -19457,7 +19457,7 @@
     "sku": "31384",
     "price": 1799,
     "offer_price": null,
-    "quantity": 118,
+    "quantity": 130,
     "in_stock": true,
     "url": "https://lego.tr/31384-lego-creator-vahsi-hayvanlar-renkli-sinek-kusu",
     "category": "Creator 3-in-1"
@@ -19481,7 +19481,7 @@
     "sku": "31386",
     "price": 3899,
     "offer_price": null,
-    "quantity": 65,
+    "quantity": 73,
     "in_stock": true,
     "url": "https://lego.tr/31386-lego-creator-vahsi-hayvanlar-gorkemli-aslan",
     "category": "Creator 3-in-1"
@@ -19493,7 +19493,7 @@
     "sku": "31387",
     "price": 6099,
     "offer_price": null,
-    "quantity": 64,
+    "quantity": 70,
     "in_stock": true,
     "url": "https://lego.tr/31387-lego-creator-ikonik-korsan-gemisi",
     "category": "Creator 3-in-1"
@@ -19709,7 +19709,7 @@
     "sku": "40953",
     "price": 1499,
     "offer_price": null,
-    "quantity": 37,
+    "quantity": 44,
     "in_stock": true,
     "url": "https://lego.tr/40953-lego-lego-iconic-londra-otobusu",
     "category": "LEGO Iconic"
@@ -20081,8 +20081,8 @@
     "sku": "42693",
     "price": 1799,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 1,
+    "in_stock": true,
     "url": "https://lego.tr/42693-lego-friends-yaratici-cicek-dukkani",
     "category": "Friends"
   },
@@ -20825,7 +20825,7 @@
     "sku": "60491",
     "price": 1159,
     "offer_price": null,
-    "quantity": 4,
+    "quantity": 5,
     "in_stock": true,
     "url": "https://lego.tr/60491-lego-city-motosiklet-tasiyici",
     "category": "City"
@@ -21077,7 +21077,7 @@
     "sku": "71851",
     "price": 579,
     "offer_price": null,
-    "quantity": 19,
+    "quantity": 35,
     "in_stock": true,
     "url": "https://lego.tr/71851-lego-ninjago-kainin-ejderha-robotu-savas-paketi",
     "category": "NINJAGO®"
@@ -21665,7 +21665,7 @@
     "sku": "77258",
     "price": 1699,
     "offer_price": null,
-    "quantity": 339,
+    "quantity": 347,
     "in_stock": true,
     "url": "https://lego.tr/77258-lego-speed-champions-f1-academy-lego-yaris-arabasi",
     "category": "Speed Champions"
@@ -21677,7 +21677,7 @@
     "sku": "77259",
     "price": 1699,
     "offer_price": null,
-    "quantity": 158,
+    "quantity": 141,
     "in_stock": true,
     "url": "https://lego.tr/77259-lego-speed-champions-audi-revolut-f1-team-r26-yaris-arabasi",
     "category": "Speed Champions"
