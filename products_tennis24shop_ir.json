@@ -6039,7 +6039,7 @@
         "url": "https://www.intersport.com.tr/urun/nike-court-vision-low-erkek-siyah-sneaker/hm9862-001/",
         "our_url": "https://tennis24shop.ir/?p=48552",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=48552",
-        "our_price_lir": 7499,
+        "our_price_lir": 4999,
         "our_stock_status": "instock",
         "our_sizes": {
             "40": 999,
@@ -6083,14 +6083,14 @@
         "our_url": "https://tennis24shop.ir/?p=48600",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=48600",
         "our_price_lir": 2879,
-        "our_stock_status": "outofstock",
+        "our_stock_status": "instock",
         "our_sizes": {
             "41": 0,
             "42": 0,
-            "42.5": 0,
+            "42.5": 999,
             "43": 0,
             "44": 0,
-            "45": 0,
+            "45": 999,
             "46": 0
         },
         "secondary_url": "https://www.sportive.com.tr/nike-court-vision-lo-erkek-kahverengi-sneaker-ayakkabi-hm9862-200-3/?integration_renk=N14"
@@ -6138,9 +6138,9 @@
         "our_url": "https://tennis24shop.ir/?p=48652",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=48652",
         "our_price_lir": 2659,
-        "our_stock_status": "outofstock",
+        "our_stock_status": "instock",
         "our_sizes": {
-            "42.5": 0,
+            "42.5": 999,
             "45": 0,
             "41": 0,
             "42": 0,
@@ -6177,7 +6177,7 @@
         "url": "https://www.intersport.com.tr/urun/nike-big-low-erkek-beyaz-sneaker/355152-150/",
         "our_url": "https://tennis24shop.ir/?p=48686",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=48686",
-        "our_price_lir": 7499,
+        "our_price_lir": 2659,
         "our_stock_status": "instock",
         "our_sizes": {
             "44.5": 0,
@@ -12091,8 +12091,12 @@
         "our_url": "https://tennis24shop.ir/?p=66646",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=66646",
         "our_price_lir": 17999,
-        "our_stock_status": "outofstock",
-        "our_sizes": []
+        "our_stock_status": "instock",
+        "our_sizes": {
+            "2": 0,
+            "3": 999,
+            "4": 0
+        }
     },
     {
         "id": 66722,
@@ -30082,16 +30086,16 @@
         "url": "https://www.raketci.com/urun/nike-vapor-12-sert-kort-erkek-tenis-ayakkabisi-3/",
         "our_url": "https://tennis24shop.ir/?p=43562",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=43562",
-        "our_price_lir": 8500,
+        "our_price_lir": 8800,
         "our_stock_status": "instock",
         "our_sizes": {
             "40.5": 999,
-            "42": 0,
+            "42": 999,
             "42.5": 0,
             "43": 0,
-            "44": 0,
-            "44.5": 0,
-            "45": 0,
+            "44": 999,
+            "44.5": 999,
+            "45": 999,
             "45.5": 0,
             "46": 999,
             "39": 0,
@@ -31708,16 +31712,16 @@
         "url": "https://www.opsarsport.com/urun/nike-vapor-12-toprak-kort-erkek-tenis-ayakkabisi",
         "our_url": "https://tennis24shop.ir/?p=46341",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=46341",
-        "our_price_lir": 8800,
+        "our_price_lir": 8799,
         "our_stock_status": "instock",
         "our_sizes": {
-            "44.5": 999,
-            "45": 999,
+            "44.5": 0,
+            "45": 0,
             "45.5": 999,
             "46": 0,
             "44": 999,
             "42": 999,
-            "42.5": 999,
+            "42.5": 0,
             "43": 0
         },
         "secondary_url": "https://www.raketci.com/urun/nike-vapor-12-toprak-kort-erkek-tenis-ayakkabisi-2/"
@@ -35378,10 +35382,10 @@
         "our_stock_status": "instock",
         "our_sizes": {
             "پیش‌فرض": 0,
-            "41": 999,
-            "42": 999,
-            "43": 999,
-            "44": 999,
+            "41": 0,
+            "42": 0,
+            "43": 0,
+            "44": 0,
             "45": 0
         }
     },
