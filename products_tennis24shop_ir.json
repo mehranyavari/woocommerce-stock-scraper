@@ -2997,7 +2997,7 @@
         "our_price_lir": 230,
         "our_stock_status": "instock",
         "our_sizes": {
-            "35/38": 5,
+            "35/38": 0,
             "39/42": 5,
             "43/46": 5
         }
@@ -3124,7 +3124,7 @@
         "our_price_lir": 490,
         "our_stock_status": "instock",
         "our_sizes": {
-            "XS": 0,
+            "XS": 5,
             "S": 0,
             "M": 0,
             "L": 5,
@@ -3901,7 +3901,7 @@
         "our_price_lir": 195,
         "our_stock_status": "instock",
         "our_sizes": {
-            "27/30": 5,
+            "27/30": 0,
             "31/34": 5,
             "35/38": 5
         }
@@ -9310,7 +9310,7 @@
         "our_url": "https://tennis24shop.ir/?p=56466",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=56466",
         "our_price_lir": 5990,
-        "our_stock_status": "instock",
+        "our_stock_status": "outofstock",
         "our_sizes": []
     },
     {
