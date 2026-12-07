@@ -87,8 +87,8 @@
     "id": "3427",
     "name": "850808 Anahtarlık 2x4 Altın V121",
     "price": 379,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "3438": {
     "id": "3438",
@@ -116,7 +116,7 @@
     "name": "853449 Yoda Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 5
+    "quantity": 4
   },
   "3451": {
     "id": "3451",
@@ -207,7 +207,7 @@
     "name": "853998 Mickey Key Chain",
     "price": 379,
     "in_stock": true,
-    "quantity": 72
+    "quantity": 71
   },
   "4621": {
     "id": "4621",
@@ -361,14 +361,14 @@
     "name": "854114 LEGO Harry Potter Harry Potter™ Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 520
+    "quantity": 519
   },
   "5055": {
     "id": "5055",
     "name": "854124 LEGO Star Wars™ Mandalorian™ Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 2
+    "quantity": 1
   },
   "5056": {
     "id": "5056",
@@ -473,7 +473,7 @@
     "name": "854112 LEGO | Disney Daisy Duck Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 38
+    "quantity": 37
   },
   "5277": {
     "id": "5277",
@@ -543,7 +543,7 @@
     "name": "854187 LEGO Star Wars Grogu™ Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 9
+    "quantity": 8
   },
   "5456": {
     "id": "5456",
@@ -872,7 +872,7 @@
     "name": "10344 LEGO® Botanicals Şans Bambusu",
     "price": 1799,
     "in_stock": true,
-    "quantity": 138
+    "quantity": 136
   },
   "10345": {
     "id": "10345",
@@ -2293,14 +2293,14 @@
     "name": "11512 LEGO® Botanicals Salon Sarmaşığı",
     "price": 3599,
     "in_stock": true,
-    "quantity": 171
+    "quantity": 170
   },
   "11513": {
     "id": "11513",
     "name": "11513 LEGO® Botanicals Koyu Renk Çiçek Aranjmanı",
     "price": 3599,
     "in_stock": true,
-    "quantity": 262
+    "quantity": 259
   },
   "11514": {
     "id": "11514",
@@ -3168,7 +3168,7 @@
     "name": "30672 LEGO® Minecraft Steve ve Yavru Panda",
     "price": 299,
     "in_stock": true,
-    "quantity": 13
+    "quantity": 12
   },
   "30673": {
     "id": "30673",
@@ -3252,7 +3252,7 @@
     "name": "30687 LEGO® Bluey Bluey Çay Partisi",
     "price": 299,
     "in_stock": true,
-    "quantity": 22
+    "quantity": 21
   },
   "30688": {
     "id": "30688",
@@ -3511,7 +3511,7 @@
     "name": "30726 LEGO® DC Batman™ Batman™: Bruce Wayne™ ve Batsuit™",
     "price": 299,
     "in_stock": true,
-    "quantity": 36
+    "quantity": 35
   },
   "30727": {
     "id": "30727",
@@ -3560,14 +3560,14 @@
     "name": "30735 LEGO® Technic Hot Rod Araba",
     "price": 299,
     "in_stock": true,
-    "quantity": 30
+    "quantity": 29
   },
   "30736": {
     "id": "30736",
     "name": "30736 LEGO® Technic Beyaz Deniz Uçağı",
     "price": 299,
     "in_stock": true,
-    "quantity": 18
+    "quantity": 17
   },
   "31058": {
     "id": "31058",
@@ -4099,7 +4099,7 @@
     "name": "31393 LEGO® Creator Ormanı Hayvanları: Gri Kurt",
     "price": 2999,
     "in_stock": true,
-    "quantity": 13
+    "quantity": 12
   },
   "31394": {
     "id": "31394",
@@ -4386,7 +4386,7 @@
     "name": "40749 LEGO® BrickHeadz | Disney Pixar Neşe, Üzüntü ve Kaygı",
     "price": 1499,
     "in_stock": true,
-    "quantity": 26
+    "quantity": 25
   },
   "40750": {
     "id": "40750",
@@ -4624,7 +4624,7 @@
     "name": "40920 LEGO® Looney Tunes Bugs Bunny",
     "price": 2599,
     "in_stock": true,
-    "quantity": 10
+    "quantity": 9
   },
   "40921": {
     "id": "40921",
@@ -5044,7 +5044,7 @@
     "name": "42163 LEGO® Technic Ağır İş Buldozeri",
     "price": 649,
     "in_stock": true,
-    "quantity": 2
+    "quantity": 1
   },
   "42164": {
     "id": "42164",
@@ -5191,7 +5191,7 @@
     "name": "42197 LEGO® Technic Kazıcı Yükleyici",
     "price": 579,
     "in_stock": true,
-    "quantity": 5
+    "quantity": 4
   },
   "42198": {
     "id": "42198",
@@ -5331,7 +5331,7 @@
     "name": "42218 LEGO® Technic John Deere 1470H Tekerlekli Orman Makinesi",
     "price": 579,
     "in_stock": true,
-    "quantity": 30
+    "quantity": 29
   },
   "42219": {
     "id": "42219",
@@ -5884,7 +5884,7 @@
     "name": "42666 LEGO® Friends Kedi Doğum Günü Partisi ve Ağaç Ev",
     "price": 1799,
     "in_stock": true,
-    "quantity": 5
+    "quantity": 4
   },
   "42669": {
     "id": "42669",
@@ -7493,8 +7493,8 @@
     "id": "60451",
     "name": "60451 LEGO® City Acil Yardım Ambulansı",
     "price": 1159,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "60452": {
     "id": "60452",
@@ -9167,7 +9167,7 @@
     "name": "75379 LEGO® Star Wars R2-D2™",
     "price": 6099,
     "in_stock": true,
-    "quantity": 2
+    "quantity": 1
   },
   "75380": {
     "id": "75380",
@@ -10875,7 +10875,7 @@
     "name": "76934 LEGO® Speed Champions Ferrari F40 Süper Araba",
     "price": 1699,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 2
   },
   "76935": {
     "id": "76935",
@@ -11414,7 +11414,7 @@
     "name": "77242 LEGO® Speed Champions Ferrari SF-24 F1® Yarış Arabası",
     "price": 1699,
     "in_stock": true,
-    "quantity": 158
+    "quantity": 157
   },
   "77243": {
     "id": "77243",
@@ -11855,7 +11855,7 @@
     "name": "854201 LEGO® Iconic Noel Baba Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 92
+    "quantity": 91
   },
   "854234": {
     "id": "854234",
@@ -11868,8 +11868,8 @@
     "id": "854235",
     "name": "854235 LEGO® Super Heroes Batman™ Anahtarlık",
     "price": 379,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "854236": {
     "id": "854236",
@@ -11897,7 +11897,7 @@
     "name": "854239 LEGO® Sonic Sonic the Hedgehog™ Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 812
+    "quantity": 810
   },
   "854240": {
     "id": "854240",
@@ -12121,14 +12121,14 @@
     "name": "854313 LEGO® Star Wars™ C-3PO™ Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 263
+    "quantity": 262
   },
   "854316": {
     "id": "854316",
     "name": "854316 LEGO® Jurassic World Yavru Ankylosaurus Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 325
+    "quantity": 324
   },
   "854317": {
     "id": "854317",
@@ -12149,14 +12149,14 @@
     "name": "854320 LEGO® DC Batgirl™ Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 12
+    "quantity": 1
   },
   "854321": {
     "id": "854321",
     "name": "854321 LEGO® Marvel Hulk Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 282
+    "quantity": 281
   },
   "854327": {
     "id": "854327",
@@ -12184,7 +12184,7 @@
     "name": "990110 Build a Minifigure (BAM) 3'lü Set No: 110",
     "price": 349,
     "in_stock": true,
-    "quantity": 98
+    "quantity": 97
   },
   "990120": {
     "id": "990120",
