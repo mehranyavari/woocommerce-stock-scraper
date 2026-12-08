@@ -6,7 +6,7 @@
     "sku": "75192",
     "price": 52999,
     "offer_price": null,
-    "quantity": 3,
+    "quantity": 5,
     "in_stock": true,
     "url": "https://lego.tr/product/75192-lego-star-wars-millennium-falcon",
     "category": "Star Wars™"
@@ -66,8 +66,8 @@
     "sku": "42210",
     "price": 8499,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 3,
+    "in_stock": true,
     "url": "https://lego.tr/product/42210-lego-technic-daha-hizli-daha-ofkeli-nissan-skyline-gt-r-r34-araba",
     "category": "Technic™"
   },
@@ -114,7 +114,7 @@
     "sku": "77245",
     "price": 1699,
     "offer_price": null,
-    "quantity": 2,
+    "quantity": 1,
     "in_stock": true,
     "url": "https://lego.tr/product/77245-lego-speed-champions-aston-martin-aramco-f1-amr24-yaris-arabasi",
     "category": "Speed Champions"
@@ -606,7 +606,7 @@
     "sku": "60503",
     "price": 3599,
     "offer_price": null,
-    "quantity": 31,
+    "quantity": 38,
     "in_stock": true,
     "url": "https://lego.tr/60503-lego-city-sahil-guvenlik-helikopteri",
     "category": "City"
@@ -642,8 +642,8 @@
     "sku": "60457",
     "price": 2999,
     "offer_price": null,
-    "quantity": 1,
-    "in_stock": true,
+    "quantity": 0,
+    "in_stock": false,
     "url": "https://lego.tr/product/60457-lego-city-ozel-polis-arabasi-garaji",
     "category": "City"
   },
@@ -654,8 +654,8 @@
     "sku": "60474",
     "price": 1899,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 22,
+    "in_stock": true,
     "url": "https://lego.tr/product/60474-lego-city-vcarb-ve-sauber-yaris-arabali-f1-gridi",
     "category": "City"
   },
@@ -1890,7 +1890,7 @@
     "sku": "75349",
     "price": 4199,
     "offer_price": null,
-    "quantity": 2,
+    "quantity": 1,
     "in_stock": true,
     "url": "https://lego.tr/product/75349-lego-star-wars-yuzbasi-rex-kaski",
     "category": "Star Wars™"
@@ -1998,7 +1998,7 @@
     "sku": "75413",
     "price": 9099,
     "offer_price": null,
-    "quantity": 16,
+    "quantity": 18,
     "in_stock": true,
     "url": "https://lego.tr/product/75413-lego-star-wars-cumhuriyet-juggernaut",
     "category": "Star Wars™"
@@ -2034,7 +2034,7 @@
     "sku": "75403",
     "price": 6099,
     "offer_price": null,
-    "quantity": 6,
+    "quantity": 7,
     "in_stock": true,
     "url": "https://lego.tr/product/75403-lego-star-wars-ucan-bebek-arabali-grogu",
     "category": "Star Wars™"
@@ -2094,7 +2094,7 @@
     "sku": "854313",
     "price": 379,
     "offer_price": null,
-    "quantity": 262,
+    "quantity": 312,
     "in_stock": true,
     "url": "https://lego.tr/product/854313-lego-star-wars-c-3po-anahtarlik",
     "category": "Anahtarlıklar"
@@ -2106,8 +2106,8 @@
     "sku": "854312",
     "price": 379,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 50,
+    "in_stock": true,
     "url": "https://lego.tr/product/854312-lego-star-wars-r2-d2-anahtarlik",
     "category": "Anahtarlıklar"
   },
@@ -2394,8 +2394,8 @@
     "sku": "854236",
     "price": 379,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 16,
+    "in_stock": true,
     "url": "https://lego.tr/product/854236-lego-star-wars-darth-vader-anahtarlik",
     "category": "Anahtarlıklar"
   },
@@ -2466,7 +2466,7 @@
     "sku": "854288",
     "price": 379,
     "offer_price": null,
-    "quantity": 565,
+    "quantity": 725,
     "in_stock": true,
     "url": "https://lego.tr/product/854288-lego-star-wars-luke-skywalker-pilot-anahtarlik",
     "category": "Anahtarlıklar"
@@ -2538,8 +2538,8 @@
     "sku": "40675",
     "price": 939,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 9,
+    "in_stock": true,
     "url": "https://lego.tr/product/40675-lego-star-wars-klon-komutani-cody",
     "category": "BrickHeadz"
   },
@@ -3534,7 +3534,7 @@
     "sku": "42207",
     "price": 13999,
     "offer_price": null,
-    "quantity": 2,
+    "quantity": 4,
     "in_stock": true,
     "url": "https://lego.tr/product/42207-lego-technic-ferrari-sf-24-f1-araba",
     "category": "Technic™"
@@ -3570,7 +3570,7 @@
     "sku": "42221",
     "price": 3599,
     "offer_price": null,
-    "quantity": 6,
+    "quantity": 15,
     "in_stock": true,
     "url": "https://lego.tr/42221-lego-technic-nasa-artemis-uzay-firlatma-sistemi-roketi",
     "category": "Technic™"
@@ -3690,7 +3690,7 @@
     "sku": "42154",
     "price": 7299,
     "offer_price": null,
-    "quantity": 3,
+    "quantity": 5,
     "in_stock": true,
     "url": "https://lego.tr/product/42154-lego-technic-2022-ford-gt",
     "category": "Technic™"
@@ -4458,7 +4458,7 @@
     "sku": "40798",
     "price": 939,
     "offer_price": null,
-    "quantity": 4,
+    "quantity": 10,
     "in_stock": true,
     "url": "https://lego.tr/product/40798-lego-disney-pixar-kirmizi-panda-mei",
     "category": "BrickHeadz"
@@ -4686,7 +4686,7 @@
     "sku": "43249",
     "price": 3899,
     "offer_price": null,
-    "quantity": 3,
+    "quantity": 2,
     "in_stock": true,
     "url": "https://lego.tr/product/43249-lego-disney-classic-stic",
     "category": "Disney™"
@@ -4734,7 +4734,7 @@
     "sku": "40674",
     "price": 939,
     "offer_price": null,
-    "quantity": 27,
+    "quantity": 26,
     "in_stock": true,
     "url": "https://lego.tr/product/40674-lego-disney-classic-stic",
     "category": "BrickHeadz"
@@ -4770,7 +4770,7 @@
     "sku": "43276",
     "price": 2899,
     "offer_price": null,
-    "quantity": 3,
+    "quantity": 5,
     "in_stock": true,
     "url": "https://lego.tr/product/43276-lego-disney-princess-pamuk-prensesin-taki-kutusu",
     "category": "Disney™"
@@ -4926,7 +4926,7 @@
     "sku": "40861",
     "price": 1699,
     "offer_price": null,
-    "quantity": 16,
+    "quantity": 17,
     "in_stock": true,
     "url": "https://lego.tr/40861-lego-disney-classic-sulley-mike-ve-boo-figurleri",
     "category": "Disney™"
@@ -5010,8 +5010,8 @@
     "sku": "5538",
     "price": 379,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 28,
+    "in_stock": true,
     "url": "https://lego.tr/product/854191-lego-disney-winnie-the-pooh-anahtarlik",
     "category": "Anahtarlıklar"
   },
@@ -5022,7 +5022,7 @@
     "sku": "5274",
     "price": 379,
     "offer_price": null,
-    "quantity": 37,
+    "quantity": 86,
     "in_stock": true,
     "url": "https://lego.tr/product/854112-lego-disney-daisy-duck-anahtarlik",
     "category": "Anahtarlıklar"
@@ -5802,7 +5802,7 @@
     "sku": "71811",
     "price": 3099,
     "offer_price": null,
-    "quantity": 4,
+    "quantity": 7,
     "in_stock": true,
     "url": "https://lego.tr/product/71811-lego-ninjago-arinin-ninja-arazi-buggy-arabasi",
     "category": "NINJAGO®"
@@ -5970,7 +5970,7 @@
     "sku": "71839",
     "price": 1159,
     "offer_price": null,
-    "quantity": 4,
+    "quantity": 3,
     "in_stock": true,
     "url": "https://lego.tr/product/71839-lego-ninjago-arinin-spinjitzu-savas-robotu",
     "category": "NINJAGO®"
@@ -6414,8 +6414,8 @@
     "sku": "21333",
     "price": 10499,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 5,
+    "in_stock": true,
     "url": "https://lego.tr/product/21333-lego-ideas-vincent-van-gogh-yildizli-gece",
     "category": "Ideas"
   },
@@ -6522,7 +6522,7 @@
     "sku": "11037",
     "price": 1899,
     "offer_price": null,
-    "quantity": 2,
+    "quantity": 1,
     "in_stock": true,
     "url": "https://lego.tr/product/11037-lego-classic-yaratici-uzay-gezegenleri",
     "category": "Classic"
@@ -6594,8 +6594,8 @@
     "sku": "2840",
     "price": 2999,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 4,
+    "in_stock": true,
     "url": "https://lego.tr/product/10698-lego-classic-buyuk-boy-yaratici-yapim-kutusu",
     "category": "Classic"
   },
@@ -6942,7 +6942,7 @@
     "sku": "21060",
     "price": 9799,
     "offer_price": null,
-    "quantity": 1,
+    "quantity": 5,
     "in_stock": true,
     "url": "https://lego.tr/product/21060-lego-lego-architecture-himeji-kalesi",
     "category": "Architecture"
@@ -7002,7 +7002,7 @@
     "sku": "21062",
     "price": 9799,
     "offer_price": null,
-    "quantity": 2,
+    "quantity": 1,
     "in_stock": true,
     "url": "https://lego.tr/product/21062-lego-architecture-trevi-cesmesi",
     "category": "Architecture"
@@ -7122,7 +7122,7 @@
     "sku": "77250",
     "price": 1699,
     "offer_price": null,
-    "quantity": 1,
+    "quantity": 2,
     "in_stock": true,
     "url": "https://lego.tr/product/77250-lego-speed-champions-moneygram-haas-f1-team-vf-24-yaris-arabasi",
     "category": "Speed Champions"
@@ -7146,8 +7146,8 @@
     "sku": "77247",
     "price": 1699,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 17,
+    "in_stock": true,
     "url": "https://lego.tr/product/77247-lego-speed-champions-kick-sauber-f1-team-c44-yaris-arabasi",
     "category": "Speed Champions"
   },
@@ -7194,8 +7194,8 @@
     "sku": "76934",
     "price": 1699,
     "offer_price": null,
-    "quantity": 1,
-    "in_stock": true,
+    "quantity": 0,
+    "in_stock": false,
     "url": "https://lego.tr/product/76934-lego-speed-champions-ferrari-f40-super-araba",
     "category": "Speed Champions"
   },
@@ -7206,8 +7206,8 @@
     "sku": "76922",
     "price": 3199,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 7,
+    "in_stock": true,
     "url": "https://lego.tr/product/76922-lego-speed-champions-bmw-m4-gt3-ve-bmw-m-hybrid-v8-yaris-arabalari",
     "category": "Speed Champions"
   },
@@ -7242,7 +7242,7 @@
     "sku": "76919",
     "price": 1699,
     "offer_price": null,
-    "quantity": 24,
+    "quantity": 48,
     "in_stock": true,
     "url": "https://lego.tr/product/76919-lego-speed-champions-2023-mclaren-formula-1-yaris-arabasi",
     "category": "Speed Champions"
@@ -7254,8 +7254,8 @@
     "sku": "76925",
     "price": 3199,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 16,
+    "in_stock": true,
     "url": "https://lego.tr/product/76925-lego-speed-champions-aston-martin-guvenlik-araci-ve-amr23",
     "category": "Speed Champions"
   },
@@ -7302,8 +7302,8 @@
     "sku": "77244",
     "price": 1699,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 27,
+    "in_stock": true,
     "url": "https://lego.tr/product/77244-lego-speed-champions-mercedes-amg-f1-w15-yaris-arabasi",
     "category": "Speed Champions"
   },
@@ -7494,8 +7494,8 @@
     "sku": "77073",
     "price": 6099,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 2,
+    "in_stock": true,
     "url": "https://lego.tr/product/77073-lego-fortnite-savas-otobusu",
     "category": "LEGO® Fortnite"
   },
@@ -7602,7 +7602,7 @@
     "sku": "76458",
     "price": 4199,
     "offer_price": null,
-    "quantity": 26,
+    "quantity": 30,
     "in_stock": true,
     "url": "https://lego.tr/product/76458-lego-harry-potter-thestral-ailesi",
     "category": "Harry Potter™"
@@ -7914,7 +7914,7 @@
     "sku": "5265",
     "price": 19799,
     "offer_price": null,
-    "quantity": 2,
+    "quantity": 1,
     "in_stock": true,
     "url": "https://lego.tr/product/76391-lego-harry-potter-hogwarts-simgeleri-koleksiyoncu-seti",
     "category": "Harry Potter™"
@@ -9546,7 +9546,7 @@
     "sku": "10354",
     "price": 16499,
     "offer_price": null,
-    "quantity": 3,
+    "quantity": 2,
     "in_stock": true,
     "url": "https://lego.tr/product/10354-lego-icons-yuzuklerin-efendisi-shire",
     "category": "LEGO® Icons"
@@ -9606,7 +9606,7 @@
     "sku": "10352",
     "price": 12299,
     "offer_price": null,
-    "quantity": 7,
+    "quantity": 9,
     "in_stock": true,
     "url": "https://lego.tr/product/10352-lego-icons-the-simpsons-krusty-burger",
     "category": "LEGO® Icons"
@@ -9750,7 +9750,7 @@
     "sku": "10309",
     "price": 2999,
     "offer_price": null,
-    "quantity": 202,
+    "quantity": 208,
     "in_stock": true,
     "url": "https://lego.tr/product/10309-lego-creator-sukulentler",
     "category": "Botanical Collection"
@@ -9846,7 +9846,7 @@
     "sku": "10340",
     "price": 6099,
     "offer_price": null,
-    "quantity": 378,
+    "quantity": 381,
     "in_stock": true,
     "url": "https://lego.tr/product/10340-lego-botanicals-celenk",
     "category": "Botanical Collection"
@@ -9882,8 +9882,8 @@
     "sku": "10316",
     "price": 30299,
     "offer_price": null,
-    "quantity": 1,
-    "in_stock": true,
+    "quantity": 0,
+    "in_stock": false,
     "url": "https://lego.tr/product/10316-lego-icons-yuzuklerin-efendisi-rivendell",
     "category": "LEGO® Icons"
   },
@@ -10362,7 +10362,7 @@
     "sku": "854316",
     "price": 379,
     "offer_price": null,
-    "quantity": 323,
+    "quantity": 373,
     "in_stock": true,
     "url": "https://lego.tr/product/854316-lego-jurassic-world-yavru-ankylosaurus-anahtarlik",
     "category": "Anahtarlıklar"
@@ -11166,8 +11166,8 @@
     "sku": "76324",
     "price": 7899,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 2,
+    "in_stock": true,
     "url": "https://lego.tr/product/76324-lego-marvel-orumcek-adam-oscorpa-karsi",
     "category": "Marvel"
   },
@@ -11190,7 +11190,7 @@
     "sku": "854296",
     "price": 379,
     "offer_price": null,
-    "quantity": 318,
+    "quantity": 357,
     "in_stock": true,
     "url": "https://lego.tr/product/854296-lego-marvel-rocket-rakun-anahtarlik",
     "category": "Anahtarlıklar"
@@ -11238,8 +11238,8 @@
     "sku": "854290",
     "price": 379,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 1,
+    "in_stock": true,
     "url": "https://lego.tr/product/854290-lego-marvel-orumcek-adam-anahtarlik",
     "category": "Anahtarlıklar"
   },
@@ -11790,8 +11790,8 @@
     "sku": "854154",
     "price": 299,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 1,
+    "in_stock": true,
     "url": "https://lego.tr/product/854154-lego-marvel-carnage-anahtarlik",
     "category": "Anahtarlıklar"
   },
@@ -12006,7 +12006,7 @@
     "sku": "21349",
     "price": 6099,
     "offer_price": null,
-    "quantity": 3,
+    "quantity": 5,
     "in_stock": true,
     "url": "https://lego.tr/product/21349-lego-ideas-smokinli-kedi",
     "category": "Ideas"
@@ -12042,7 +12042,7 @@
     "sku": "21357",
     "price": 4199,
     "offer_price": null,
-    "quantity": 4,
+    "quantity": 8,
     "in_stock": true,
     "url": "https://lego.tr/product/21357-lego-ideas-disney-pixar-luxo-jr",
     "category": "Ideas"
@@ -12138,7 +12138,7 @@
     "sku": "21347",
     "price": 6999,
     "offer_price": null,
-    "quantity": 2,
+    "quantity": 3,
     "in_stock": true,
     "url": "https://lego.tr/product/21347-lego-ideas-kirmizi-londra-telefon-kulubesi",
     "category": "Ideas"
@@ -12198,7 +12198,7 @@
     "sku": "40804",
     "price": 1499,
     "offer_price": null,
-    "quantity": 42,
+    "quantity": 26,
     "in_stock": true,
     "url": "https://lego.tr/product/40804-lego-brickheadz-bumblebee-robot-ve-arac",
     "category": "BrickHeadz"
@@ -12414,7 +12414,7 @@
     "sku": "31174",
     "price": 1799,
     "offer_price": null,
-    "quantity": 1,
+    "quantity": 5,
     "in_stock": true,
     "url": "https://lego.tr/product/31174-lego-creator-retro-telefon",
     "category": "Creator 3-in-1"
@@ -12786,7 +12786,7 @@
     "sku": "31149",
     "price": 1799,
     "offer_price": null,
-    "quantity": 2,
+    "quantity": 1,
     "in_stock": true,
     "url": "https://lego.tr/product/31149-lego-creator-sulama-kabinda-cicekler",
     "category": "Creator 3-in-1"
@@ -13182,7 +13182,7 @@
     "sku": "30686",
     "price": 299,
     "offer_price": null,
-    "quantity": 25,
+    "quantity": 24,
     "in_stock": true,
     "url": "https://lego.tr/product/30686-lego-duplo-ilk-cicegim-ve-arim",
     "category": "LEGO® DUPLO®"
@@ -13194,7 +13194,7 @@
     "sku": "10460",
     "price": 749,
     "offer_price": null,
-    "quantity": 11,
+    "quantity": 10,
     "in_stock": true,
     "url": "https://lego.tr/product/10460-lego-duplo-yesil-yapim-plakasi-zemin",
     "category": "LEGO® DUPLO®"
@@ -13338,8 +13338,8 @@
     "sku": "10456",
     "price": 1799,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 3,
+    "in_stock": true,
     "url": "https://lego.tr/product/10456-lego-duplo-disney-mcqueenin-docun-garajini-ziyareti",
     "category": "LEGO® DUPLO®"
   },
@@ -13770,8 +13770,8 @@
     "sku": "5164",
     "price": 1159,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 1,
+    "in_stock": true,
     "url": "https://lego.tr/product/10954-lego-duplo-ilk-sayi-treni-saymayi-ogren",
     "category": "LEGO® DUPLO®"
   },
@@ -13830,7 +13830,7 @@
     "sku": "4087",
     "price": 2999,
     "offer_price": null,
-    "quantity": 4,
+    "quantity": 3,
     "in_stock": true,
     "url": "https://lego.tr/product/10914-lego-duplo-classic-luks-yapim-parcasi-kutusu",
     "category": "LEGO® DUPLO®"
@@ -14114,13 +14114,14 @@
   {
     "id": "5103",
     "product_id": 11590,
-    "name": "لگو 10947 LEGO® DUPLO® Town Yarış Arabaları",
+    "name": "10947 LEGO® DUPLO® Town Yarış Arabaları",
     "sku": "5103",
-    "price": 0,
+    "price": 2499,
+    "offer_price": null,
     "quantity": 0,
     "in_stock": false,
     "url": "https://lego.tr/product/10947-lego-duplo-town-yaris-arabalari",
-    "error": "Navigation timeout of 60000 ms exceeded"
+    "category": "LEGO® DUPLO®"
   },
   {
     "id": "4844",
@@ -14225,7 +14226,7 @@
     "sku": "30687",
     "price": 299,
     "offer_price": null,
-    "quantity": 21,
+    "quantity": 18,
     "in_stock": true,
     "url": "https://lego.tr/product/30687-lego-bluey-bluey-cay-partisi",
     "category": "LEGO® Bluey"
@@ -15769,13 +15770,14 @@
   {
     "id": "77118",
     "product_id": 12898,
-    "name": "لگو 77118 LEGO® Sonic the Hedgehog™ Silver'ın Arabası, Knuckles'ın Canavar Kamyonuna Karşı",
+    "name": "77118 LEGO® Sonic the Hedgehog™ Silver'ın Arabası, Knuckles'ın Canavar Kamyonuna Karşı",
     "sku": "77118",
-    "price": 0,
-    "quantity": 0,
-    "in_stock": false,
+    "price": 2399,
+    "offer_price": null,
+    "quantity": 1,
+    "in_stock": true,
     "url": "https://lego.tr/77118-lego-sonic-the-hedgehog-silverin-arabasi-knucklesin-canavar-kamyonuna-karsi",
-    "error": "Navigation timeout of 60000 ms exceeded"
+    "category": "Sonic the Hedgehog™"
   },
   {
     "id": "77117",
@@ -16024,7 +16026,7 @@
     "sku": "77092",
     "price": 18299,
     "offer_price": null,
-    "quantity": 4,
+    "quantity": 3,
     "in_stock": true,
     "url": "https://lego.tr/product/77092-lego-the-legend-of-zelda-great-deku-tree-2si-1-arada",
     "category": "LEGO® Super Mario™"
@@ -16132,7 +16134,7 @@
     "sku": "11606-07028",
     "price": 7499,
     "offer_price": null,
-    "quantity": 127,
+    "quantity": 125,
     "in_stock": true,
     "url": "https://lego.tr/product/11606-07028-herschel-heritage-tote-abstract-bricks",
     "category": "LEGO® Herschel"
@@ -16144,7 +16146,7 @@
     "sku": "11607-07028",
     "price": 8499,
     "offer_price": null,
-    "quantity": 71,
+    "quantity": 74,
     "in_stock": true,
     "url": "https://lego.tr/product/11607-07028-herschel-heritage-duffle-abstract-bricks",
     "category": "LEGO® Herschel"
@@ -16168,7 +16170,7 @@
     "sku": "11603-07029",
     "price": 5399,
     "offer_price": null,
-    "quantity": 79,
+    "quantity": 87,
     "in_stock": true,
     "url": "https://lego.tr/product/11603-07029-herschel-classic-backpack-garden-floral",
     "category": "LEGO® Herschel"
@@ -16180,7 +16182,7 @@
     "sku": "11612-07029",
     "price": 5999,
     "offer_price": null,
-    "quantity": 104,
+    "quantity": 108,
     "in_stock": true,
     "url": "https://lego.tr/product/11612-07029-herschel-retreat-tote-garden-floral",
     "category": "LEGO® Herschel"
@@ -18040,7 +18042,7 @@
     "sku": "20205B-0354",
     "price": 3699,
     "offer_price": null,
-    "quantity": 121,
+    "quantity": 135,
     "in_stock": true,
     "url": "https://lego.tr/20205b-0354-2x2-lego-yapim-parcasi-sirt-cantasi-siyah-cok-renkli",
     "category": " LEGO® Çantalar"
@@ -18052,7 +18054,7 @@
     "sku": "20205B-0140",
     "price": 3699,
     "offer_price": null,
-    "quantity": 26,
+    "quantity": 31,
     "in_stock": true,
     "url": "https://lego.tr/20205b-0140-2x2-lego-yapim-parcasi-sirt-cantasi-koyu-mavi",
     "category": " LEGO® Çantalar"
@@ -18100,7 +18102,7 @@
     "sku": "11377",
     "price": 39999,
     "offer_price": null,
-    "quantity": 38,
+    "quantity": 36,
     "in_stock": true,
     "url": "https://lego.tr/11377-lego-icons-yuzuklerin-efendisi-minas-tirith",
     "category": "LEGO® Icons"
@@ -18184,8 +18186,8 @@
     "sku": "854305",
     "price": 379,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 1,
+    "in_stock": true,
     "url": "https://lego.tr/product/854305-lego-iconic-gumus-minifigur-anahtarlik",
     "category": "Anahtarlıklar"
   },
@@ -18196,7 +18198,7 @@
     "sku": "854234",
     "price": 379,
     "offer_price": null,
-    "quantity": 334,
+    "quantity": 443,
     "in_stock": true,
     "url": "https://lego.tr/product/854234-lego-iconic-biber-kiz-anahtarlik",
     "category": "Anahtarlıklar"
@@ -18220,7 +18222,7 @@
     "sku": "854158",
     "price": 379,
     "offer_price": null,
-    "quantity": 279,
+    "quantity": 329,
     "in_stock": true,
     "url": "https://lego.tr/product/854158-lego-iconic-fransiz-buldogu-adam-anahtarlik",
     "category": "Anahtarlıklar"
@@ -18268,7 +18270,7 @@
     "sku": "3423",
     "price": 379,
     "offer_price": null,
-    "quantity": 299,
+    "quantity": 309,
     "in_stock": true,
     "url": "https://lego.tr/product/850154-2x4-stud-red-anahtarlik",
     "category": "Anahtarlıklar"
@@ -18316,8 +18318,8 @@
     "sku": "3451",
     "price": 379,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 5,
+    "in_stock": true,
     "url": "https://lego.tr/product/853571-hot-dog-guy-anahtarlik",
     "category": "Anahtarlıklar"
   },
@@ -18340,8 +18342,8 @@
     "sku": "11508",
     "price": 869,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 4,
+    "in_stock": true,
     "url": "https://lego.tr/11508-lego-botanicals-papatyalar",
     "category": "Botanical Collection"
   },
@@ -18400,7 +18402,7 @@
     "sku": "10373",
     "price": 3599,
     "offer_price": null,
-    "quantity": 124,
+    "quantity": 123,
     "in_stock": true,
     "url": "https://lego.tr/product/10373-lego-botanicals-mini-bonsai-agaclari",
     "category": "Botanical Collection"
@@ -18436,7 +18438,7 @@
     "sku": "10348",
     "price": 3599,
     "offer_price": null,
-    "quantity": 77,
+    "quantity": 79,
     "in_stock": true,
     "url": "https://lego.tr/product/10348-lego-botanicals-japon-kirmizi-akcaagac-bonsai-agaci",
     "category": "Botanical Collection"
@@ -18460,8 +18462,8 @@
     "sku": "40573",
     "price": 2839,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 10,
+    "in_stock": true,
     "url": "https://lego.tr/product/40573-lego-iconic-yilbasi-agaci",
     "category": "Botanical Collection"
   },
@@ -18508,8 +18510,8 @@
     "sku": "10343",
     "price": 1799,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 5,
+    "in_stock": true,
     "url": "https://lego.tr/product/10343-lego-botanicals-mini-orkide",
     "category": "Botanical Collection"
   },
@@ -18664,7 +18666,7 @@
     "sku": "10464",
     "price": 2999,
     "offer_price": null,
-    "quantity": 10,
+    "quantity": 14,
     "in_stock": true,
     "url": "https://lego.tr/10464-lego-duplo-spidey-takimi-karargahi",
     "category": "LEGO® DUPLO®"
@@ -18688,7 +18690,7 @@
     "sku": "10467",
     "price": 4199,
     "offer_price": null,
-    "quantity": 89,
+    "quantity": 95,
     "in_stock": true,
     "url": "https://lego.tr/10467-lego-duplo-aile-evi",
     "category": "LEGO® DUPLO®"
@@ -18712,7 +18714,7 @@
     "sku": "10469",
     "price": 2399,
     "offer_price": null,
-    "quantity": 21,
+    "quantity": 24,
     "in_stock": true,
     "url": "https://lego.tr/10469-lego-duplo-bluey-pizzaci-kizlar-muffin-ve-bluey",
     "category": "LEGO® DUPLO®"
@@ -18808,7 +18810,7 @@
     "sku": "11216",
     "price": 869,
     "offer_price": null,
-    "quantity": 3,
+    "quantity": 7,
     "in_stock": true,
     "url": "https://lego.tr/11216-lego-bluey-buyukanneler-ile-bingo-ve-bluey",
     "category": "LEGO® Bluey"
@@ -19048,8 +19050,8 @@
     "sku": "21594",
     "price": 2699,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 10,
+    "in_stock": true,
     "url": "https://lego.tr/21594-lego-minecraft-iskelet",
     "category": "Minecraft®"
   },
@@ -19060,7 +19062,7 @@
     "sku": "21595",
     "price": 3599,
     "offer_price": null,
-    "quantity": 2,
+    "quantity": 6,
     "in_stock": true,
     "url": "https://lego.tr/21595-lego-minecraft-ender-ejderhasi",
     "category": "Minecraft®"
@@ -19192,8 +19194,8 @@
     "sku": "30723",
     "price": 299,
     "offer_price": null,
-    "quantity": 32,
-    "in_stock": true,
+    "quantity": 0,
+    "in_stock": false,
     "url": "https://lego.tr/30723-lego-ninjago-ninja-coleun-arabasi",
     "category": "NINJAGO®"
   },
@@ -19276,7 +19278,7 @@
     "sku": "30732",
     "price": 299,
     "offer_price": null,
-    "quantity": 29,
+    "quantity": 28,
     "in_stock": true,
     "url": "https://lego.tr/30732-lego-minecraft-alexin-kamp-atesi-catismasi",
     "category": "Minecraft®"
@@ -19420,8 +19422,8 @@
     "sku": "31381",
     "price": 2099,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 2,
+    "in_stock": true,
     "url": "https://lego.tr/31381-lego-creator-acimasiz-kopek-baligi-ile-hazine-sandigi",
     "category": "Creator 3-in-1"
   },
@@ -19672,7 +19674,7 @@
     "sku": "40920",
     "price": 2599,
     "offer_price": null,
-    "quantity": 8,
+    "quantity": 7,
     "in_stock": true,
     "url": "https://lego.tr/40920-lego-looney-tunes-bugs-bunny",
     "category": "LEGO Iconic"
@@ -19708,7 +19710,7 @@
     "sku": "40953",
     "price": 1499,
     "offer_price": null,
-    "quantity": 7,
+    "quantity": 11,
     "in_stock": true,
     "url": "https://lego.tr/40953-lego-lego-iconic-londra-otobusu",
     "category": "LEGO Iconic"
@@ -19972,7 +19974,7 @@
     "sku": "42682",
     "price": 1459,
     "offer_price": null,
-    "quantity": 4,
+    "quantity": 3,
     "in_stock": true,
     "url": "https://lego.tr/42682-lego-friends-doga-kampi-kulubesi",
     "category": "Friends"
@@ -20188,8 +20190,8 @@
     "sku": "42703",
     "price": 6099,
     "offer_price": null,
-    "quantity": 1,
-    "in_stock": true,
+    "quantity": 0,
+    "in_stock": false,
     "url": "https://lego.tr/42703-lego-friends-deniz-kizi-hiz-treni",
     "category": "Friends"
   },
@@ -20260,7 +20262,7 @@
     "sku": "43014",
     "price": 5399,
     "offer_price": null,
-    "quantity": 121,
+    "quantity": 120,
     "in_stock": true,
     "url": "https://lego.tr/43014-lego-editions-scuderia-ferrari-hp-charles-leclerc-kaski",
     "category": "LEGO® Editions"
@@ -20332,7 +20334,7 @@
     "sku": "43027",
     "price": 1799,
     "offer_price": null,
-    "quantity": 1,
+    "quantity": 6,
     "in_stock": true,
     "url": "https://lego.tr/43027-lego-editions-vini-jr-unutulmaz-futbol-anlari",
     "category": "LEGO® Editions"
@@ -20368,7 +20370,7 @@
     "sku": "43280",
     "price": 1159,
     "offer_price": null,
-    "quantity": 3,
+    "quantity": 7,
     "in_stock": true,
     "url": "https://lego.tr/43280-lego-disney-lilo-ve-stic-ile-plaj-eglencesi",
     "category": "Disney™"
@@ -20404,7 +20406,7 @@
     "sku": "43283",
     "price": 1799,
     "offer_price": null,
-    "quantity": 1,
+    "quantity": 5,
     "in_stock": true,
     "url": "https://lego.tr/43283-lego-disney-sindirella-hayvan-dostlari-satosu",
     "category": "Disney™"
@@ -20788,8 +20790,8 @@
     "sku": "60488",
     "price": 1159,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 1,
+    "in_stock": true,
     "url": "https://lego.tr/60488-lego-city-patates-kizartmasi-kamyonu",
     "category": "City"
   },
@@ -20824,7 +20826,7 @@
     "sku": "60491",
     "price": 1159,
     "offer_price": null,
-    "quantity": 4,
+    "quantity": 12,
     "in_stock": true,
     "url": "https://lego.tr/60491-lego-city-motosiklet-tasiyici",
     "category": "City"
@@ -20884,7 +20886,7 @@
     "sku": "60498",
     "price": 1159,
     "offer_price": null,
-    "quantity": 5,
+    "quantity": 4,
     "in_stock": true,
     "url": "https://lego.tr/60498-lego-city-traktor",
     "category": "City"
@@ -21076,7 +21078,7 @@
     "sku": "71851",
     "price": 579,
     "offer_price": null,
-    "quantity": 11,
+    "quantity": 15,
     "in_stock": true,
     "url": "https://lego.tr/71851-lego-ninjago-kainin-ejderha-robotu-savas-paketi",
     "category": "NINJAGO®"
@@ -21112,8 +21114,8 @@
     "sku": "71855",
     "price": 2699,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 2,
+    "in_stock": true,
     "url": "https://lego.tr/71855-lego-ninjago-ninja-ejderha-riyunun-savasi",
     "category": "NINJAGO®"
   },
@@ -21148,7 +21150,7 @@
     "sku": "71858",
     "price": 6099,
     "offer_price": null,
-    "quantity": 2,
+    "quantity": 1,
     "in_stock": true,
     "url": "https://lego.tr/71858-lego-ninjago-dort-silah-demircisi-15-yil-donumu",
     "category": "NINJAGO®"
@@ -21268,7 +21270,7 @@
     "sku": "75442",
     "price": 15299,
     "offer_price": null,
-    "quantity": 40,
+    "quantity": 39,
     "in_stock": true,
     "url": "https://lego.tr/75442-lego-star-wars-mandalorianin-n-1-starfighteri",
     "category": "Star Wars™"
@@ -21316,7 +21318,7 @@
     "sku": "75446",
     "price": 7899,
     "offer_price": null,
-    "quantity": 8,
+    "quantity": 7,
     "in_stock": true,
     "url": "https://lego.tr/75446-lego-star-wars-grogu-mandalorlu-cirak",
     "category": "Star Wars™"
@@ -21544,8 +21546,8 @@
     "sku": "76466",
     "price": 9799,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 1,
+    "in_stock": true,
     "url": "https://lego.tr/76466-lego-harry-potter-felsefe-tasi-koleksiyoncu-versiyonu",
     "category": "Harry Potter™"
   },
@@ -21568,8 +21570,8 @@
     "sku": "76469",
     "price": 2099,
     "offer_price": null,
-    "quantity": 1,
-    "in_stock": true,
+    "quantity": 0,
+    "in_stock": false,
     "url": "https://lego.tr/76469-lego-harry-potter-ozgur-ev-cini-dobby",
     "category": "Harry Potter™"
   },
@@ -21592,8 +21594,8 @@
     "sku": "77252",
     "price": 1699,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 24,
+    "in_stock": true,
     "url": "https://lego.tr/77252-lego-speed-champions-f1-filminden-apxgp-team-yaris-arabasi",
     "category": "Speed Champions"
   },
@@ -21628,7 +21630,7 @@
     "sku": "77255",
     "price": 1699,
     "offer_price": null,
-    "quantity": 60,
+    "quantity": 59,
     "in_stock": true,
     "url": "https://lego.tr/77255-lego-speed-champions-disney-simsek-mcqueen",
     "category": "Speed Champions"
@@ -21820,7 +21822,7 @@
     "sku": "20187-1918 ",
     "price": 1499,
     "offer_price": null,
-    "quantity": 6,
+    "quantity": 16,
     "in_stock": true,
     "url": "https://lego.tr/20187-1918-lego-3d-yuvarlak-canta-lego-minifigur",
     "category": " LEGO® Çantalar"
@@ -22108,8 +22110,8 @@
     "sku": "76346",
     "price": 6099,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 2,
+    "in_stock": true,
     "url": "https://lego.tr/76346-lego-marvel-orumcek-adam-kahraman-figuru",
     "category": "Marvel"
   },
@@ -22240,7 +22242,7 @@
     "sku": "76478",
     "price": 7299,
     "offer_price": null,
-    "quantity": 7,
+    "quantity": 8,
     "in_stock": true,
     "url": "https://lego.tr/76478-lego-harry-potter-kitaplik-dekoru-dumbledoreun-ofisi",
     "category": "Harry Potter™"
@@ -22372,7 +22374,7 @@
     "sku": "20376-2607",
     "price": 2299,
     "offer_price": null,
-    "quantity": 88,
+    "quantity": 94,
     "in_stock": true,
     "url": "https://lego.tr/20376-2607-explorer-sirt-cantasi-renkli-lego-yapim-parcasi",
     "category": " LEGO® Çantalar"
@@ -22384,7 +22386,7 @@
     "sku": "20376-2611",
     "price": 2299,
     "offer_price": null,
-    "quantity": 3,
+    "quantity": 10,
     "in_stock": true,
     "url": "https://lego.tr/20376-2611-explorer-sirt-cantasi-kirmizi-lego-yapim-parcasi",
     "category": " LEGO® Çantalar"
@@ -22408,8 +22410,8 @@
     "sku": "20323-0354",
     "price": 1999,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 2,
+    "in_stock": true,
     "url": "https://lego.tr/20323-0354-premium-1x1-lego-yapim-parcasi-capraz-canta-siyah-cok-renkli",
     "category": " LEGO® Çantalar"
   },
@@ -22420,7 +22422,7 @@
     "sku": "20281-2607",
     "price": 1299,
     "offer_price": null,
-    "quantity": 22,
+    "quantity": 23,
     "in_stock": true,
     "url": "https://lego.tr/20281-2607-orta-boy-cocuk-sirt-cantasi-renkli-lego-yapim-parcasi",
     "category": " LEGO® Çantalar"
@@ -22540,8 +22542,8 @@
     "sku": "20372-2607",
     "price": 1199,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 1,
+    "in_stock": true,
     "url": "https://lego.tr/20372-2607-cok-amacli-aksesuar-ve-kalemlik-renkli-lego-yapim-parcasi",
     "category": " LEGO® Çantalar"
   },
@@ -22564,8 +22566,8 @@
     "sku": "20373-2607",
     "price": 1099,
     "offer_price": null,
-    "quantity": 0,
-    "in_stock": false,
+    "quantity": 4,
+    "in_stock": true,
     "url": "https://lego.tr/20373-2607-buyuk-boy-capraz-canta-renkli-lego-yapim-parcasi",
     "category": " LEGO® Çantalar"
   },
@@ -22600,7 +22602,7 @@
     "sku": "20374-2611",
     "price": 999,
     "offer_price": null,
-    "quantity": 1,
+    "quantity": 6,
     "in_stock": true,
     "url": "https://lego.tr/20374-2611-silindir-capraz-canta-kirmizi-lego-yapim-parcasi",
     "category": " LEGO® Çantalar"
@@ -22612,7 +22614,7 @@
     "sku": "20375-2607",
     "price": 1699,
     "offer_price": null,
-    "quantity": 50,
+    "quantity": 49,
     "in_stock": true,
     "url": "https://lego.tr/20375-2607-colorblock-sirt-cantasi-renkli-lego-yapim-parcasi",
     "category": " LEGO® Çantalar"
@@ -22672,7 +22674,7 @@
     "sku": "20320-0001",
     "price": 1499,
     "offer_price": null,
-    "quantity": 28,
+    "quantity": 38,
     "in_stock": true,
     "url": "https://lego.tr/20320-0001-premium-1x1-mini-lego-yapim-parcasi-capraz-canta-beyaz",
     "category": " LEGO® Çantalar"
@@ -22780,7 +22782,7 @@
     "sku": "11212",
     "price": 869,
     "offer_price": null,
-    "quantity": 4,
+    "quantity": 3,
     "in_stock": true,
     "url": "https://lego.tr/11212-lego-gabbys-dollhouse-peri-kedinin-bahce-evi",
     "category": "LEGO® Gabby's Dollhouse"
@@ -22792,7 +22794,7 @@
     "sku": "11214",
     "price": 2099,
     "offer_price": null,
-    "quantity": 7,
+    "quantity": 6,
     "in_stock": true,
     "url": "https://lego.tr/11214-lego-gabbys-dollhouse-peri-hiz-treni-ve-cay-partisi",
     "category": "LEGO® Gabby's Dollhouse"
