@@ -10,8 +10,8 @@
     "id": "2840",
     "name": "10698 LEGO Classic Büyük Boy Yaratıcı Yapım Kutusu",
     "price": 2999,
-    "in_stock": true,
-    "quantity": 4
+    "in_stock": false,
+    "quantity": 0
   },
   "2850": {
     "id": "2850",
@@ -60,7 +60,7 @@
     "name": "60198 LEGO City Kargo Treni",
     "price": 11999,
     "in_stock": true,
-    "quantity": 7
+    "quantity": 6
   },
   "3422": {
     "id": "3422",
@@ -94,8 +94,8 @@
     "id": "3438",
     "name": "853234 2x2 LEGO Kutu Kırmızı V46",
     "price": 699,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 4
   },
   "3439": {
     "id": "3439",
@@ -123,7 +123,7 @@
     "name": "853571 Hot Dog Guy Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 5
+    "quantity": 50
   },
   "3720": {
     "id": "3720",
@@ -143,8 +143,8 @@
     "id": "3958",
     "name": "853946 Stormtrooper Anahtarlık",
     "price": 379,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 31
   },
   "3964": {
     "id": "3964",
@@ -157,8 +157,8 @@
     "id": "3978",
     "name": "853968 LEGO®  Disney Frozen 2 Elsa Anahtarlık",
     "price": 379,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 9
   },
   "4086": {
     "id": "4086",
@@ -361,7 +361,7 @@
     "name": "854114 LEGO Harry Potter Harry Potter™ Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 518
+    "quantity": 568
   },
   "5055": {
     "id": "5055",
@@ -556,15 +556,15 @@
     "id": "5457",
     "name": "854111 LEGO | Disney Donald Duck Anahtarlık",
     "price": 379,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 19
   },
   "5538": {
     "id": "5538",
     "name": "854191 LEGO | Disney Winnie the Pooh Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 28
+    "quantity": 29
   },
   "5540": {
     "id": "5540",
@@ -669,7 +669,7 @@
     "name": "10309 LEGO® Botanicals Sukulentler",
     "price": 2999,
     "in_stock": true,
-    "quantity": 207
+    "quantity": 215
   },
   "10311": {
     "id": "10311",
@@ -774,7 +774,7 @@
     "name": "10328 LEGO® Botanicals Gül Buketi",
     "price": 3599,
     "in_stock": true,
-    "quantity": 5
+    "quantity": 4
   },
   "10329": {
     "id": "10329",
@@ -844,7 +844,7 @@
     "name": "10340 LEGO® Botanicals Çelenk",
     "price": 6099,
     "in_stock": true,
-    "quantity": 381
+    "quantity": 384
   },
   "10341": {
     "id": "10341",
@@ -864,8 +864,8 @@
     "id": "10343",
     "name": "10343 LEGO® Botanicals Mini Orkide",
     "price": 1799,
-    "in_stock": true,
-    "quantity": 4
+    "in_stock": false,
+    "quantity": 0
   },
   "10344": {
     "id": "10344",
@@ -913,8 +913,8 @@
     "id": "10351",
     "name": "10351 LEGO® Icons Sherlock Holmes: Kitaplık Dekoru",
     "price": 7499,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "10352": {
     "id": "10352",
@@ -984,7 +984,7 @@
     "name": "10361 LEGO® Icons Yılbaşı Ekspresi Treni",
     "price": 7499,
     "in_stock": true,
-    "quantity": 1
+    "quantity": 7
   },
   "10362": {
     "id": "10362",
@@ -1026,7 +1026,7 @@
     "name": "10368 LEGO® Botanicals Krizantem",
     "price": 1799,
     "in_stock": true,
-    "quantity": 14
+    "quantity": 20
   },
   "10369": {
     "id": "10369",
@@ -1466,8 +1466,8 @@
     "id": "10473",
     "name": "10473 LEGO® DUPLO® Hortumlu İtfaiye Aracı ve İtfaiyeci",
     "price": 1799,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 1
   },
   "10474": {
     "id": "10474",
@@ -1578,8 +1578,8 @@
     "id": "10796",
     "name": "10796 LEGO® Gabby's Dollhouse Gabby'nin Kedicik Bakım Odası",
     "price": 2499,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 1
   },
   "10797": {
     "id": "10797",
@@ -1845,7 +1845,7 @@
     "name": "11024 LEGO Classic Gri Plaka  (Zemin)",
     "price": 869,
     "in_stock": true,
-    "quantity": 22
+    "quantity": 21
   },
   "11025": {
     "id": "11025",
@@ -2103,8 +2103,8 @@
     "id": "11217",
     "name": "11217 LEGO® Bluey Parçalarla İnşa Edilen Bluey Ailesi",
     "price": 4199,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 3
   },
   "11221": {
     "id": "11221",
@@ -2139,7 +2139,7 @@
     "name": "11373 LEGO® Icons Yüzüklerin Efendisi: Sauron'un Miğferi",
     "price": 4499,
     "in_stock": true,
-    "quantity": 16
+    "quantity": 23
   },
   "11374": {
     "id": "11374",
@@ -2230,7 +2230,7 @@
     "name": "11503 LEGO® Botanicals Çiçek Duvarı",
     "price": 5399,
     "in_stock": true,
-    "quantity": 50
+    "quantity": 53
   },
   "11504": {
     "id": "11504",
@@ -2272,7 +2272,7 @@
     "name": "11509 LEGO® Botanicals Çiçekli Kaktüs",
     "price": 1799,
     "in_stock": true,
-    "quantity": 5
+    "quantity": 4
   },
   "11510": {
     "id": "11510",
@@ -2293,7 +2293,7 @@
     "name": "11512 LEGO® Botanicals Salon Sarmaşığı",
     "price": 3599,
     "in_stock": true,
-    "quantity": 170
+    "quantity": 169
   },
   "11513": {
     "id": "11513",
@@ -2642,8 +2642,8 @@
     "id": "21333",
     "name": "21333 LEGO Ideas Vincent van Gogh - Yıldızlı Gece",
     "price": 10499,
-    "in_stock": true,
-    "quantity": 5
+    "in_stock": false,
+    "quantity": 0
   },
   "21335": {
     "id": "21335",
@@ -2811,7 +2811,7 @@
     "name": "21360 LEGO® LEGO Ideas Willy Wonka ve Çikolata Fabrikası",
     "price": 13499,
     "in_stock": true,
-    "quantity": 16
+    "quantity": 22
   },
   "21361": {
     "id": "21361",
@@ -3000,7 +3000,7 @@
     "name": "21598 LEGO® Minecraft® Su Altı Macerası",
     "price": 1799,
     "in_stock": true,
-    "quantity": 2
+    "quantity": 8
   },
   "30510": {
     "id": "30510",
@@ -3140,7 +3140,7 @@
     "name": "30664 LEGO® City Polis Arazi Aracı",
     "price": 299,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 2
   },
   "30665": {
     "id": "30665",
@@ -3252,7 +3252,7 @@
     "name": "30687 LEGO® Bluey Bluey Çay Partisi",
     "price": 299,
     "in_stock": true,
-    "quantity": 18
+    "quantity": 15
   },
   "30688": {
     "id": "30688",
@@ -3286,15 +3286,15 @@
     "id": "30692",
     "name": "30692 LEGO® Creator 3’ü 1 Arada Noel Baba ile Baca Eğlencesi",
     "price": 299,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 41
   },
   "30693": {
     "id": "30693",
     "name": "30693 LEGO® City Polis Jet Ski",
     "price": 299,
     "in_stock": true,
-    "quantity": 29
+    "quantity": 28
   },
   "30694": {
     "id": "30694",
@@ -3314,8 +3314,8 @@
     "id": "30696",
     "name": "30696 LEGO® Friends Autumn'un Waffle Standı",
     "price": 299,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "30697": {
     "id": "30697",
@@ -3343,7 +3343,7 @@
     "name": "30700 LEGO® NINJAGO® Arin ile Ejderinsan Savaşı",
     "price": 299,
     "in_stock": true,
-    "quantity": 60
+    "quantity": 59
   },
   "30701": {
     "id": "30701",
@@ -3419,8 +3419,8 @@
     "id": "30713",
     "name": "30713 LEGO® Bluey Bingo ile Şık Restoran",
     "price": 299,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 6
   },
   "30714": {
     "id": "30714",
@@ -3461,29 +3461,29 @@
     "id": "30719",
     "name": "30719 LEGO® City Go Kart Yarışçısı",
     "price": 299,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 10
   },
   "30720": {
     "id": "30720",
     "name": "30720 LEGO® │ Disney Princess Ariel ve Flounder'ın Müzikli Doğum Günü Eğlencesi",
     "price": 299,
     "in_stock": true,
-    "quantity": 6
+    "quantity": 5
   },
   "30721": {
     "id": "30721",
     "name": "30721 LEGO® Friends Güllü Çiçek Standı",
     "price": 299,
     "in_stock": true,
-    "quantity": 19
+    "quantity": 18
   },
   "30722": {
     "id": "30722",
     "name": "30722 LEGO® Friends Bahçe Tavşan Evi",
     "price": 299,
     "in_stock": true,
-    "quantity": 30
+    "quantity": 29
   },
   "30723": {
     "id": "30723",
@@ -3609,7 +3609,7 @@
     "name": "31134 LEGO® Creator Uzay Mekiği",
     "price": 579,
     "in_stock": true,
-    "quantity": 4
+    "quantity": 3
   },
   "31136": {
     "id": "31136",
@@ -3875,7 +3875,7 @@
     "name": "31174 LEGO® Creator Retro Telefon",
     "price": 1799,
     "in_stock": true,
-    "quantity": 5
+    "quantity": 1
   },
   "31175": {
     "id": "31175",
@@ -3994,7 +3994,7 @@
     "name": "31378 LEGO® Creator Uzay Keşif Teleskobu",
     "price": 2099,
     "in_stock": true,
-    "quantity": 5
+    "quantity": 49
   },
   "31379": {
     "id": "31379",
@@ -4050,14 +4050,14 @@
     "name": "31386 LEGO® Creator Vahşi Hayvanlar: Görkemli Aslan",
     "price": 3899,
     "in_stock": true,
-    "quantity": 77
+    "quantity": 85
   },
   "31387": {
     "id": "31387",
     "name": "31387 LEGO® Creator İkonik Korsan Gemisi",
     "price": 6099,
     "in_stock": true,
-    "quantity": 70
+    "quantity": 73
   },
   "31388": {
     "id": "31388",
@@ -4099,7 +4099,7 @@
     "name": "31393 LEGO® Creator Ormanı Hayvanları: Gri Kurt",
     "price": 2999,
     "in_stock": true,
-    "quantity": 10
+    "quantity": 28
   },
   "31394": {
     "id": "31394",
@@ -4127,7 +4127,7 @@
     "name": "40519 LEGO Creator New York Kartpostalı",
     "price": 1049,
     "in_stock": true,
-    "quantity": 14
+    "quantity": 12
   },
   "40547": {
     "id": "40547",
@@ -4148,7 +4148,7 @@
     "name": "40573 LEGO Iconic Yılbaşı Ağacı",
     "price": 2839,
     "in_stock": true,
-    "quantity": 8
+    "quantity": 3
   },
   "40613": {
     "id": "40613",
@@ -4218,7 +4218,7 @@
     "name": "40638 LEGO® Iconic Kalp Süsü",
     "price": 949,
     "in_stock": true,
-    "quantity": 4
+    "quantity": 3
   },
   "40647": {
     "id": "40647",
@@ -4323,7 +4323,7 @@
     "name": "40675 LEGO® Star Wars™ Klon Komutanı Cody™",
     "price": 939,
     "in_stock": true,
-    "quantity": 9
+    "quantity": 3
   },
   "40676": {
     "id": "40676",
@@ -4386,7 +4386,7 @@
     "name": "40749 LEGO® BrickHeadz | Disney Pixar Neşe, Üzüntü ve Kaygı",
     "price": 1499,
     "in_stock": true,
-    "quantity": 26
+    "quantity": 25
   },
   "40750": {
     "id": "40750",
@@ -4470,7 +4470,7 @@
     "name": "40798 LEGO® Disney Pixar Kırmızı Panda Mei",
     "price": 939,
     "in_stock": true,
-    "quantity": 10
+    "quantity": 4
   },
   "40799": {
     "id": "40799",
@@ -4491,7 +4491,7 @@
     "name": "40801 LEGO® Stranger Things Mike, Dustin, Lucas ve Will Figürleri",
     "price": 2799,
     "in_stock": true,
-    "quantity": 10
+    "quantity": 9
   },
   "40802": {
     "id": "40802",
@@ -4533,7 +4533,7 @@
     "name": "40861 LEGO® Disney Classic Sulley, Mike ve Boo Figürleri",
     "price": 1699,
     "in_stock": true,
-    "quantity": 17
+    "quantity": 15
   },
   "40863": {
     "id": "40863",
@@ -4561,7 +4561,7 @@
     "name": "40871 LEGO® LEGO Iconic Hediye Kutusu Kutlaması",
     "price": 1399,
     "in_stock": true,
-    "quantity": 14
+    "quantity": 13
   },
   "40872": {
     "id": "40872",
@@ -4602,8 +4602,8 @@
     "id": "40883",
     "name": "40883 LEGO® LEGO Iconic Cadılar Bayramı Kafatası Mumu",
     "price": 1499,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 2
   },
   "40884": {
     "id": "40884",
@@ -4624,14 +4624,14 @@
     "name": "40920 LEGO® Looney Tunes Bugs Bunny",
     "price": 2599,
     "in_stock": true,
-    "quantity": 7
+    "quantity": 5
   },
   "40921": {
     "id": "40921",
     "name": "40921 LEGO® LEGO Iconic Büyük Mavi Astronot Minifigürü",
     "price": 3799,
     "in_stock": true,
-    "quantity": 32
+    "quantity": 37
   },
   "40922": {
     "id": "40922",
@@ -4645,7 +4645,7 @@
     "name": "40953 LEGO® LEGO Iconic Londra Otobüsü",
     "price": 1499,
     "in_stock": true,
-    "quantity": 11
+    "quantity": 9
   },
   "40954": {
     "id": "40954",
@@ -4995,7 +4995,7 @@
     "name": "42154 LEGO® Technic 2022 Ford GT",
     "price": 7299,
     "in_stock": true,
-    "quantity": 5
+    "quantity": 3
   },
   "42155": {
     "id": "42155",
@@ -5177,7 +5177,7 @@
     "name": "42182 LEGO® Technic NASA Apollo Ay Taşıtı - LRV",
     "price": 14099,
     "in_stock": true,
-    "quantity": 17
+    "quantity": 18
   },
   "42184": {
     "id": "42184",
@@ -5261,7 +5261,7 @@
     "name": "42207 LEGO® Technic Ferrari SF-24 F1 Araba",
     "price": 13999,
     "in_stock": true,
-    "quantity": 4
+    "quantity": 3
   },
   "42208": {
     "id": "42208",
@@ -5296,7 +5296,7 @@
     "name": "42212 LEGO® Technic Ferrari FXX K",
     "price": 3599,
     "in_stock": true,
-    "quantity": 2
+    "quantity": 1
   },
   "42213": {
     "id": "42213",
@@ -5352,7 +5352,7 @@
     "name": "42221 LEGO® Technic NASA Artemis Uzay Fırlatma Sistemi Roketi",
     "price": 3599,
     "in_stock": true,
-    "quantity": 15
+    "quantity": 30
   },
   "42222": {
     "id": "42222",
@@ -5512,8 +5512,8 @@
     "id": "42606",
     "name": "42606 LEGO® Friends Mobil Pastane",
     "price": 599,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "42607": {
     "id": "42607",
@@ -5673,8 +5673,8 @@
     "id": "42634",
     "name": "42634 LEGO® Friends At ve Midilli Römorku",
     "price": 1099,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "42635": {
     "id": "42635",
@@ -5737,7 +5737,7 @@
     "name": "42643 LEGO® Friends Pamuk Şeker Standı ve Scooter",
     "price": 649,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 2
   },
   "42644": {
     "id": "42644",
@@ -5772,7 +5772,7 @@
     "name": "42648 LEGO® Friends Panda Barınağı Hayvan Bakımı",
     "price": 1799,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 2
   },
   "42649": {
     "id": "42649",
@@ -5877,7 +5877,7 @@
     "name": "42665 LEGO® Friends Yavru Köpek Oyun Parkı",
     "price": 579,
     "in_stock": true,
-    "quantity": 4
+    "quantity": 3
   },
   "42666": {
     "id": "42666",
@@ -5975,21 +5975,21 @@
     "name": "42681 LEGO® Friends Axolotl Macera Teknesi",
     "price": 579,
     "in_stock": true,
-    "quantity": 73
+    "quantity": 72
   },
   "42682": {
     "id": "42682",
     "name": "42682 LEGO® Friends Doğa Kampı Kulübesi",
     "price": 1459,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 2
   },
   "42684": {
     "id": "42684",
     "name": "42684 LEGO® Friends Renkli Düşler Kafe",
     "price": 2399,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 3
   },
   "42685": {
     "id": "42685",
@@ -6009,8 +6009,8 @@
     "id": "42687",
     "name": "42687 LEGO® Friends Liann'in Aile Evi",
     "price": 4199,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 12
   },
   "42688": {
     "id": "42688",
@@ -6031,7 +6031,7 @@
     "name": "42690 LEGO® Friends Orman Çay Partisi",
     "price": 579,
     "in_stock": true,
-    "quantity": 9
+    "quantity": 8
   },
   "42691": {
     "id": "42691",
@@ -6045,7 +6045,7 @@
     "name": "42692 LEGO® Friends Dondurma ve Balon Standı",
     "price": 579,
     "in_stock": true,
-    "quantity": 24
+    "quantity": 23
   },
   "42693": {
     "id": "42693",
@@ -6059,7 +6059,7 @@
     "name": "42694 LEGO® Friends Pizza Kamyonu",
     "price": 869,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 7
   },
   "42695": {
     "id": "42695",
@@ -6149,8 +6149,8 @@
     "id": "43011",
     "name": "43011 LEGO® Editions Lionel Messi – Unutulmaz Futbol Anları",
     "price": 1799,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 3
   },
   "43012": {
     "id": "43012",
@@ -6164,7 +6164,7 @@
     "name": "43013 LEGO® Editions Kylian Mbappé – Unutulmaz Futbol Anları",
     "price": 1799,
     "in_stock": true,
-    "quantity": 13
+    "quantity": 18
   },
   "43014": {
     "id": "43014",
@@ -6668,7 +6668,7 @@
     "name": "43276 LEGO®  | Disney Princess Pamuk Prenses’in Takı Kutusu",
     "price": 2899,
     "in_stock": true,
-    "quantity": 5
+    "quantity": 3
   },
   "43277": {
     "id": "43277",
@@ -7031,8 +7031,8 @@
     "id": "60370",
     "name": "60370 LEGO® City Polis Merkezi Takibi",
     "price": 1349,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 1
   },
   "60373": {
     "id": "60373",
@@ -7647,8 +7647,8 @@
     "id": "60474",
     "name": "60474 LEGO® City VCARB ve Sauber Yarış Arabalı F1® Gridi",
     "price": 1899,
-    "in_stock": true,
-    "quantity": 22
+    "in_stock": false,
+    "quantity": 0
   },
   "60475": {
     "id": "60475",
@@ -7704,7 +7704,7 @@
     "name": "60484 LEGO® City Araçlar – Video Oyunu Yarış Arabası",
     "price": 579,
     "in_stock": true,
-    "quantity": 2
+    "quantity": 1
   },
   "60485": {
     "id": "60485",
@@ -7718,7 +7718,7 @@
     "name": "60486 LEGO® City Elektrikli Süper Araba",
     "price": 579,
     "in_stock": true,
-    "quantity": 5
+    "quantity": 4
   },
   "60487": {
     "id": "60487",
@@ -7760,7 +7760,7 @@
     "name": "60492 LEGO® City Yolcu Jeti",
     "price": 1799,
     "in_stock": true,
-    "quantity": 8
+    "quantity": 7
   },
   "60493": {
     "id": "60493",
@@ -7928,7 +7928,7 @@
     "name": "71052 LEGO® Minifigures Seri 29",
     "price": 229,
     "in_stock": true,
-    "quantity": 132
+    "quantity": 240
   },
   "71426": {
     "id": "71426",
@@ -8067,8 +8067,8 @@
     "id": "71481",
     "name": "71481 LEGO® DREAMZzz Izzie'nin Düş Hayvanları",
     "price": 2499,
-    "in_stock": true,
-    "quantity": 4
+    "in_stock": false,
+    "quantity": 0
   },
   "71483": {
     "id": "71483",
@@ -8095,8 +8095,8 @@
     "id": "71486",
     "name": "71486 LEGO® DREAMZzz Nocturnia Kalesi",
     "price": 12999,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 2
   },
   "71487": {
     "id": "71487",
@@ -8383,7 +8383,7 @@
     "name": "71811 LEGO® NINJAGO Arin'in Ninja Arazi Buggy Arabası",
     "price": 3099,
     "in_stock": true,
-    "quantity": 7
+    "quantity": 4
   },
   "71812": {
     "id": "71812",
@@ -8551,7 +8551,7 @@
     "name": "71838 LEGO® NINJAGO® Kai'nin Motosiklet Hız Yarışı",
     "price": 579,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 2
   },
   "71839": {
     "id": "71839",
@@ -8564,8 +8564,8 @@
     "id": "71840",
     "name": "71840 LEGO® NINJAGO® Rogue ile Drix Yarış Arabası Düellosu",
     "price": 1159,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 3
   },
   "71841": {
     "id": "71841",
@@ -8607,14 +8607,14 @@
     "name": "71846 LEGO® NINJAGO® Ateş Şövalyesi Robotu",
     "price": 7299,
     "in_stock": true,
-    "quantity": 5
+    "quantity": 4
   },
   "71847": {
     "id": "71847",
     "name": "71847 LEGO® NINJAGO® Muhafız Ejderha",
     "price": 9099,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 2
   },
   "71848": {
     "id": "71848",
@@ -8642,7 +8642,7 @@
     "name": "71851 LEGO® NINJAGO® Kai'nin Ejderha Robotu Savaş Paketi",
     "price": 579,
     "in_stock": true,
-    "quantity": 15
+    "quantity": 35
   },
   "71853": {
     "id": "71853",
@@ -8718,15 +8718,15 @@
     "id": "71863",
     "name": "71863 LEGO® NINJAGO® Zilvar ve Ejderha Canavar Grimtak",
     "price": 1159,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 5
   },
   "71864": {
     "id": "71864",
     "name": "71864 LEGO® NINJAGO® Kai ve Cole'un Birleşen Araçları",
     "price": 1799,
     "in_stock": true,
-    "quantity": 9
+    "quantity": 8
   },
   "71865": {
     "id": "71865",
@@ -8775,7 +8775,7 @@
     "name": "71872 LEGO® NINJAGO® Ultra Ejderha Savaşı",
     "price": 12199,
     "in_stock": true,
-    "quantity": 12
+    "quantity": 13
   },
   "72050": {
     "id": "72050",
@@ -9355,8 +9355,8 @@
     "id": "75406",
     "name": "75406 LEGO® Star Wars™ Kylo Ren’in Komuta Mekiği",
     "price": 4199,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "75407": {
     "id": "75407",
@@ -9663,8 +9663,8 @@
     "id": "75641",
     "name": "75641 LEGO® ONE PIECE Dr. Hiriluk'un Sığınağı",
     "price": 1799,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 6
   },
   "75642": {
     "id": "75642",
@@ -9916,7 +9916,7 @@
     "name": "76277 LEGO® Marvel War Machine Robot Zırhı",
     "price": 899,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 2
   },
   "76278": {
     "id": "76278",
@@ -10202,15 +10202,15 @@
     "id": "76324",
     "name": "76324 LEGO® | Marvel Örümcek Adam, Oscorp’a Karşı",
     "price": 7899,
-    "in_stock": true,
-    "quantity": 2
+    "in_stock": false,
+    "quantity": 0
   },
   "76325": {
     "id": "76325",
     "name": "76325 LEGO® | Marvel Avengers: Ultron Çağı Quinjet",
     "price": 7299,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "76326": {
     "id": "76326",
@@ -10300,8 +10300,8 @@
     "id": "76338",
     "name": "76338 LEGO® | Marvel Robot Savaşı: Örümcek Adam, Doktor Oktopus’a Karşı",
     "price": 1799,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 29
   },
   "76339": {
     "id": "76339",
@@ -10427,7 +10427,7 @@
     "name": "76424 LEGO® Harry Potter Uçan Ford Anglia™",
     "price": 869,
     "in_stock": true,
-    "quantity": 12
+    "quantity": 11
   },
   "76425": {
     "id": "76425",
@@ -10566,15 +10566,15 @@
     "id": "76445",
     "name": "76445 LEGO® Harry Potter™ Hogwarts™ Şatosu: Bitkibilim Dersi",
     "price": 2999,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 5
   },
   "76446": {
     "id": "76446",
     "name": "76446 LEGO® Harry Potter™ Hızır Otobüs Macerası",
     "price": 2999,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 2
   },
   "76447": {
     "id": "76447",
@@ -10651,7 +10651,7 @@
     "name": "76458 LEGO® Harry Potter™ Thestral Ailesi",
     "price": 4199,
     "in_stock": true,
-    "quantity": 30
+    "quantity": 23
   },
   "76459": {
     "id": "76459",
@@ -10699,8 +10699,8 @@
     "id": "76466",
     "name": "76466 LEGO® Harry Potter™ Felsefe Taşı – Koleksiyoncu Versiyonu",
     "price": 9799,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "76467": {
     "id": "76467",
@@ -10713,8 +10713,8 @@
     "id": "76469",
     "name": "76469 LEGO® Harry Potter™ Özgür Ev Cini Dobby™",
     "price": 2099,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 6
   },
   "76470": {
     "id": "76470",
@@ -10826,7 +10826,7 @@
     "name": "76919 LEGO® Speed Champions 2023 McLaren Formula 1 Yarış Arabası",
     "price": 1699,
     "in_stock": true,
-    "quantity": 48
+    "quantity": 36
   },
   "76920": {
     "id": "76920",
@@ -10846,8 +10846,8 @@
     "id": "76922",
     "name": "76922 LEGO® Speed Champions BMW M4 GT3 ve BMW M Hybrid V8 Yarış Arabaları",
     "price": 3199,
-    "in_stock": true,
-    "quantity": 7
+    "in_stock": false,
+    "quantity": 0
   },
   "76923": {
     "id": "76923",
@@ -10868,14 +10868,14 @@
     "name": "76925 LEGO® Speed Champions Aston Martin Güvenlik Aracı ve AMR23",
     "price": 3199,
     "in_stock": true,
-    "quantity": 16
+    "quantity": 4
   },
   "76934": {
     "id": "76934",
     "name": "76934 LEGO® Speed Champions Ferrari F40 Süper Araba",
     "price": 1699,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 1
   },
   "76935": {
     "id": "76935",
@@ -11232,14 +11232,14 @@
     "name": "77056 LEGO® Animal Crossing™ Blathers Müze Koleksiyonu",
     "price": 4799,
     "in_stock": true,
-    "quantity": 16
+    "quantity": 18
   },
   "77057": {
     "id": "77057",
     "name": "77057 LEGO® Animal Crossing™ Yaratıcı Evler: Eğlenceli Mevsimler",
     "price": 5399,
     "in_stock": true,
-    "quantity": 17
+    "quantity": 20
   },
   "77058": {
     "id": "77058",
@@ -11288,7 +11288,7 @@
     "name": "77075 LEGO® Fortnite® Muzaffer ve Tamirci Çırağı'nın Kampı",
     "price": 1159,
     "in_stock": true,
-    "quantity": 1
+    "quantity": 2
   },
   "77076": {
     "id": "77076",
@@ -11358,7 +11358,7 @@
     "name": "77117 LEGO® Sonic the Hedgehog™ Sonic: Şimşek Araba",
     "price": 579,
     "in_stock": true,
-    "quantity": 6
+    "quantity": 5
   },
   "77118": {
     "id": "77118",
@@ -11407,21 +11407,21 @@
     "name": "77241 LEGO® Speed Champions Daha Hızlı Daha Öfkeli Honda S2000",
     "price": 1699,
     "in_stock": true,
-    "quantity": 536
+    "quantity": 538
   },
   "77242": {
     "id": "77242",
     "name": "77242 LEGO® Speed Champions Ferrari SF-24 F1® Yarış Arabası",
     "price": 1699,
     "in_stock": true,
-    "quantity": 157
+    "quantity": 153
   },
   "77243": {
     "id": "77243",
     "name": "77243 LEGO® Speed Champions Oracle Red Bull Racing RB20 F1® Yarış Arabası",
     "price": 1699,
     "in_stock": true,
-    "quantity": 21
+    "quantity": 20
   },
   "77244": {
     "id": "77244",
@@ -11448,8 +11448,8 @@
     "id": "77247",
     "name": "77247 LEGO® Speed Champions KICK Sauber F1® Team C44 Yarış Arabası",
     "price": 1699,
-    "in_stock": true,
-    "quantity": 15
+    "in_stock": false,
+    "quantity": 0
   },
   "77248": {
     "id": "77248",
@@ -11484,7 +11484,7 @@
     "name": "77252 LEGO® Speed Champions F1® Filminden APXGP Team Yarış Arabası",
     "price": 1699,
     "in_stock": true,
-    "quantity": 24
+    "quantity": 20
   },
   "77253": {
     "id": "77253",
@@ -11505,14 +11505,14 @@
     "name": "77255 LEGO® Speed Champions│ Disney Şimşek McQueen",
     "price": 1699,
     "in_stock": true,
-    "quantity": 59
+    "quantity": 58
   },
   "77256": {
     "id": "77256",
     "name": "77256 LEGO® Speed Champions Geleceğe Dönüş’ten Zaman Makinesi",
     "price": 1699,
     "in_stock": true,
-    "quantity": 137
+    "quantity": 139
   },
   "77257": {
     "id": "77257",
@@ -11533,7 +11533,7 @@
     "name": "77259 LEGO® Speed Champions Audi Revolut F1® Team R26 Yarış Arabası",
     "price": 1699,
     "in_stock": true,
-    "quantity": 138
+    "quantity": 146
   },
   "77260": {
     "id": "77260",
@@ -11805,8 +11805,8 @@
     "id": "854154",
     "name": "854154 LEGO Marvel Carnage Anahtarlık",
     "price": 299,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "854155": {
     "id": "854155",
@@ -11820,7 +11820,7 @@
     "name": "854158 LEGO® Iconic Fransız Buldoğu Adam Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 329
+    "quantity": 330
   },
   "854186": {
     "id": "854186",
@@ -11862,7 +11862,7 @@
     "name": "854234 LEGO® Iconic Biber Kız Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 443
+    "quantity": 484
   },
   "854235": {
     "id": "854235",
@@ -11876,7 +11876,7 @@
     "name": "854236 LEGO® Star Wars™ Darth Vader™ Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 16
+    "quantity": 15
   },
   "854237": {
     "id": "854237",
@@ -11995,7 +11995,7 @@
     "name": "854288 LEGO® Star Wars™ Luke Skywalker™ Pilot Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 725
+    "quantity": 724
   },
   "854289": {
     "id": "854289",
@@ -12016,7 +12016,7 @@
     "name": "854291 LEGO® Marvel Groot Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 791
+    "quantity": 790
   },
   "854292": {
     "id": "854292",
@@ -12037,7 +12037,7 @@
     "name": "854296 LEGO® Marvel Rocket Rakun Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 357
+    "quantity": 407
   },
   "854302": {
     "id": "854302",
@@ -12051,7 +12051,7 @@
     "name": "854303 LEGO® Iconic Canlı Mavimsi Yeşil 2x4 Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 8
+    "quantity": 7
   },
   "854304": {
     "id": "854304",
@@ -12064,15 +12064,15 @@
     "id": "854305",
     "name": "854305 LEGO® Iconic Gümüş Minifigür Anahtarlık",
     "price": 379,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "854306": {
     "id": "854306",
     "name": "854306 LEGO® Iconic Mantar Kız Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 39
+    "quantity": 60
   },
   "854307": {
     "id": "854307",
@@ -12141,29 +12141,29 @@
     "id": "854319",
     "name": "854319 LEGO® Disney Classic Stiç Anahtarlık",
     "price": 379,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 8
   },
   "854320": {
     "id": "854320",
     "name": "854320 LEGO® DC Batgirl™ Anahtarlık",
     "price": 379,
-    "in_stock": false,
-    "quantity": 0
+    "in_stock": true,
+    "quantity": 1
   },
   "854321": {
     "id": "854321",
     "name": "854321 LEGO® Marvel Hulk Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 281
+    "quantity": 280
   },
   "854327": {
     "id": "854327",
     "name": "854327 LEGO® Disney Classic Simba Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 247
+    "quantity": 297
   },
   "854328": {
     "id": "854328",
@@ -13086,15 +13086,15 @@
     "id": "T4598",
     "name": "75290 LEGO® Star Wars™ Mos Eisley Cantina™",
     "price": 39999,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "T4355": {
     "id": "T4355",
     "name": "75978 LEGO Harry Potter Diagon Yolu",
     "price": 29999,
     "in_stock": true,
-    "quantity": 6
+    "quantity": 5
   },
   "T4356": {
     "id": "T4356",
@@ -13241,7 +13241,7 @@
     "name": "30142-07028 Herschel Settlement Pencil Case - Abstract Bricks",
     "price": 2199,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 2
   },
   "11610-07029": {
     "id": "11610-07029",
@@ -13339,28 +13339,28 @@
     "name": "20205B-0354 2x2 LEGO® Yapım Parçası Sırt Çantası - Siyah - Çok Renkli",
     "price": 3699,
     "in_stock": true,
-    "quantity": 134
+    "quantity": 132
   },
   "20205B-0140": {
     "id": "20205B-0140",
     "name": "20205B-0140 2x2 LEGO® Yapım Parçası Sırt Çantası - Koyu Mavi",
     "price": 3699,
     "in_stock": true,
-    "quantity": 31
+    "quantity": 30
   },
   "20205B-0023": {
     "id": "20205B-0023",
     "name": "20205B-0023 2x2 LEGO® Yapım Parçası Sırt Çantası - Mavi",
     "price": 3699,
     "in_stock": true,
-    "quantity": 20
+    "quantity": 19
   },
   "20205B-0021": {
     "id": "20205B-0021",
     "name": "20205B-0021 2x2 LEGO® Yapım Parçası Sırt Çantası - Kırmızı",
     "price": 3699,
     "in_stock": true,
-    "quantity": 35
+    "quantity": 33
   },
   "20042A-2607": {
     "id": "20042A-2607",
@@ -13373,8 +13373,8 @@
     "id": "20222-2607 ",
     "name": "20222-2607 Genişletilmiş Sırt Çantası - LEGO® Renkli Yapım Parçaları",
     "price": 2499,
-    "in_stock": true,
-    "quantity": 2
+    "in_stock": false,
+    "quantity": 0
   },
   "20187-1918 ": {
     "id": "20187-1918 ",
@@ -13388,7 +13388,7 @@
     "name": "20375-2611 Colorblock Sırt Çantası - Kırmızı LEGO® Yapım Parçası",
     "price": 1699,
     "in_stock": true,
-    "quantity": 11
+    "quantity": 6
   },
   "20376-2607": {
     "id": "20376-2607",
@@ -13409,7 +13409,7 @@
     "name": "20323-0001 Premium 1x1 LEGO® Yapım Parçası Çapraz Çanta - Beyaz",
     "price": 1999,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 1
   },
   "20323-0354": {
     "id": "20323-0354",
@@ -13430,7 +13430,7 @@
     "name": "20281-2611 Orta Boy Çocuk Sırt Çantası - Kırmızı LEGO® Yapım Parçası",
     "price": 1299,
     "in_stock": true,
-    "quantity": 16
+    "quantity": 11
   },
   "20368-2607": {
     "id": "20368-2607",
@@ -13451,14 +13451,14 @@
     "name": "20369-2607 Yuvarlak Çapraz Çanta - Renkli LEGO® Yapım Parçası",
     "price": 999,
     "in_stock": true,
-    "quantity": 82
+    "quantity": 80
   },
   "20369-2611": {
     "id": "20369-2611",
     "name": "20369-2611 Yuvarlak Çapraz Çanta - Kırmızı LEGO® Yapım Parçası",
     "price": 999,
     "in_stock": true,
-    "quantity": 7
+    "quantity": 2
   },
   "20370-2607": {
     "id": "20370-2607",
@@ -13486,7 +13486,7 @@
     "name": "20371-2611 Çok Amaçlı Seyahat ve Aksesuar Çantası - Kırmızı LEGO® Yapım Parçası",
     "price": 1199,
     "in_stock": true,
-    "quantity": 8
+    "quantity": 7
   },
   "20372-2607": {
     "id": "20372-2607",
@@ -13521,84 +13521,84 @@
     "name": "20374-2607 Silindir Çapraz Çanta - Renkli LEGO® Yapım Parçası",
     "price": 999,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 2
   },
   "20374-2611": {
     "id": "20374-2611",
     "name": "20374-2611 Silindir Çapraz Çanta - Kırmızı LEGO® Yapım Parçası",
     "price": 999,
     "in_stock": true,
-    "quantity": 6
+    "quantity": 4
   },
   "20375-2607": {
     "id": "20375-2607",
     "name": "20375-2607 Colorblock Sırt Çantası - Renkli LEGO® Yapım Parçası",
     "price": 1699,
     "in_stock": true,
-    "quantity": 49
+    "quantity": 51
   },
   "20318-0001": {
     "id": "20318-0001",
     "name": "20318-0001 Premium 2x2 LEGO® Yapım Parçası Sırt Çantası - Beyaz",
     "price": 4499,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 1
   },
   "20318-0354": {
     "id": "20318-0354",
     "name": "20318-0354 Premium 2x2 LEGO® Yapım Parçası Sırt Çantası - Siyah - Çok Renkli",
     "price": 4499,
     "in_stock": true,
-    "quantity": 11
+    "quantity": 10
   },
   "20319-0001": {
     "id": "20319-0001",
     "name": "20319-0001 Premium Çift Kullanımlı LEGO® Yapım Parçası Çocuk Sırt Çantası - Beyaz",
     "price": 2499,
     "in_stock": true,
-    "quantity": 5
+    "quantity": 2
   },
   "20319-0354": {
     "id": "20319-0354",
     "name": "20319-0354 Premium Çift Kullanımlı LEGO® Yapım Parçası Çocuk Sırt Çantası - Siyah - Çok Renkli",
     "price": 2499,
     "in_stock": true,
-    "quantity": 17
+    "quantity": 16
   },
   "20320-0001": {
     "id": "20320-0001",
     "name": "20320-0001 Premium 1x1 Mini LEGO® Yapım Parçası Çapraz Çanta - Beyaz",
     "price": 1499,
     "in_stock": true,
-    "quantity": 38
+    "quantity": 36
   },
   "20320-0354": {
     "id": "20320-0354",
     "name": "20320-0354 Premium 1x1 Mini LEGO® Yapım Parçası Çapraz Çanta - Siyah - Çok Renkli",
     "price": 1499,
     "in_stock": true,
-    "quantity": 205
+    "quantity": 202
   },
   "20322-0021": {
     "id": "20322-0021",
     "name": "20322-0021 1x1 LEGO® Yapım Parçası Kendinden Kılıflı Tote Çanta - Kırmızı",
     "price": 1499,
     "in_stock": true,
-    "quantity": 8
+    "quantity": 1
   },
   "20322-0026": {
     "id": "20322-0026",
     "name": "20322-0026 1x1 LEGO® Yapım Parçası Kendinden Kılıflı Tote Çanta - Siyah",
     "price": 1499,
     "in_stock": true,
-    "quantity": 54
+    "quantity": 50
   },
   "20322-0140": {
     "id": "20322-0140",
     "name": "20322-0140 1x1 LEGO® Yapım Parçası Kendinden Kılıflı Tote Çanta - Koyu Mavi",
     "price": 1499,
     "in_stock": true,
-    "quantity": 13
+    "quantity": 10
   },
   "1201-1363-590": {
     "id": "1201-1363-590",
