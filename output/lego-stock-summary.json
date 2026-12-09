@@ -192,8 +192,8 @@
     "id": "4298",
     "name": "10931 LEGO® DUPLO® Town Kamyon ve Paletli Kazıcı",
     "price": 1199,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "4302": {
     "id": "4302",
@@ -669,14 +669,14 @@
     "name": "10309 LEGO® Botanicals Sukulentler",
     "price": 2999,
     "in_stock": true,
-    "quantity": 208
+    "quantity": 207
   },
   "10311": {
     "id": "10311",
     "name": "10311 LEGO® Botanicals Orkide",
     "price": 2999,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "10312": {
     "id": "10312",
@@ -759,8 +759,8 @@
     "id": "10326",
     "name": "10326 LEGO® Icons Doğa Tarihi Müzesi",
     "price": 18199,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "10327": {
     "id": "10327",
@@ -865,7 +865,7 @@
     "name": "10343 LEGO® Botanicals Mini Orkide",
     "price": 1799,
     "in_stock": true,
-    "quantity": 5
+    "quantity": 4
   },
   "10344": {
     "id": "10344",
@@ -879,7 +879,7 @@
     "name": "10345 LEGO® Botanicals Çiçek Aranjmanı",
     "price": 6699,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 2
   },
   "10347": {
     "id": "10347",
@@ -1383,7 +1383,7 @@
     "name": "10460 LEGO® DUPLO Yeşil Yapım Plakası (Zemin)",
     "price": 749,
     "in_stock": true,
-    "quantity": 10
+    "quantity": 9
   },
   "10461": {
     "id": "10461",
@@ -1578,8 +1578,8 @@
     "id": "10796",
     "name": "10796 LEGO® Gabby's Dollhouse Gabby'nin Kedicik Bakım Odası",
     "price": 2499,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "10797": {
     "id": "10797",
@@ -2719,8 +2719,8 @@
     "id": "21347",
     "name": "21347 LEGO® Ideas Kırmızı Londra Telefon Kulübesi",
     "price": 6999,
-    "in_stock": true,
-    "quantity": 3
+    "in_stock": false,
+    "quantity": 0
   },
   "21348": {
     "id": "21348",
@@ -2776,7 +2776,7 @@
     "name": "21355 LEGO® Ideas STEM'in Evrimi",
     "price": 4799,
     "in_stock": true,
-    "quantity": 4
+    "quantity": 3
   },
   "21356": {
     "id": "21356",
@@ -3560,7 +3560,7 @@
     "name": "30735 LEGO® Technic Hot Rod Araba",
     "price": 299,
     "in_stock": true,
-    "quantity": 36
+    "quantity": 35
   },
   "30736": {
     "id": "30736",
@@ -3609,7 +3609,7 @@
     "name": "31134 LEGO® Creator Uzay Mekiği",
     "price": 579,
     "in_stock": true,
-    "quantity": 5
+    "quantity": 4
   },
   "31136": {
     "id": "31136",
@@ -3966,7 +3966,7 @@
     "name": "31220 LEGO® Art Claude Monet – Nilüfer Gölü Üzerinde Köprü",
     "price": 12199,
     "in_stock": true,
-    "quantity": 74
+    "quantity": 73
   },
   "31221": {
     "id": "31221",
@@ -3994,7 +3994,7 @@
     "name": "31378 LEGO® Creator Uzay Keşif Teleskobu",
     "price": 2099,
     "in_stock": true,
-    "quantity": 6
+    "quantity": 5
   },
   "31379": {
     "id": "31379",
@@ -4148,7 +4148,7 @@
     "name": "40573 LEGO Iconic Yılbaşı Ağacı",
     "price": 2839,
     "in_stock": true,
-    "quantity": 10
+    "quantity": 8
   },
   "40613": {
     "id": "40613",
@@ -4554,14 +4554,14 @@
     "name": "40867 LEGO® Iconic Love Harfleri",
     "price": 1399,
     "in_stock": true,
-    "quantity": 5
+    "quantity": 4
   },
   "40871": {
     "id": "40871",
     "name": "40871 LEGO® LEGO Iconic Hediye Kutusu Kutlaması",
     "price": 1399,
     "in_stock": true,
-    "quantity": 15
+    "quantity": 14
   },
   "40872": {
     "id": "40872",
@@ -5331,7 +5331,7 @@
     "name": "42218 LEGO® Technic John Deere 1470H Tekerlekli Orman Makinesi",
     "price": 579,
     "in_stock": true,
-    "quantity": 29
+    "quantity": 28
   },
   "42219": {
     "id": "42219",
@@ -5429,7 +5429,7 @@
     "name": "42235 LEGO® Technic Ferrari 488 Pista Araba",
     "price": 3899,
     "in_stock": true,
-    "quantity": 4
+    "quantity": 3
   },
   "42236": {
     "id": "42236",
@@ -6171,7 +6171,7 @@
     "name": "43014 LEGO® Editions Scuderia Ferrari HP Charles Leclerc Kaskı",
     "price": 5399,
     "in_stock": true,
-    "quantity": 120
+    "quantity": 119
   },
   "43015": {
     "id": "43015",
@@ -7410,7 +7410,7 @@
     "name": "60437 LEGO® City Orman Kaşifinin Helikopteri Kamp Yerinde",
     "price": 6399,
     "in_stock": true,
-    "quantity": 3
+    "quantity": 2
   },
   "60439": {
     "id": "60439",
@@ -7886,7 +7886,7 @@
     "name": "60512 LEGO® City Dağ Bisikleti Macera Minibüsü",
     "price": 1159,
     "in_stock": true,
-    "quantity": 6
+    "quantity": 5
   },
   "71038": {
     "id": "71038",
@@ -8872,15 +8872,15 @@
     "id": "75325",
     "name": "75325 LEGO Star Wars™ Mandalorian’ın N-1 Starfighter™’ı",
     "price": 3899,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "75328": {
     "id": "75328",
     "name": "75328 LEGO® Star Wars™ Mandalorian™ Kaskı",
     "price": 4199,
     "in_stock": true,
-    "quantity": 4
+    "quantity": 3
   },
   "75329": {
     "id": "75329",
@@ -10427,7 +10427,7 @@
     "name": "76424 LEGO® Harry Potter Uçan Ford Anglia™",
     "price": 869,
     "in_stock": true,
-    "quantity": 13
+    "quantity": 12
   },
   "76425": {
     "id": "76425",
@@ -11449,7 +11449,7 @@
     "name": "77247 LEGO® Speed Champions KICK Sauber F1® Team C44 Yarış Arabası",
     "price": 1699,
     "in_stock": true,
-    "quantity": 17
+    "quantity": 15
   },
   "77248": {
     "id": "77248",
@@ -12008,8 +12008,8 @@
     "id": "854290",
     "name": "854290 LEGO® Marvel Örümcek Adam Anahtarlık",
     "price": 379,
-    "in_stock": true,
-    "quantity": 1
+    "in_stock": false,
+    "quantity": 0
   },
   "854291": {
     "id": "854291",
@@ -12114,7 +12114,7 @@
     "name": "854312 LEGO® Star Wars™ R2-D2™ Anahtarlık",
     "price": 379,
     "in_stock": true,
-    "quantity": 50
+    "quantity": 49
   },
   "854313": {
     "id": "854313",
@@ -13339,7 +13339,7 @@
     "name": "20205B-0354 2x2 LEGO® Yapım Parçası Sırt Çantası - Siyah - Çok Renkli",
     "price": 3699,
     "in_stock": true,
-    "quantity": 135
+    "quantity": 134
   },
   "20205B-0140": {
     "id": "20205B-0140",
