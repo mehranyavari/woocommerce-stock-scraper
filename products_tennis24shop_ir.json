@@ -6652,8 +6652,8 @@
         "url": "https://www.raketci.com/urun/asics-court-ff-3-novak-clay-erkek-tenis-ayakkabisi-4/",
         "our_url": "https://tennis24shop.ir/?p=49993",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=49993",
-        "our_price_lir": 8999,
-        "our_stock_status": "outofstock",
+        "our_price_lir": 7799,
+        "our_stock_status": "instock",
         "our_sizes": []
     },
     {
@@ -8054,7 +8054,7 @@
         "our_url": "https://tennis24shop.ir/?p=52811",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=52811",
         "our_price_lir": 900,
-        "our_stock_status": "outofstock",
+        "our_stock_status": "instock",
         "our_sizes": [],
         "secondary_url": "https://www.raketci.com/urun/nike-swoosh-unisex-gri-sac-bandi/"
     },
@@ -8065,8 +8065,8 @@
         "url": "https://www.raketci.com/urun/nike-tennis-premier-dri-fit-head-tie-sac-bandi/",
         "our_url": "https://tennis24shop.ir/?p=52814",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=52814",
-        "our_price_lir": 600,
-        "our_stock_status": "outofstock",
+        "our_price_lir": 900,
+        "our_stock_status": "instock",
         "our_sizes": []
     },
     {
@@ -8098,8 +8098,8 @@
         "url": "https://www.raketci.com/urun/nike-cooling-head-tie-sac-bandi/",
         "our_url": "https://tennis24shop.ir/?p=52824",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=52824",
-        "our_price_lir": 1250,
-        "our_stock_status": "outofstock",
+        "our_price_lir": 900,
+        "our_stock_status": "instock",
         "our_sizes": []
     },
     {
@@ -12852,7 +12852,7 @@
         "our_sizes": {
             "47": 0,
             "46": 0,
-            "45.5": 999,
+            "45.5": 0,
             "45": 999,
             "44.5": 0,
             "44": 0,
@@ -15099,7 +15099,7 @@
             "43.5": 999,
             "44": 999,
             "44.5": 999,
-            "45": 999,
+            "45": 0,
             "46": 0
         },
         "secondary_url": "https://www.raketci.com/urun/asics-solution-speed-ff-4-erkek-tenis-ayakkabisi-1041a532-001/"
@@ -15796,7 +15796,7 @@
         "our_url": "https://tennis24shop.ir/?p=34134",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=34134",
         "our_price_lir": 900,
-        "our_stock_status": "outofstock",
+        "our_stock_status": "instock",
         "our_sizes": [],
         "secondary_url": "https://www.meritspor.com.tr/nike-home-away-doublewide-tenis-bilekligi-beyaz-siyah"
     },
@@ -23535,8 +23535,8 @@
         "url": "https://www.raketci.com/urun/nike-swoosh-unisex-siyah-sac-bandi/",
         "our_url": "https://tennis24shop.ir/?p=25857",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=25857",
-        "our_price_lir": 600,
-        "our_stock_status": "outofstock",
+        "our_price_lir": 900,
+        "our_stock_status": "instock",
         "our_sizes": []
     },
     {
@@ -27398,8 +27398,8 @@
         "url": "https://www.raketci.com/urun/nike-zoom-gp-challenge-pro-premium-toprak-kort-erkek-tenis-ayakkabisi/",
         "our_url": "https://tennis24shop.ir/?p=36708",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=36708",
-        "our_price_lir": 4700,
-        "our_stock_status": "outofstock",
+        "our_price_lir": 7799,
+        "our_stock_status": "instock",
         "our_sizes": []
     },
     {
@@ -28270,9 +28270,15 @@
         "url": "https://www.raketci.com/urun/nike-zoom-gp-challenge-1-sert-kort-erkek-tenis-ayakkabisi/",
         "our_url": "https://tennis24shop.ir/?p=40983",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=40983",
-        "our_price_lir": 6700,
-        "our_stock_status": "outofstock",
-        "our_sizes": []
+        "our_price_lir": 6800,
+        "our_stock_status": "onbackorder",
+        "our_sizes": {
+            "41": 999,
+            "42": 999,
+            "43": 999,
+            "44": 999,
+            "45": 999
+        }
     },
     {
         "id": 41002,
@@ -31473,7 +31479,7 @@
         "url": "https://www.raketci.com/urun/nike-gp-challenge-pro-sert-kort-erkek-tenis-ayakkabisi/",
         "our_url": "https://tennis24shop.ir/?p=46033",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=46033",
-        "our_price_lir": 5000,
+        "our_price_lir": 7799,
         "our_stock_status": "instock",
         "our_sizes": {
             "47": 0,
@@ -36175,7 +36181,7 @@
         "our_sizes": {
             "خاکستری": 999,
             "S": 999,
-            "M": 999,
+            "M": 0,
             "L": 999,
             "XL": 999
         }
