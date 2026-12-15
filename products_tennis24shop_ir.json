@@ -4793,8 +4793,8 @@
         "our_price_lir": 1849,
         "our_stock_status": "instock",
         "our_sizes": {
-            "قرمز": 998,
-            "L": 998
+            "قرمز": 999,
+            "L": 999
         }
     },
     {
@@ -5009,13 +5009,13 @@
         "our_url": "https://tennis24shop.ir/?p=47144",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=47144",
         "our_price_lir": 3000,
-        "our_stock_status": "instock",
+        "our_stock_status": "outofstock",
         "our_sizes": {
             "33.5": 0,
             "31": 0,
             "35.5": 0,
             "32": 0,
-            "33": 999,
+            "33": 0,
             "34": 0,
             "35": 0
         }
@@ -6018,7 +6018,7 @@
         "url": "https://www.intersport.com.tr/urun/nike-air-max-ltd-3-erkek-beyaz-spor-ayakkabi/ci5875-100/",
         "our_url": "https://tennis24shop.ir/?p=48534",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=48534",
-        "our_price_lir": 7499,
+        "our_price_lir": 5039,
         "our_stock_status": "instock",
         "our_sizes": {
             "41": 999,
@@ -6043,7 +6043,7 @@
         "our_stock_status": "instock",
         "our_sizes": {
             "40": 999,
-            "41": 999,
+            "41": 0,
             "42": 999,
             "42.5": 999,
             "43": 999,
@@ -6471,14 +6471,14 @@
         "our_url": "https://tennis24shop.ir/?p=49249",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=49249",
         "our_price_lir": 1050,
-        "our_stock_status": "outofstock",
+        "our_stock_status": "instock",
         "our_sizes": {
             "XL": 0,
             "M": 0,
             "S": 0,
             "657": 0,
             "XS": 0,
-            "L": 0,
+            "L": 999,
             "2XL": 0
         }
     },
@@ -12042,10 +12042,10 @@
         "our_url": "https://tennis24shop.ir/?p=66591",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=66591",
         "our_price_lir": 4999,
-        "our_stock_status": "instock",
+        "our_stock_status": "outofstock",
         "our_sizes": {
             "37": 0,
-            "37.5": 999,
+            "37.5": 0,
             "38": 0,
             "39": 0,
             "39.5": 0,
@@ -14927,7 +14927,7 @@
             "پیش‌فرض": 999,
             "40": 999,
             "41": 999,
-            "42": 999,
+            "42": 0,
             "42.5": 999,
             "43": 999,
             "44": 999,
@@ -14966,7 +14966,7 @@
         "our_stock_status": "instock",
         "our_sizes": {
             "سفید": 999,
-            "S": 0,
+            "S": 999,
             "M": 999,
             "L": 999,
             "XL": 999,
@@ -27970,9 +27970,9 @@
         "our_url": "https://tennis24shop.ir/?p=39097",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=39097",
         "our_price_lir": 4999,
-        "our_stock_status": "instock",
+        "our_stock_status": "outofstock",
         "our_sizes": {
-            "37.5": 999,
+            "37.5": 0,
             "38": 0,
             "39": 0,
             "42": 0,
@@ -30066,7 +30066,7 @@
         "our_stock_status": "instock",
         "our_sizes": {
             "45.5": 999,
-            "44": 999,
+            "44": 0,
             "46": 999,
             "42.5": 0,
             "39": 0,
@@ -33482,7 +33482,7 @@
         "our_sizes": {
             "مشکی": 999,
             "S": 999,
-            "M": 999,
+            "M": 0,
             "L": 999,
             "XL": 999
         }
@@ -36183,7 +36183,7 @@
             "S": 999,
             "M": 0,
             "L": 999,
-            "XL": 999
+            "XL": 0
         }
     },
     {
@@ -36280,7 +36280,7 @@
             "XS": 999,
             "S": 999,
             "M": 999,
-            "L": 999
+            "L": 0
         }
     },
     {
@@ -36563,7 +36563,7 @@
             "42": 0,
             "43": 0,
             "44": 999,
-            "44.5": 999,
+            "44.5": 0,
             "45": 0,
             "42.5": 999,
             "5": 0
@@ -36586,7 +36586,7 @@
             "44": 999,
             "45": 999,
             "42": 999,
-            "40": 0,
+            "40": 999,
             "42.5": 999,
             "44.5": 999,
             "45.5": 999,
