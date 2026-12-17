@@ -3,8 +3,8 @@
     "id": "75192",
     "product_id": 548,
     "price": 52999,
-    "in_stock": true,
-    "quantity": 2,
+    "in_stock": false,
+    "quantity": 0,
     "name": "75192 LEGO® Star Wars™ Millennium Falcon™"
   },
   {
@@ -228,7 +228,7 @@
     "product_id": 1422,
     "price": 1159,
     "in_stock": true,
-    "quantity": 2,
+    "quantity": 1,
     "name": "60463 LEGO® City Merdivenli İtfaiye Kamyonu"
   },
   {
@@ -603,8 +603,8 @@
     "id": "60420",
     "product_id": 1931,
     "price": 3499,
-    "in_stock": true,
-    "quantity": 1,
+    "in_stock": false,
+    "quantity": 0,
     "name": "60420 LEGO® City Sarı İnşaat Ekskavatörü"
   },
   {
@@ -812,7 +812,7 @@
     "product_id": 2141,
     "price": 1799,
     "in_stock": true,
-    "quantity": 21,
+    "quantity": 20,
     "name": "60456 LEGO® City Polis Teknesi Takibi"
   },
   {
@@ -2268,7 +2268,7 @@
     "product_id": 3750,
     "price": 3599,
     "in_stock": true,
-    "quantity": 86,
+    "quantity": 85,
     "name": "42213 LEGO® Technic Ford Bronco® SUV"
   },
   {
@@ -2580,7 +2580,7 @@
     "product_id": 4111,
     "price": 3599,
     "in_stock": true,
-    "quantity": 9,
+    "quantity": 8,
     "name": "42212 LEGO® Technic Ferrari FXX K"
   },
   {
@@ -3292,7 +3292,7 @@
     "product_id": 4946,
     "price": 1199,
     "in_stock": true,
-    "quantity": 2,
+    "quantity": 1,
     "name": "10424 LEGO® DUPLO | Disney Spin'in Motosiklet Macerası"
   },
   {
@@ -3980,7 +3980,7 @@
     "product_id": 5670,
     "price": 1159,
     "in_stock": true,
-    "quantity": 3,
+    "quantity": 2,
     "name": "71839 LEGO® NINJAGO® Arin'in Spinjitzu Savaş Robotu"
   },
   {
@@ -4668,7 +4668,7 @@
     "product_id": 6414,
     "price": 9799,
     "in_stock": true,
-    "quantity": 12,
+    "quantity": 11,
     "name": "21062 LEGO® Architecture Trevi Çeşmesi"
   },
   {
@@ -4747,8 +4747,8 @@
     "id": "77250",
     "product_id": 6530,
     "price": 1699,
-    "in_stock": true,
-    "quantity": 2,
+    "in_stock": false,
+    "quantity": 0,
     "name": "77250 LEGO® Speed Champions MoneyGram Haas F1® Team VF-24 Yarış Arabası"
   },
   {
@@ -4860,7 +4860,7 @@
     "product_id": 6691,
     "price": 1699,
     "in_stock": true,
-    "quantity": 10,
+    "quantity": 9,
     "name": "77249 LEGO® Speed Champions Williams Racing FW46 F1® Yarış Arabası"
   },
   {
@@ -5092,7 +5092,7 @@
     "product_id": 7032,
     "price": 869,
     "in_stock": true,
-    "quantity": 8,
+    "quantity": 7,
     "name": "76460 LEGO® Harry Potter™ Hogwarts™ Şatosu: Seçmen Şapka Töreni"
   },
   {
@@ -5220,7 +5220,7 @@
     "product_id": 7190,
     "price": 869,
     "in_stock": true,
-    "quantity": 7,
+    "quantity": 5,
     "name": "76424 LEGO® Harry Potter Uçan Ford Anglia™"
   },
   {
@@ -5284,7 +5284,7 @@
     "product_id": 7272,
     "price": 379,
     "in_stock": true,
-    "quantity": 13,
+    "quantity": 12,
     "name": "854115 LEGO Harry Potter Hermione Anahtarlık"
   },
   {
@@ -7284,7 +7284,7 @@
     "product_id": 9472,
     "price": 579,
     "in_stock": true,
-    "quantity": 11,
+    "quantity": 10,
     "name": "11206 LEGO® Spidey Motosikletli Spidey, Rhino’ya Karşı"
   },
   {
@@ -7387,8 +7387,8 @@
     "id": "854240",
     "product_id": 9571,
     "price": 379,
-    "in_stock": true,
-    "quantity": 1,
+    "in_stock": false,
+    "quantity": 0,
     "name": "854240 LEGO® Marvel Iron Man Anahtarlık"
   },
   {
@@ -8004,7 +8004,7 @@
     "product_id": 10201,
     "price": 6099,
     "in_stock": true,
-    "quantity": 35,
+    "quantity": 34,
     "name": "21349 LEGO® Ideas Smokinli Kedi"
   },
   {
@@ -8596,7 +8596,7 @@
     "product_id": 10838,
     "price": 1799,
     "in_stock": true,
-    "quantity": 5,
+    "quantity": 4,
     "name": "31169 LEGO® Creator Çiçekli Daktilo"
   },
   {
@@ -8788,7 +8788,7 @@
     "product_id": 11010,
     "price": 299,
     "in_stock": true,
-    "quantity": 24,
+    "quantity": 23,
     "name": "30686 LEGO® DUPLO İlk Çiçeğim ve Arım"
   },
   {
@@ -10524,7 +10524,7 @@
     "product_id": 12906,
     "price": 579,
     "in_stock": true,
-    "quantity": 38,
+    "quantity": 37,
     "name": "77117 LEGO® Sonic the Hedgehog™ Sonic: Şimşek Araba"
   },
   {
@@ -10564,7 +10564,7 @@
     "product_id": 12937,
     "price": 379,
     "in_stock": true,
-    "quantity": 37,
+    "quantity": 36,
     "name": "854239 LEGO® Sonic Sonic the Hedgehog™ Anahtarlık"
   },
   {
@@ -12028,7 +12028,7 @@
     "product_id": 13970,
     "price": 3699,
     "in_stock": true,
-    "quantity": 128,
+    "quantity": 127,
     "name": "20205B-0354 2x2 LEGO® Yapım Parçası Sırt Çantası - Siyah - Çok Renkli"
   },
   {
@@ -12227,8 +12227,8 @@
     "id": "11508",
     "product_id": 15714,
     "price": 869,
-    "in_stock": true,
-    "quantity": 1,
+    "in_stock": false,
+    "quantity": 0,
     "name": "11508 LEGO® Botanicals Papatyalar"
   },
   {
@@ -13076,7 +13076,7 @@
     "product_id": 16902,
     "price": 1399,
     "in_stock": true,
-    "quantity": 4,
+    "quantity": 2,
     "name": "40867 LEGO® Iconic Love Harfleri"
   },
   {
@@ -13156,7 +13156,7 @@
     "product_id": 16974,
     "price": 9999,
     "in_stock": true,
-    "quantity": 90,
+    "quantity": 89,
     "name": "40955 LEGO® LEGO Iconic Maersk Çift Yakıtlı Konteyner Gemisi"
   },
   {
@@ -13532,7 +13532,7 @@
     "product_id": 17353,
     "price": 7299,
     "in_stock": true,
-    "quantity": 74,
+    "quantity": 73,
     "name": "43019 LEGO® Editions Football Futbol Topu"
   },
   {
@@ -13788,7 +13788,7 @@
     "product_id": 17616,
     "price": 1159,
     "in_stock": true,
-    "quantity": 13,
+    "quantity": 12,
     "name": "60479 LEGO® City Polis Mahkum Nakliye Aracı"
   },
   {
@@ -14124,7 +14124,7 @@
     "product_id": 18019,
     "price": 2399,
     "in_stock": true,
-    "quantity": 17,
+    "quantity": 16,
     "name": "71866 LEGO® NINJAGO® Ninja Karakteri Sergileme Modeli 15. Yıl Dönümü"
   },
   {
@@ -14204,7 +14204,7 @@
     "product_id": 18136,
     "price": 4499,
     "in_stock": true,
-    "quantity": 35,
+    "quantity": 34,
     "name": "75445 LEGO® Star Wars™ Anzellan Starship’i"
   },
   {
@@ -14292,7 +14292,7 @@
     "product_id": 18213,
     "price": 869,
     "in_stock": true,
-    "quantity": 36,
+    "quantity": 35,
     "name": "76337 LEGO® | Marvel Miles Morales Robotu, Örümcek Adam 2099’a Karşı"
   },
   {
@@ -14484,7 +14484,7 @@
     "product_id": 18537,
     "price": 379,
     "in_stock": true,
-    "quantity": 293,
+    "quantity": 242,
     "name": "854327 LEGO® Disney Classic Simba Anahtarlık"
   },
   {
