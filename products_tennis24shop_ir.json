@@ -4573,7 +4573,7 @@
             "3XL": 999,
             "XS": 999,
             "S": 999,
-            "M": 999,
+            "M": 0,
             "L": 999,
             "XL": 999,
             "2XL": 999
@@ -6062,7 +6062,7 @@
         "url": "https://www.intersport.com.tr/urun/nike-court-vision-low-erkek-gri-basketbol-ayakkabisi/hm9862-002/",
         "our_url": "https://tennis24shop.ir/?p=48580",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=48580",
-        "our_price_lir": 7499,
+        "our_price_lir": 9239,
         "our_stock_status": "instock",
         "our_sizes": {
             "45": 999,
@@ -10477,7 +10477,7 @@
     {
         "id": 58912,
         "title": "کفش تنیس مردانه اسیکس Asics Gel-Challenger Clay 15- سبز",
-        "sku": "1041A508",
+        "sku": "1041A508-020",
         "url": "https://www.asics.com.tr/gel-challenger-15-clay-731",
         "our_url": "https://tennis24shop.ir/?p=58912",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=58912",
@@ -10549,7 +10549,7 @@
     {
         "id": 63823,
         "title": "کفش تنیس زنانه اسیکس  Asics GEL-CHALLENGER 15 CLAY- صورتی",
-        "sku": "1042A293",
+        "sku": "1042A293-700",
         "url": "https://www.asics.com.tr/gel-challenger-15-clay-789",
         "our_url": "https://tennis24shop.ir/?p=63823",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=63823",
@@ -10919,7 +10919,7 @@
             "44.5": 0,
             "46": 0,
             "39.5": 999,
-            "39": 999,
+            "39": 0,
             "45": 0,
             "43.5": 0
         }
@@ -15629,14 +15629,15 @@
         "our_url": "https://tennis24shop.ir/?p=85841",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=85841",
         "our_price_lir": 4099,
-        "our_stock_status": "outofstock",
+        "our_stock_status": "instock",
         "our_sizes": {
             "مشکی": 0,
-            "S": 0,
-            "M": 0,
-            "L": 0,
-            "XL": 0,
-            "XXL": 0
+            "S": 999,
+            "M": 999,
+            "L": 999,
+            "XL": 999,
+            "XXL": 0,
+            "XS": 0
         }
     },
     {
@@ -15647,14 +15648,15 @@
         "our_url": "https://tennis24shop.ir/?p=85860",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=85860",
         "our_price_lir": 4449,
-        "our_stock_status": "outofstock",
+        "our_stock_status": "instock",
         "our_sizes": {
             "سرمه‌ای": 0,
-            "S": 0,
+            "S": 999,
             "M": 0,
             "L": 0,
             "XL": 0,
-            "2XL": 0
+            "2XL": 0,
+            "XS": 0
         }
     },
     {
@@ -24432,7 +24434,7 @@
         "our_sizes": {
             "L": 999,
             "S": 999,
-            "XS": 999,
+            "XS": 0,
             "M": 999
         }
     },
@@ -34093,7 +34095,7 @@
             "پیش‌فرض": 0,
             "37": 0,
             "37.5": 0,
-            "38": 999,
+            "38": 0,
             "38.5": 999,
             "39": 0,
             "40": 0,
@@ -34592,7 +34594,7 @@
             "37.5": 0,
             "38": 0,
             "39": 0,
-            "39.5": 0,
+            "39.5": 999,
             "40": 0,
             "40.5": 0,
             "41.5": 0
@@ -36807,7 +36809,7 @@
             "35.5": 999,
             "36": 0,
             "37": 0,
-            "37.5": 999,
+            "37.5": 0,
             "38": 0,
             "39": 0,
             "39.5": 999,
@@ -37867,12 +37869,26 @@
         "our_price_lir": 9999,
         "our_stock_status": "instock",
         "our_sizes": {
+            "پیش‌فرض": 999,
+            "42.5": 999,
+            "43.5": 999,
+            "44": 999,
+            "44.5": 999,
+            "45": 999
+        }
+    },
+    {
+        "id": 87644,
+        "title": "کفش تنیس زنانه اسیکس Clay – Court FF 3 Novak – سفید/چند رنگ",
+        "sku": "1042A221-102",
+        "url": "https://www.opsarsport.com/urun/asics-court-ff-3-novak-toprak-zemin-clay-tenis-ayakkabisi",
+        "our_url": "https://tennis24shop.ir/?p=87644",
+        "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=87644",
+        "our_price_lir": 8799,
+        "our_stock_status": "instock",
+        "our_sizes": {
             "پیش‌فرض": 99,
-            "42.5": 99,
-            "43.5": 99,
-            "44": 99,
-            "44.5": 99,
-            "45": 99
+            "41.5": 99
         }
     }
 ]
