@@ -519,8 +519,8 @@
         "our_price_lir": 1199,
         "our_stock_status": "instock",
         "our_sizes": {
-            "34-38": 999,
-            "38-42": 999,
+            "34-38": 0,
+            "38-42": 0,
             "42-46": 0,
             "34.38": 999,
             "42.46": 0
@@ -828,7 +828,7 @@
         "url": "https://www.meritspor.com.tr/nike-court-multiplier-cushioned-2li-tenis-corabi",
         "our_url": "https://tennis24shop.ir/?p=5608",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=5608",
-        "our_price_lir": 1100,
+        "our_price_lir": 1050,
         "our_stock_status": "outofstock",
         "our_sizes": {
             "34-38": 0,
@@ -10844,9 +10844,9 @@
         "our_stock_status": "instock",
         "our_sizes": {
             "XL": 5,
-            "L": 0,
+            "L": 5,
             "M": 5,
-            "S": 5,
+            "S": 0,
             "2XL": 0
         }
     },
@@ -13463,7 +13463,7 @@
             "27": 0,
             "28": 0,
             "29": 5,
-            "30": 5,
+            "30": 0,
             "31": 5,
             "32": 0,
             "33": 0,
@@ -30752,7 +30752,7 @@
         "our_stock_status": "instock",
         "our_sizes": {
             "36": 0,
-            "37": 0,
+            "37": 5,
             "38": 5,
             "35": 5
         }
@@ -32284,7 +32284,7 @@
         "our_stock_status": "instock",
         "our_sizes": {
             "43/46": 5,
-            "35/38": 5,
+            "35/38": 0,
             "39/42": 5
         }
     },
@@ -33250,7 +33250,7 @@
         "our_url": "https://tennis24shop.ir/?p=84851",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=84851",
         "our_price_lir": 10590,
-        "our_stock_status": "outofstock",
+        "our_stock_status": "instock",
         "our_sizes": []
     },
     {
@@ -34948,13 +34948,13 @@
         "our_url": "https://tennis24shop.ir/?p=78391",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=78391",
         "our_price_lir": 1790,
-        "our_stock_status": "instock",
+        "our_stock_status": "outofstock",
         "our_sizes": {
             "سفید و آبی": 0,
-            "40": 5,
-            "41": 5,
+            "40": 0,
+            "41": 0,
             "42": 0,
-            "43": 5,
+            "43": 0,
             "44": 0,
             "45": 0,
             "46": 0
@@ -35684,14 +35684,14 @@
         "our_url": "https://tennis24shop.ir/?p=81555",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=81555",
         "our_price_lir": 640,
-        "our_stock_status": "instock",
+        "our_stock_status": "outofstock",
         "our_sizes": {
-            "سبز": 5,
-            "XS": 5,
-            "S": 5,
-            "M": 5,
-            "L": 5,
-            "XL": 5
+            "سبز": 0,
+            "XS": 0,
+            "S": 0,
+            "M": 0,
+            "L": 0,
+            "XL": 0
         }
     },
     {
@@ -35800,7 +35800,7 @@
             "6": 5,
             "8": 5,
             "9": 0,
-            "10": 6,
+            "10": 5,
             "13": 5,
             "15": 5
         }
