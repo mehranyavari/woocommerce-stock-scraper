@@ -3376,7 +3376,9 @@
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=67340",
         "our_price_lir": 4300,
         "our_stock_status": "instock",
-        "our_sizes": []
+        "our_sizes": {
+            "M": 999
+        }
     },
     {
         "id": 67352,
@@ -17180,7 +17182,7 @@
             "44.5": 999,
             "45.5": 999,
             "40": 0,
-            "47": 999,
+            "47": 998,
             "38.5": 0,
             "46": 0,
             "40.5": 0
