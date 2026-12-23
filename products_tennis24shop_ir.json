@@ -3389,7 +3389,10 @@
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=67352",
         "our_price_lir": 3400,
         "our_stock_status": "instock",
-        "our_sizes": []
+        "our_sizes": {
+            "M": 999,
+            "S": 999
+        }
     },
     {
         "id": 67363,
@@ -6055,7 +6058,7 @@
         "url": "https://www.intersport.com.tr/urun/nike-court-vision-low-erkek-gri-basketbol-ayakkabisi/hm9862-002/",
         "our_url": "https://tennis24shop.ir/?p=48580",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=48580",
-        "our_price_lir": 4999,
+        "our_price_lir": 7499,
         "our_stock_status": "instock",
         "our_sizes": {
             "45": 999,
@@ -12479,12 +12482,12 @@
         "url": "https://www.sportive.com.tr/asics-gel-resolution-x-kadin-bej-tenis-ayakkabisi-1042a279-250/",
         "our_url": "https://tennis24shop.ir/?p=68052",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=68052",
-        "our_price_lir": 9999,
+        "our_price_lir": 9990,
         "our_stock_status": "instock",
         "our_sizes": {
             "36": 0,
             "37": 0,
-            "37.5": 999,
+            "37.5": 0,
             "38": 999,
             "39": 999,
             "40": 999,
@@ -15947,11 +15950,11 @@
         "our_url": "https://tennis24shop.ir/?p=34433",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=34433",
         "our_price_lir": 6500,
-        "our_stock_status": "instock",
+        "our_stock_status": "outofstock",
         "our_sizes": {
             "44.5": 0,
             "40": 0,
-            "42": 999,
+            "42": 0,
             "44": 0,
             "45": 0,
             "46": 0,
@@ -28887,7 +28890,7 @@
             "40": 0,
             "40.5": 999,
             "39": 999,
-            "42": 999,
+            "42": 0,
             "44": 999,
             "45": 0,
             "46": 0,
@@ -35368,14 +35371,14 @@
         "url": "https://www.intersport.com.tr/urun/lacoste-ag-lt25-lite-erkek-siyah-tenis-ayakkabisi/751sma0018-312/?integration_beden=T95&integration_renk=312",
         "our_url": "https://tennis24shop.ir/?p=80975",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=80975",
-        "our_price_lir": 7499,
+        "our_price_lir": 4999,
         "our_stock_status": "instock",
         "our_sizes": {
             "پیش‌فرض": 0,
-            "41": 0,
-            "42": 0,
-            "43": 0,
-            "44": 0,
+            "41": 999,
+            "42": 999,
+            "43": 999,
+            "44": 999,
             "45": 0
         }
     },
