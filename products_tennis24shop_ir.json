@@ -451,7 +451,7 @@
         "our_url": "https://tennis24shop.ir/?p=3075",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=3075",
         "our_price_lir": 800,
-        "our_stock_status": "outofstock",
+        "our_stock_status": "instock",
         "our_sizes": []
     },
     {
@@ -473,7 +473,7 @@
         "our_url": "https://tennis24shop.ir/?p=3111",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=3111",
         "our_price_lir": 500,
-        "our_stock_status": "outofstock",
+        "our_stock_status": "instock",
         "our_sizes": []
     },
     {
@@ -9462,7 +9462,7 @@
         "our_stock_status": "instock",
         "our_sizes": {
             "2XL": 5,
-            "XL": 0,
+            "XL": 5,
             "L": 0,
             "M": 5,
             "S": 5
@@ -10840,10 +10840,10 @@
         "our_stock_status": "instock",
         "our_sizes": {
             "XL": 5,
-            "L": 0,
+            "L": 5,
             "M": 5,
-            "S": 0,
-            "2XL": 0
+            "S": 5,
+            "2XL": 5
         }
     },
     {
@@ -13198,7 +13198,7 @@
         "our_stock_status": "instock",
         "our_sizes": {
             "2XL": 5,
-            "XL": 5,
+            "XL": 0,
             "L": 0,
             "M": 5,
             "S": 5
@@ -18108,7 +18108,7 @@
         "our_price_lir": 4390,
         "our_stock_status": "instock",
         "our_sizes": {
-            "گریپ 1": 0,
+            "گریپ 1": 5,
             "گریپ 2": 5,
             "گریپ 0": 5
         }
@@ -19944,7 +19944,7 @@
             "44.5": 0,
             "46": 999,
             "40": 0,
-            "43": 999,
+            "43": 0,
             "44": 0,
             "42.5": 0,
             "45": 0
@@ -35758,7 +35758,7 @@
         "our_stock_status": "instock",
         "our_sizes": {
             "سفید": 0,
-            "S": 5,
+            "S": 0,
             "M": 5,
             "L": 5,
             "XL": 0
@@ -35779,7 +35779,7 @@
             "S": 5,
             "M": 5,
             "L": 5,
-            "XL": 0
+            "XL": 5
         }
     },
     {
@@ -35992,7 +35992,7 @@
             "آبی": 5,
             "S": 0,
             "M": 0,
-            "L": 5,
+            "L": 0,
             "XL": 0,
             "2XL": 5
         }
