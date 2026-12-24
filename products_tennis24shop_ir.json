@@ -9462,7 +9462,7 @@
         "our_stock_status": "instock",
         "our_sizes": {
             "2XL": 5,
-            "XL": 5,
+            "XL": 0,
             "L": 0,
             "M": 5,
             "S": 5
@@ -11086,7 +11086,7 @@
         "our_sizes": {
             "39/42": 5,
             "43/46": 5,
-            "35/38": 0
+            "35/38": 5
         }
     },
     {
@@ -19670,7 +19670,7 @@
         "our_sizes": {
             "44.5": 999,
             "45.5": 999,
-            "46": 999
+            "46": 0
         }
     },
     {
@@ -32280,7 +32280,7 @@
         "our_stock_status": "instock",
         "our_sizes": {
             "43/46": 5,
-            "35/38": 0,
+            "35/38": 5,
             "39/42": 5
         }
     },
@@ -35705,7 +35705,7 @@
             "M": 5,
             "L": 5,
             "XL": 5,
-            "2XL": 4,
+            "2XL": 5,
             "3XL": 0
         }
     },
@@ -35989,12 +35989,12 @@
         "our_price_lir": 1190,
         "our_stock_status": "instock",
         "our_sizes": {
-            "آبی": 4,
+            "آبی": 5,
             "S": 0,
             "M": 0,
             "L": 0,
             "XL": 0,
-            "2XL": 4
+            "2XL": 5
         }
     },
     {
@@ -36419,7 +36419,7 @@
         "our_url": "https://tennis24shop.ir/?p=84623",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=84623",
         "our_price_lir": 4990,
-        "our_stock_status": "instock",
+        "our_stock_status": "outofstock",
         "our_sizes": []
     },
     {
