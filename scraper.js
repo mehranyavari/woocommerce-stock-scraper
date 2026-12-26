@@ -1976,6 +1976,151 @@ async function scrapeHigh5(browser, url) {
     }
 }
 
+// ==========================================
+// 🚀 اسکرپر مخصوص نایک (nike.com)
+// ==========================================
+// قیمت و مشخصات در __NEXT_DATA__ خود صفحه است، اما status سایزها در آن همیشه ACTIVE است
+// و موجودی واقعی نیست. موجودی واقعی را صفحه از api.nike.com می‌گیرد.
+const NIKE_CHANNEL_ID = 'd9a5bc42-4b9c-4976-858a-f159cf99c647';
+const NIKE_API_HEADERS = {
+    'Accept': 'application/json',
+    'nike-api-caller-id': 'com.nike.commerce.nikedotcom.web'
+};
+const NIKE_FETCH_TIMEOUT = 30000;
+
+function parseNikeStyleColor(url) {
+    const last = new URL(url).pathname.split('/').filter(Boolean).pop() || '';
+    return /^[a-z0-9]{6}-[a-z0-9]{3}$/i.test(last) ? last.toUpperCase() : null;
+}
+
+function parseNikePage(html) {
+    const match = String(html).match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+    if (!match) return null;
+    let pageProps;
+    try {
+        pageProps = JSON.parse(match[1]).props.pageProps;
+    } catch (e) {
+        return null;
+    }
+    const product = pageProps && pageProps.selectedProduct;
+    if (!product || !product.styleColor || !product.prices) return null;
+    return {
+        styleColor: String(product.styleColor).toUpperCase(),
+        groupKey: product.groupKey || pageProps.groupKey,
+        currency: product.prices.currency,
+        initialPrice: product.prices.initialPrice,
+        currentPrice: product.prices.currentPrice
+    };
+}
+
+function nikeAvailabilityUrl(groupKey) {
+    return 'https://api.nike.com/discover/product_details_availability/v1/marketplace/TR/language/tr'
+        + `/consumerChannelId/${NIKE_CHANNEL_ID}/groupKey/${encodeURIComponent(groupKey)}`;
+}
+
+function normalizeNikeSize(label) {
+    const trimmed = String(label || '').trim();
+    if (/^(one size|tek (beden|ebat))$/i.test(trimmed)) return 'Standart';
+    // normalizeSize برچسب «XS (EU 32-34)» را به «32» تبدیل می‌کند؛ سایزهای حرفی همان‌طور می‌مانند.
+    if (/^(\d*X+[SL]|[SML])(?![a-z])/i.test(trimmed)) return trimmed;
+    return normalizeSize(trimmed, 'www.nike.com');
+}
+
+// پاسخ API همهٔ رنگ‌های مدل را دارد؛ فقط سایزهای همین کد رنگ خوانده می‌شود.
+function parseNikeStocks(availability, styleColor) {
+    const stocks = {};
+    for (const item of (availability && availability.sizes) || []) {
+        if (String(item.productCode || '').toUpperCase() !== styleColor) continue;
+        const size = normalizeNikeSize(item.localizedLabel || item.label);
+        if (!size) continue;
+        const inStock = Boolean(item.availability && item.availability.isAvailable === true);
+        stocks[size] = inStock ? 1 : (stocks[size] || 0);
+    }
+    return stocks;
+}
+
+async function fetchNikeDirect(url) {
+    const pageRes = await fetch(url, {
+        headers: {
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36',
+            'Accept-Language': 'tr-TR,tr;q=0.9'
+        },
+        signal: AbortSignal.timeout(NIKE_FETCH_TIMEOUT)
+    });
+    if (pageRes.status === 404) return { notFound: true };
+    if (!pageRes.ok) throw new Error('page HTTP ' + pageRes.status);
+    const info = parseNikePage(await pageRes.text());
+    if (!info) throw new Error('product data not found in page');
+
+    const stockRes = await fetch(nikeAvailabilityUrl(info.groupKey), {
+        headers: NIKE_API_HEADERS,
+        signal: AbortSignal.timeout(NIKE_FETCH_TIMEOUT)
+    });
+    if (!stockRes.ok) throw new Error('availability HTTP ' + stockRes.status);
+    return { info, availability: await stockRes.json() };
+}
+
+async function fetchNikeWithBrowser(browser, url) {
+    const page = await browser.newPage();
+    try {
+        if (useProxy) {
+            await page.authenticate({
+                username: 'mehran',
+                password: 'mehran75'
+            });
+        }
+        const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: CONFIG.PAGE_TIMEOUT });
+        if (response && response.status() === 404) return { notFound: true };
+        const info = parseNikePage(await page.content());
+        if (!info) throw new Error('product data not found in page');
+
+        const availability = await page.evaluate(async (apiUrl, headers, timeout) => {
+            const res = await fetch(apiUrl, { headers, signal: AbortSignal.timeout(timeout) });
+            if (!res.ok) throw new Error('availability HTTP ' + res.status);
+            return res.json();
+        }, nikeAvailabilityUrl(info.groupKey), NIKE_API_HEADERS, NIKE_FETCH_TIMEOUT);
+        return { info, availability };
+    } finally {
+        try { await page.close(); } catch (e) {}
+    }
+}
+
+async function scrapeNike(browser, url) {
+    try {
+        let data;
+        try {
+            data = await fetchNikeDirect(url);
+        } catch (directError) {
+            console.log(`  ↪️ Nike direct request failed (${directError.message}); trying the browser.`);
+            data = await fetchNikeWithBrowser(browser, url);
+        }
+        if (data.notFound) return { success: false, error: 'Nike Error: product page not found (404)' };
+
+        const { info, availability } = data;
+        // وقتی رنگی حذف شود، نایک بی‌خطا رنگ دیگری از همان مدل را نشان می‌دهد.
+        const wanted = parseNikeStyleColor(url);
+        if (wanted && wanted !== info.styleColor) {
+            return { success: false, error: `Nike Error: color ${wanted} not available, page shows ${info.styleColor}` };
+        }
+        if (info.currency !== 'TRY') {
+            return { success: false, error: `Nike Error: unexpected currency ${info.currency}` };
+        }
+
+        const stocks = parseNikeStocks(availability, info.styleColor);
+        if (!Object.keys(stocks).length) return { success: false, error: 'Nike Error: no sizes found' };
+
+        const current = parseTurkishPrice(info.currentPrice);
+        const regular = parseTurkishPrice(info.initialPrice) || current;
+        if (!regular) return { success: false, error: 'Nike Error: price not found' };
+        const offer = current && current < regular ? current : null;
+
+        console.log(`  ✅ Nike URL Scraped: Regular: ${regular}₺, Offer: ${offer || '-'}₺, Stock: ${JSON.stringify(stocks)}`);
+        return { success: true, stocks, regular_price: regular, offer_price: offer };
+    } catch (error) {
+        return { success: false, error: 'Nike Error: ' + error.message };
+    }
+}
+
 function getEffectivePrice(scrapeData) {
     if (!scrapeData || !scrapeData.success) return 0;
     const reg = typeof scrapeData.regular_price === 'number' ? scrapeData.regular_price : parseFloat(scrapeData.regular_price) || 0;
@@ -2038,6 +2183,9 @@ async function processProduct(browser, product) {
         } else if (product.url.toLowerCase().includes('high5.com.tr')) {
             console.log(`Scraping Primary URL for product ${product.id} (High5 Engine)`);
             primaryData = await scrapeHigh5(browser, product.url);
+        } else if (urlMatchesDomain(product.url, 'nike.com')) {
+            console.log(`Scraping Primary URL for product ${product.id} (Nike Engine)`);
+            primaryData = await scrapeNike(browser, product.url);
         } else {
             primaryData = await scrapeProduct(browser, { id: product.id, url: product.url }, false);
         }
@@ -2089,6 +2237,9 @@ async function processProduct(browser, product) {
         } else if (product.secondary_url.toLowerCase().includes('high5.com.tr')) {
             console.log(`Scraping Secondary URL for product ${product.id} (High5 Engine)`);
             secondaryData = await scrapeHigh5(browser, product.secondary_url);
+        } else if (urlMatchesDomain(product.secondary_url, 'nike.com')) {
+            console.log(`Scraping Secondary URL for product ${product.id} (Nike Engine)`);
+            secondaryData = await scrapeNike(browser, product.secondary_url);
         } else {
             secondaryData = await scrapeProduct(browser, { id: product.id, url: product.secondary_url }, true);
         }
@@ -2323,6 +2474,11 @@ if (require.main === module) {
 }
 
 module.exports = {
+    scrapeNike,
+    parseNikePage,
+    parseNikeStocks,
+    parseNikeStyleColor,
+    normalizeNikeSize,
     scrapeHigh5,
     scrapeSpx,
     parseSpxJson,
