@@ -12,6 +12,15 @@ const CONFIG = {
     WAIT_AFTER_LOAD: 5000
 };
 
+// Static files (images, fonts), trackers and Chrome's own component downloads carry
+// no price/stock data but were ~75% of the VPS proxy traffic, so they skip the proxy.
+const PROXY_BYPASS_HOSTS = [
+    'static.ticimax.cloud', 'assets.ticimax.cloud',
+    'fonts.gstatic.com', 'fonts.googleapis.com', '*.gvt1.com',
+    '*.googletagmanager.com', '*.google-analytics.com', '*.doubleclick.net', '*.googlesyndication.com',
+    '*.facebook.com', '*.facebook.net', '*.pinterest.com', 'mc.yandex.com'
+];
+
 function getArgs() {
     const args = {};
     process.argv.slice(2).forEach(arg => {
@@ -2184,6 +2193,7 @@ async function main() {
     const launchArgs = [];
     if (useProxy) {
         launchArgs.push('--proxy-server=http://45.145.20.148:3128');
+        launchArgs.push(`--proxy-bypass-list=${PROXY_BYPASS_HOSTS.join(';')}`);
     }
 
     const browserPath = detectBrowserPath();
