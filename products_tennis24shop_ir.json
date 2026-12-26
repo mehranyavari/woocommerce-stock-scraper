@@ -2462,7 +2462,7 @@
         "our_sizes": {
             "XL": 999,
             "L": 999,
-            "M": 999,
+            "M": 0,
             "S": 999,
             "478": 0,
             "XS": 0,
@@ -6020,7 +6020,7 @@
             "41": 999,
             "42": 0,
             "42.5": 0,
-            "43": 0,
+            "43": 999,
             "44": 999,
             "45": 0,
             "38.5": 0,
@@ -6084,7 +6084,7 @@
             "41": 0,
             "42": 0,
             "42.5": 0,
-            "43": 0,
+            "43": 999,
             "44": 0,
             "45": 999,
             "46": 0
@@ -11569,13 +11569,13 @@
         "our_price_lir": 9199,
         "our_stock_status": "instock",
         "our_sizes": {
-            "41.5": 999,
+            "41.5": 0,
             "42": 999,
-            "42.5": 999,
+            "42.5": 0,
             "43.5": 999,
-            "44": 999,
-            "44.5": 999,
-            "45": 999,
+            "44": 0,
+            "44.5": 0,
+            "45": 0,
             "46": 0,
             "40.5": 0
         },
@@ -12083,10 +12083,10 @@
         "our_url": "https://tennis24shop.ir/?p=66646",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=66646",
         "our_price_lir": 19999,
-        "our_stock_status": "instock",
+        "our_stock_status": "outofstock",
         "our_sizes": {
             "2": 0,
-            "3": 999,
+            "3": 0,
             "4": 0
         }
     },
@@ -14869,7 +14869,7 @@
         "our_sizes": {
             "سرمه‌ای/نارنجی": 999,
             "S": 999,
-            "M": 998,
+            "M": 999,
             "L": 999,
             "XL": 999,
             "XS": 0
@@ -33621,7 +33621,7 @@
         "our_sizes": {
             "سفید/سبز": 0,
             "S": 0,
-            "M": 999,
+            "M": 0,
             "L": 0,
             "XL": 0,
             "XXL": 0
@@ -33639,7 +33639,7 @@
         "our_sizes": {
             "آبی سربی/نارنجی/سفید": 999,
             "S": 999,
-            "M": 998,
+            "M": 999,
             "L": 999,
             "XL": 999
         },
@@ -34865,7 +34865,7 @@
         "url": "https://www.opsarsport.com/urun/nikecourt-heritage-erkek-tenis-esofman-alti",
         "our_url": "https://tennis24shop.ir/?p=78166",
         "our_edit_url": "https://tennis24shop.ir/wp-admin/post.php?action=edit&post=78166",
-        "our_price_lir": 3600,
+        "our_price_lir": 3500,
         "our_stock_status": "instock",
         "our_sizes": {
             "سرمه‌ای": 0,
@@ -37371,7 +37371,7 @@
             "8": 999,
             "12": 999,
             "13": 999,
-            "15": 998
+            "15": 999
         }
     },
     {
