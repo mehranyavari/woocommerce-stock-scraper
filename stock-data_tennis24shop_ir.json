@@ -1,264 +1,129 @@
 {
   "2852": {
     "id": 2852,
-    "success": true,
-    "stocks": {
-      "34-38": 0,
-      "38-42": 0,
-      "42-46": 0,
-      "46-50": 0
-    },
-    "regular_price": 1050,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:28:32.799Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-multiplier-max-bilekte-2li-tenis-corabi-siyah | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:08:17.853Z"
   },
   "3052": {
     "id": 3052,
-    "success": true,
-    "stocks": {
-      "Standart": 0
-    },
-    "regular_price": 800,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:28:44.893Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-premier-tennis-doublewide-bileklik | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:08:27.920Z"
   },
   "3067": {
     "id": 3067,
-    "success": true,
-    "stocks": {
-      "Standart": 0
-    },
-    "regular_price": 800,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:28:45.108Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-swoosh-doublewide-2li-tenis-bilekligi-turuncu | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:08:27.971Z"
   },
   "3075": {
     "id": 3075,
-    "success": true,
-    "stocks": {
-      "Standart": 1
-    },
-    "regular_price": 800,
-    "offer_price": 680,
-    "lastUpdated": "2026-12-30T13:28:45.054Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-swoosh-doublewide-2li-tenis-bilekligi-pembe | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:08:27.946Z"
   },
   "3105": {
     "id": 3105,
-    "success": true,
-    "stocks": {
-      "Standart": 0
-    },
-    "regular_price": 500,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:28:56.947Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/babolat-logo-jumbo-bileklik-mavi-siyah | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:08:38.068Z"
   },
   "3111": {
     "id": 3111,
-    "success": true,
-    "stocks": {
-      "Standart": 1
-    },
-    "regular_price": 500,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:28:56.372Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/babolat-logo-jumbo-bileklik-sari-siyah | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:08:38.076Z"
   },
   "3118": {
     "id": 3118,
-    "success": true,
-    "stocks": {
-      "Standart": 0
-    },
-    "regular_price": 500,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:28:56.723Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/babolat-logo-jumbo-bileklik-beyaz | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:08:38.108Z"
   },
   "3124": {
     "id": 3124,
-    "success": true,
-    "stocks": {
-      "Standart": 1
-    },
-    "regular_price": 1100,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:29:08.144Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-swoosh-doublewide-2-li-tenis-bilekligi-beyaz-mavi | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:08:48.221Z"
   },
   "3131": {
     "id": 3131,
-    "success": true,
-    "stocks": {
-      "Standart": 0
-    },
-    "regular_price": 800,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:29:08.685Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-swoosh-doublewide-2-li-tenis-bilekligi | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:08:48.231Z"
   },
   "3137": {
     "id": 3137,
-    "success": true,
-    "stocks": {
-      "34-38": 1,
-      "38-42": 1,
-      "42-46": 0,
-      "34.38": 1
-    },
-    "regular_price": 1199,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:29:22.566Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-court-multiplier-cushioned-2li-tenis-corabi-siyah | Secondary: Raketci Error: net::ERR_TIMED_OUT at https://www.raketci.com/urun/nike-court-multiplier-cushioned-crew-2li-siyah-corap/",
+    "lastUpdated": "2026-12-30T23:08:56.321Z"
   },
   "3146": {
     "id": 3146,
-    "success": true,
-    "stocks": {
-      "Standart": 0
-    },
-    "regular_price": 570,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:29:33.432Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-swoosh-havlu-kumas-sac-bandi-kirmizi | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:09:12.044Z"
   },
   "3150": {
     "id": 3150,
-    "success": true,
-    "stocks": {
-      "Standart": 1
-    },
-    "regular_price": 900,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:29:35.353Z"
+    "success": false,
+    "error": "Primary: Raketci Error: net::ERR_TIMED_OUT at https://www.raketci.com/urun/nike-swoosh-unisex-beyaz-sac-bandi/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:09:12.059Z"
   },
   "3153": {
     "id": 3153,
-    "success": true,
-    "stocks": {
-      "Standart": 0
-    },
-    "regular_price": 460,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:29:33.357Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-swoosh-tenis-kafa-bandi-mavi | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:09:12.073Z"
   },
   "4387": {
     "id": 4387,
-    "success": true,
-    "stocks": {
-      "39": 0,
-      "40": 0,
-      "41": 0,
-      "42": 0,
-      "43": 0,
-      "44": 0,
-      "45": 0,
-      "46": 0,
-      "47": 0,
-      "38.5": 0,
-      "40.5": 0,
-      "42.5": 0,
-      "44.5": 0,
-      "45.5": 1
-    },
-    "regular_price": 7200,
-    "offer_price": 6120,
-    "lastUpdated": "2026-12-30T13:29:51.307Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-zoom-vapor-cage-4-rafa-erkek-tenis-ayakkabisi-siyah-yesil | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:09:28.127Z"
   },
   "4497": {
     "id": 4497,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 3600,
-    "offer_price": 3060,
-    "lastUpdated": "2026-12-30T13:30:03.576Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-fleece-erkek-kapusonlu-tenis-hoodie-siyah | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:09:38.197Z"
   },
   "4509": {
     "id": 4509,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 2700,
-    "offer_price": 2295,
-    "lastUpdated": "2026-12-30T13:30:04.121Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-court-fleece-erkek-kapusonlu-hoodie-mint | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:09:38.222Z"
   },
   "5593": {
     "id": 5593,
-    "success": true,
-    "stocks": {
-      "Standart": 1
-    },
-    "regular_price": 1000,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:30:18.003Z"
+    "success": false,
+    "error": "Primary: Raketci Error: net::ERR_TIMED_OUT at https://www.raketci.com/urun/nike-court-multiplier-max-unisex-tenis-corabi/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:09:48.288Z"
   },
   "5608": {
     "id": 5608,
-    "success": true,
-    "stocks": {
-      "34-38": 0,
-      "38-42": 0,
-      "42-46": 0
-    },
-    "regular_price": 1100,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:30:37.760Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-court-multiplier-cushioned-2li-tenis-corabi | Secondary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nikecourt-multiplier-cushioned-corap-2li-sk0118-100",
+    "lastUpdated": "2026-12-30T23:10:06.415Z"
   },
   "6219": {
     "id": 6219,
-    "success": true,
-    "stocks": {
-      "40": 0,
-      "41": 0,
-      "42": 0,
-      "43": 0,
-      "44": 0,
-      "45": 0,
-      "46": 0,
-      "40.5": 0,
-      "42.5": 0,
-      "44.5": 0,
-      "45.5": 0
-    },
-    "regular_price": 6800,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:30:50.245Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-court-zoom-nxt-toprak-kort-clay-erkek-tenis-ayakkabisi-siyah | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:10:16.510Z"
   },
   "6300": {
     "id": 6300,
-    "success": true,
-    "stocks": {
-      "39": 0,
-      "40": 0,
-      "41": 0,
-      "42": 0,
-      "43": 0,
-      "44": 1,
-      "45": 0,
-      "46": 0,
-      "38.5": 0,
-      "40.5": 0,
-      "42.5": 0,
-      "44.5": 0,
-      "45.5": 0
-    },
-    "regular_price": 8000,
-    "offer_price": 7200,
-    "lastUpdated": "2026-12-30T13:30:48.653Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-air-zoom-vapor-11-sert-kort-erkek-tenis-ayakkabisi-siyah | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:10:16.528Z"
   },
   "6548": {
     "id": 6548,
-    "success": true,
-    "stocks": {
-      "43": 1
-    },
-    "regular_price": 7199,
-    "offer_price": 6479,
-    "lastUpdated": "2026-12-30T13:31:11.825Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nikecourt-air-zoom-vapor-pro-2-toprak-kort-erkek-tenis-ayakkabisi-dv2020-002 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:10:32.227Z"
   },
   "6616": {
     "id": 6616,
@@ -12184,145 +12049,63 @@
   },
   "47011": {
     "id": 47011,
-    "success": true,
-    "stocks": {
-      "371": 0,
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 1849,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:51:20.429Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nikecourt-dri-fit-erkek-tenis-tisortu-4219 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:25:22.244Z"
   },
   "47022": {
     "id": 47022,
-    "success": true,
-    "stocks": {
-      "10": 0,
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 1849,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:51:20.737Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/en/nikecourt-dri-fit-erkek-tenis-tisortu-4194 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:25:22.211Z"
   },
   "47031": {
     "id": 47031,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 1850,
-    "offer_price": 1295,
-    "lastUpdated": "2026-12-30T13:51:19.085Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nikecourt-dri-fit-baskili-tenis-t-shirt-hv1715-100 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:25:22.234Z"
   },
   "47060": {
     "id": 47060,
     "success": false,
-    "error": "Primary: Boyner data not found in JSON or DOM | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:51:57.747Z"
+    "error": "Primary: Boyner Error: net::ERR_TIMED_OUT at https://www.boyner.com.tr/joma-point-erkek-beyaz-toprak-sert-kort-tenis-ayakkabisi-tpois2402ac-p-1787237 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:25:32.320Z"
   },
   "47086": {
     "id": 47086,
-    "success": true,
-    "stocks": {
-      "815": 0,
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 1,
-      "XL": 1,
-      "2XL": 0
-    },
-    "regular_price": 2100,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:51:32.067Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nikecourt-victory-dri-fit-23-cm-erkek-tenis-sortu-4068 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:25:32.346Z"
   },
   "47095": {
     "id": 47095,
-    "success": true,
-    "stocks": {
-      "229": 0,
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 1,
-      "XL": 1,
-      "2XL": 0
-    },
-    "regular_price": 2100,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:51:32.862Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nikecourt-victory-dri-fit-23-cm-erkek-tenis-sortu-4069 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:25:32.367Z"
   },
   "47133": {
     "id": 47133,
-    "success": true,
-    "stocks": {
-      "32": 1,
-      "33": 0,
-      "33.5": 0,
-      "35.5": 0
-    },
-    "regular_price": 3000,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:52:09.641Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/babolat-propulse-junior-all-court-girl-cocuk-tenis-ayakkabisi-white-coral | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:25:42.451Z"
   },
   "47144": {
     "id": 47144,
-    "success": true,
-    "stocks": {
-      "31": 0,
-      "32": 0,
-      "33": 0,
-      "34": 0,
-      "35": 0,
-      "33.5": 0,
-      "35.5": 0
-    },
-    "regular_price": 3000,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:52:09.843Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/babolat-propulse-cocuk-tenis-ayakkabisi-turuncu | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:25:42.493Z"
   },
   "47158": {
     "id": 47158,
-    "success": true,
-    "stocks": {
-      "31": 0,
-      "33": 0,
-      "34": 0,
-      "35": 0,
-      "35.5": 0
-    },
-    "regular_price": 3500,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:52:09.147Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/babolat-jet-mach-3-cocuk-tenis-ayakkabisi-red | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:25:42.460Z"
   },
   "47167": {
     "id": 47167,
-    "success": true,
-    "stocks": {
-      "31": 0,
-      "32": 0,
-      "33": 0,
-      "34": 0,
-      "35": 0,
-      "33.5": 0,
-      "35.5": 0
-    },
-    "regular_price": 3500,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:52:20.728Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/babolat-jet-mach-3-cocuk-tenis-ayakkabisi-summer | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:25:58.184Z"
   },
   "47212": {
     "id": 47212,
@@ -12334,513 +12117,237 @@
   },
   "47221": {
     "id": 47221,
-    "success": true,
-    "stocks": {
-      "40": 0,
-      "42": 0,
-      "43": 0,
-      "44": 0,
-      "46": 0,
-      "47": 0,
-      "48": 0,
-      "45.5": 0,
-      "41.5": 0,
-      "42.5": 0,
-      "44.5": 0,
-      "46.5": 0,
-      "40.5": 0
-    },
-    "regular_price": 4399,
-    "offer_price": 3299,
-    "lastUpdated": "2026-12-30T13:52:42.769Z"
+    "success": false,
+    "error": "Primary: Korayspor Error: net::ERR_TIMED_OUT at https://www.korayspor.com/adidas-ayakkabi-tenis-courtquick-padel-m-jp7232/ | Secondary: Adidas Error: net::ERR_TIMED_OUT at https://www.adidas.com.tr/tr/courtquick-padel-ayakkabisi/JP7232.html?pr=nosearch_rr&slot=2&rec=mt",
+    "lastUpdated": "2026-12-30T23:26:06.267Z"
   },
   "47242": {
     "id": 47242,
-    "success": true,
-    "stocks": {
-      "40": 0,
-      "42": 0,
-      "43": 0,
-      "44": 0,
-      "46": 0,
-      "48": 0,
-      "39.5": 0,
-      "41.5": 0,
-      "44.5": 0,
-      "46.5": 0,
-      "40.5": 0,
-      "45.5": 0,
-      "42.5": 0,
-      "47.5": 0
-    },
-    "regular_price": 4399,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:52:24.321Z"
+    "success": false,
+    "error": "Primary: Korayspor Error: net::ERR_TIMED_OUT at https://www.korayspor.com/adidas-ayakkabi-tenis-courtquick-padel-m-ie3925/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:25:58.213Z"
   },
   "47263": {
     "id": 47263,
-    "success": true,
-    "stocks": {
-      "36": 1,
-      "38": 1,
-      "40": 1,
-      "36.5": 1,
-      "37.5": 1,
-      "38.5": 0,
-      "39.5": 0,
-      "40.5": 1,
-      "41.5": 0
-    },
-    "regular_price": 4399,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:53:12.253Z"
+    "success": false,
+    "error": "Primary: Adidas Error: net::ERR_TIMED_OUT at https://www.adidas.com.tr/tr/courtquick-padel-ayakkabisi/JP7229.html | Secondary: Korayspor Error: net::ERR_TIMED_OUT at https://www.korayspor.com/adidas-ayakkabi-tenis-courtquick-padel-w-jp7229/?srsltid=AfmBOorvLZM_KrRQGZOx1KDtfHEvKrZZeJZvmzwJwFHq_FlJ_e83-VMW",
+    "lastUpdated": "2026-12-30T23:26:24.492Z"
   },
   "47285": {
     "id": 47285,
-    "success": true,
-    "stocks": {
-      "37": 0,
-      "38": 1,
-      "36.5": 0
-    },
-    "regular_price": 2624,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:53:19.653Z"
+    "success": false,
+    "error": "Primary: Intersport Error: net::ERR_TIMED_OUT at https://www.intersport.com.tr/urun/adidas-courtquick-pick-padel-kadin-beyaz-tenis-ayakkabisi/ih3407/ | Secondary: Navigation Error: net::ERR_TIMED_OUT at https://www.hepsiburada.com/adidas-performance-ih3407-courtquick-padel-shoes-pm-HBC00007OIX85",
+    "lastUpdated": "2026-12-30T23:26:24.475Z"
   },
   "47303": {
     "id": 47303,
-    "success": true,
-    "stocks": {},
-    "regular_price": null,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:53:01.030Z"
+    "success": false,
+    "error": "Primary: Adidas Error: net::ERR_TIMED_OUT at https://www.adidas.com.tr/tr/crazyquick-boost-padel-ayakkabisi/JP9588.html | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:26:16.415Z"
   },
   "47333": {
     "id": 47333,
-    "success": true,
-    "stocks": {
-      "36": 0,
-      "38": 0,
-      "39": 0,
-      "40": 1,
-      "41": 0,
-      "42": 0,
-      "43": 0,
-      "44": 0,
-      "104": 0,
-      "36.5": 0,
-      "37.5": 0,
-      "38.5": 0,
-      "40.5": 1,
-      "35.5": 0,
-      "42.5": 0,
-      "44.5": 0
-    },
-    "regular_price": 6799,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:53:41.055Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nike-vapor-lite-3-toprak-tenis-ayakkabisi | Secondary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nike-vapor-lite-3-kadin-sert-kort-tenis-ayakkabisi-4187",
+    "lastUpdated": "2026-12-30T23:26:42.696Z"
   },
   "47349": {
     "id": 47349,
-    "success": true,
-    "stocks": {
-      "36": 1,
-      "38": 0,
-      "39": 0,
-      "40": 0,
-      "41": 0,
-      "42": 0,
-      "36.5": 1,
-      "37.5": 0,
-      "38.5": 0,
-      "40.5": 0,
-      "35.5": 1
-    },
-    "regular_price": 6900,
-    "offer_price": 4830,
-    "lastUpdated": "2026-12-30T13:53:48.942Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nike-vapor-pro-3-sert-kort-tenis-ayakkabisi-fz2158-106 | Secondary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/nike-vapor-pro-3-sert-kort-tenis-ayakkabisi-1",
+    "lastUpdated": "2026-12-30T23:26:42.722Z"
   },
   "47370": {
     "id": 47370,
-    "success": true,
-    "stocks": {
-      "36": 0,
-      "38": 0,
-      "39": 0,
-      "40": 0,
-      "41": 0,
-      "36.5": 0,
-      "37.5": 0,
-      "38.5": 0,
-      "40.5": 0
-    },
-    "regular_price": 4000,
-    "offer_price": 2800,
-    "lastUpdated": "2026-12-30T13:53:31.010Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nike-court-lite-4-sert-kort-tenis-ayakkabisi-fd6575-103 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:26:34.654Z"
   },
   "47432": {
     "id": 47432,
-    "success": true,
-    "stocks": {
-      "39": 0,
-      "40": 0,
-      "41": 1,
-      "42": 0,
-      "43": 0,
-      "44": 1,
-      "45": 1,
-      "44.5": 1,
-      "38.5": 0,
-      "40.5": 1,
-      "42.5": 1,
-      "45.5": 1
-    },
-    "regular_price": 6900,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:54:18.695Z"
+    "success": false,
+    "error": "Primary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/nike-vapor-pro-3-sert-kort-erkek-tenis-ayakkabisi | Secondary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-vapor-pro-3-sert-kort-erkek-tenis-ayakkabisi-racer-blue",
+    "lastUpdated": "2026-12-30T23:27:06.506Z"
   },
   "47470": {
     "id": 47470,
-    "success": true,
-    "stocks": {},
-    "regular_price": null,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:54:07.273Z"
+    "success": false,
+    "error": "Primary: Adidas Error: net::ERR_TIMED_OUT at https://www.adidas.com.tr/tr/club-tennis-climacool-3-stripes-tisort/JG0980.html?forceSelSize=XL | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:26:58.465Z"
   },
   "47483": {
     "id": 47483,
-    "success": true,
-    "stocks": {},
-    "regular_price": null,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:54:07.306Z"
+    "success": false,
+    "error": "Primary: Adidas Error: net::ERR_TIMED_OUT at https://www.adidas.com.tr/tr/club-tennis-climacool-3-stripes-sort/JE0408.html?forceSelSize=S+7%22 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:26:58.455Z"
   },
   "47495": {
     "id": 47495,
-    "success": true,
-    "stocks": {},
-    "regular_price": null,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:54:37.152Z"
+    "success": false,
+    "error": "Primary: Adidas Error: net::ERR_TIMED_OUT at https://www.adidas.com.tr/tr/tennis-pro-climacool_-freelift-polo-tisort/JL9675.html | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:27:16.636Z"
   },
   "47507": {
     "id": 47507,
-    "success": true,
-    "stocks": {},
-    "regular_price": null,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:54:37.209Z"
+    "success": false,
+    "error": "Primary: Adidas Error: net::ERR_TIMED_OUT at https://www.adidas.com.tr/tr/club-tennis-polo-shirt/JF8507.html | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:27:16.623Z"
   },
   "47519": {
     "id": 47519,
-    "success": true,
-    "stocks": {},
-    "regular_price": null,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:54:37.104Z"
+    "success": false,
+    "error": "Primary: Adidas Error: net::ERR_TIMED_OUT at https://www.adidas.com.tr/tr/tennis-climacool-polo-tisort/JH3395.html | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:27:16.603Z"
   },
   "47531": {
     "id": 47531,
-    "success": true,
-    "stocks": {},
-    "regular_price": null,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:54:55.588Z"
+    "success": false,
+    "error": "Primary: Adidas Error: net::ERR_TIMED_OUT at https://www.adidas.com.tr/tr/club-tennis-climacool-henley-tisort/JD8645.html | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:27:26.731Z"
   },
   "47544": {
     "id": 47544,
-    "success": true,
-    "stocks": {},
-    "regular_price": null,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:54:55.633Z"
+    "success": false,
+    "error": "Primary: Adidas Error: net::ERR_TIMED_OUT at https://www.adidas.com.tr/tr/tennis-climacool-freelift-polo-tisort/JH3383.html | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:27:26.772Z"
   },
   "47558": {
     "id": 47558,
-    "success": true,
-    "stocks": {},
-    "regular_price": null,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:54:55.584Z"
+    "success": false,
+    "error": "Primary: Adidas Error: net::ERR_TIMED_OUT at https://www.adidas.com.tr/tr/tennis-happy-3-balls-graphic-tisort/JD8252.html | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:27:26.727Z"
   },
   "47572": {
     "id": 47572,
-    "success": true,
-    "stocks": {},
-    "regular_price": null,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:55:14.055Z"
+    "success": false,
+    "error": "Primary: Adidas Error: net::ERR_TIMED_OUT at https://www.adidas.com.tr/tr/tennis-climacool-polo-tisort/JD8643.html | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:27:42.457Z"
   },
   "47584": {
     "id": 47584,
-    "success": true,
-    "stocks": {},
-    "regular_price": null,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:55:13.992Z"
+    "success": false,
+    "error": "Primary: Adidas Error: net::ERR_TIMED_OUT at https://www.adidas.com.tr/tr/tennis-pro-climacool_-freelift-tisort/JE3508.html | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:27:42.490Z"
   },
   "47597": {
     "id": 47597,
-    "success": true,
-    "stocks": {},
-    "regular_price": null,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:55:14.001Z"
+    "success": false,
+    "error": "Primary: Adidas Error: net::ERR_TIMED_OUT at https://www.adidas.com.tr/tr/tennis-pro-climacool_-freelift-tisort/JG1120.html | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:27:42.475Z"
   },
   "47639": {
     "id": 47639,
-    "success": true,
-    "stocks": {
-      "85": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "XS": 0,
-      "2XL": 0
-    },
-    "regular_price": 2900,
-    "offer_price": 2030,
-    "lastUpdated": "2026-12-30T13:55:33.864Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nikecourt-heritage-tenis-esofman-alti-fz6928-085 | Secondary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nikecourt-heritage-erkek-tenis-esofman-alti-3958",
+    "lastUpdated": "2026-12-30T23:28:00.651Z"
   },
   "47653": {
     "id": 47653,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 2900,
-    "offer_price": 2030,
-    "lastUpdated": "2026-12-30T13:55:25.795Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nikecourt-heritage-tenis-esofman-alti-fz6928-379 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:27:52.601Z"
   },
   "47666": {
     "id": 47666,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 2900,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:55:24.384Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-heritage-mirasi-erkek-tenis-esofman-alti-pale-ivory-deep-night-light-crimson | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:27:52.616Z"
   },
   "47682": {
     "id": 47682,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:55:53.914Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.n11.com/urun/adidas-if9129-barricade-13-beyaz-all-court-erkek-tenis-ayakkabisi-59255778 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:28:10.740Z"
   },
   "47737": {
     "id": 47737,
-    "success": true,
-    "stocks": {
-      "10": 0,
-      "XS": 1,
-      "S": 1,
-      "M": 0,
-      "L": 1,
-      "XL": 1,
-      "2XL": 0
-    },
-    "regular_price": 3299,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:55:54.692Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nikecourt-heritage-dri-fit-fleece-erkek-tenis-sortu-4214 | Secondary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-heritage-dri-fit-fleece-erkek-tenis-sortu-siyah",
+    "lastUpdated": "2026-12-30T23:28:11.016Z"
   },
   "47747": {
     "id": 47747,
-    "success": true,
-    "stocks": {
-      "415": 0,
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 3299,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:55:54.015Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-heritage-erkek-dri-fit-fleece-tenis-sortu-blue-force | Secondary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nikecourt-heritage-dri-fit-fleece-erkek-tenis-sortu-4213",
+    "lastUpdated": "2026-12-30T23:28:11.001Z"
   },
   "47757": {
     "id": 47757,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 2600,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:56:05.035Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-court-heritage-6-15-cm-erkek-tenis-sortu | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:28:26.727Z"
   },
   "47762": {
     "id": 47762,
-    "success": true,
-    "stocks": {
-      "717": 0,
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 1,
-      "2XL": 0
-    },
-    "regular_price": 2499,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:56:07.237Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nikecourt-dri-fit-victory-18-cm-erkek-tenis-sortu-3867 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:28:26.728Z"
   },
   "47777": {
     "id": 47777,
-    "success": true,
-    "stocks": {
-      "411": 0,
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 2499,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:56:07.841Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nikecourt-dri-fit-victory-18-cm-erkek-tenis-sortu-4210 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:28:26.747Z"
   },
   "47787": {
     "id": 47787,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 2000,
-    "offer_price": 1400,
-    "lastUpdated": "2026-12-30T13:56:20.430Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nikecourt-dri-fit-victory-18-cm-tenis-sortu-fd5380-844 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:28:36.816Z"
   },
   "47803": {
     "id": 47803,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 3200,
-    "offer_price": 2240,
-    "lastUpdated": "2026-12-30T13:56:27.480Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nikecourt-slam-dri-fit-erkek-tenis-sortu-fz6937-110 | Secondary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-court-slam-6-15-cm-erkek-tenis-sortu",
+    "lastUpdated": "2026-12-30T23:28:44.907Z"
   },
   "47812": {
     "id": 47812,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 3200,
-    "offer_price": 2240,
-    "lastUpdated": "2026-12-30T13:56:20.256Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nikecourt-slam-dri-fit-erkek-tenis-sortu-fz6937-539 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:28:36.826Z"
   },
   "47821": {
     "id": 47821,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 3200,
-    "offer_price": 2240,
-    "lastUpdated": "2026-12-30T13:56:38.254Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nikecourt-slam-dri-fit-erkek-tenis-sortu-fz6937-619 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:28:54.957Z"
   },
   "48109": {
     "id": 48109,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 1100,
-    "offer_price": 770,
-    "lastUpdated": "2026-12-30T13:56:52.144Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nike-dri-fit-multi-genc-cocuk-antrenman-atlet- | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:29:05.023Z"
   },
   "48125": {
     "id": 48125,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 1300,
-    "offer_price": 910,
-    "lastUpdated": "2026-12-30T13:56:50.167Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nike-one-dri-fit-fitted-genc-kiz-antrenman-t-shirt-fz5600-844 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:29:05.073Z"
   },
   "48134": {
     "id": 48134,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 1300,
-    "offer_price": 910,
-    "lastUpdated": "2026-12-30T13:56:51.183Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nike-one-dri-fit-fitted-genc-kiz-antrenman-t-shirt-fz5600-537 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:29:05.052Z"
   },
   "48145": {
     "id": 48145,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 1400,
-    "offer_price": 980,
-    "lastUpdated": "2026-12-30T13:57:04.315Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nike-one-dri-fit-fitted-genc-kiz-antrenman-t-shirt-fz5600-736 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:29:20.802Z"
   },
   "48154": {
     "id": 48154,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 1
-    },
-    "regular_price": 1400,
-    "offer_price": 980,
-    "lastUpdated": "2026-12-30T13:57:07.548Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nike-one-dri-fit-fitted-genc-kiz-antrenman-t-shirt-fz5600-100 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:29:20.768Z"
   },
   "48165": {
     "id": 48165,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 1400,
-    "offer_price": 980,
-    "lastUpdated": "2026-12-30T13:57:04.420Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nike-one-dri-fit-fitted-genc-kiz-antrenman-t-shirt-fz5600-010 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:29:20.770Z"
   },
   "48176": {
     "id": 48176,
@@ -13638,87 +13145,45 @@
   },
   "49331": {
     "id": 49331,
-    "success": true,
-    "stocks": {},
-    "regular_price": 3600,
-    "offer_price": 3564,
-    "lastUpdated": "2026-12-30T13:31:10.032Z"
+    "success": false,
+    "error": "Primary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/nikecourt-vapor-lite-2-sert-kort-kadin-tenis-ayakkabisi-1 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:10:32.239Z"
   },
   "49347": {
     "id": 49347,
-    "success": true,
-    "stocks": {
-      "41": 1
-    },
-    "regular_price": 3500,
-    "offer_price": 3080,
-    "lastUpdated": "2026-12-30T13:31:32.510Z"
+    "success": false,
+    "error": "Primary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/nikecourt-vapor-lite-2-sert-kort-kadin-tenis-ayakkabisi | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:10:42.369Z"
   },
   "49372": {
     "id": 49372,
-    "success": true,
-    "stocks": {},
-    "regular_price": 5800,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:31:31.003Z"
+    "success": false,
+    "error": "Primary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/nike-zoom-gp-mucadelesi-1-sert-kort-kadin-tenis-ayakkabisi | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:10:42.346Z"
   },
   "49395": {
     "id": 49395,
-    "success": true,
-    "stocks": {
-      "36.5": 1
-    },
-    "regular_price": 5399,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:31:30.086Z"
+    "success": false,
+    "error": "Primary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/nikecourt-air-zoom-vapor-pro-2-sert-kort-kadin-tenis-ayakkabisi-1 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:10:42.396Z"
   },
   "49432": {
     "id": 49432,
-    "success": true,
-    "stocks": {
-      "38": 0,
-      "39": 0,
-      "40": 0,
-      "41": 0,
-      "36.5": 0,
-      "37.5": 0,
-      "38.5": 0,
-      "40.5": 0
-    },
-    "regular_price": 6700,
-    "offer_price": 4690,
-    "lastUpdated": "2026-12-30T13:31:43.256Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nike-zoom-gp-challenge-1-sert-kort-tenis-ayakkabisi-fb3148-102 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:10:52.481Z"
   },
   "49446": {
     "id": 49446,
-    "success": true,
-    "stocks": {
-      "36": 0,
-      "38": 0,
-      "39": 0,
-      "40": 0,
-      "41": 0,
-      "42": 0,
-      "35.5": 0,
-      "36.5": 0,
-      "37.5": 0,
-      "38.5": 0,
-      "40.5": 0
-    },
-    "regular_price": 6700,
-    "offer_price": 4690,
-    "lastUpdated": "2026-12-30T13:31:43.809Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nike-zoom-gp-challenge-1-sert-kort-tenis-ayakkabisi-fb3148-001 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:10:52.491Z"
   },
   "49463": {
     "id": 49463,
-    "success": true,
-    "stocks": {
-      "38": 1,
-      "40": 1
-    },
-    "regular_price": 6699,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:31:50.698Z"
+    "success": false,
+    "error": "Primary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/nike-zoom-gp-challenge-1-kadin-sert-zemin-tenis-ayakkabisi-1 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:10:52.517Z"
   },
   "49534": {
     "id": 49534,
@@ -13746,38 +13211,26 @@
   "49764": {
     "id": 49764,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:32:09.602Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.bigjoy.com.tr/onthego-electrolyte-sports-drink-orman-meyveli-20-tablet | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:11:02.625Z"
   },
   "49771": {
     "id": 49771,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:32:09.248Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.bigjoy.com.tr/onthego-electrolyte-sports-drink-limon-20-tablet | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:11:02.648Z"
   },
   "49787": {
     "id": 49787,
-    "success": true,
-    "stocks": {
-      "34-38": 0,
-      "38-42": 0,
-      "42-46": 0
-    },
-    "regular_price": 1550,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:32:17.870Z"
+    "success": false,
+    "error": "Primary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/nike-everyday-plus-cushioned-crew-antrenman-coraplari-3-cift-7 | Secondary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nike-everyday-plus-cushion-crew-unisex-6li-corap-sx6897-903",
+    "lastUpdated": "2026-12-30T23:11:10.722Z"
   },
   "49799": {
     "id": 49799,
-    "success": true,
-    "stocks": {
-      "34-38": 0,
-      "38-42": 0,
-      "42-46": 0
-    },
-    "regular_price": 1200,
-    "offer_price": 840,
-    "lastUpdated": "2026-12-30T13:32:28.472Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nike-everyday-plus-cushioned-unisex-6li-corap3 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:11:26.382Z"
   },
   "49892": {
     "id": 49892,
@@ -13913,8 +13366,8 @@
   "50585": {
     "id": 50585,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:32:52.188Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.trendyol.com/asics/gel-challenger-15-mavi-kadin-padel-ayakkabisi-p-977072180 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:11:36.440Z"
   },
   "50600": {
     "id": 50600,
@@ -13940,26 +13393,26 @@
   "50615": {
     "id": 50615,
     "success": false,
-    "error": "Primary: Navigation Error: Navigation timeout of 90000 ms exceeded | Secondary: productDetailModel not found",
-    "lastUpdated": "2026-12-30T13:34:19.921Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.hepsiburada.com/asics-gel-challenger-15-padel-erkek-white-traditional-tenis-ayakkabisi-1041a511-100-p-HBCV0000A0JZJW | Secondary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/p-gel-challenger-15-padel-erkek-pembe-1041a511-100",
+    "lastUpdated": "2026-12-30T23:11:44.527Z"
   },
   "50635": {
     "id": 50635,
     "success": false,
-    "error": "Primary: productDetailModel not found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:34:38.308Z"
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/p-gel-challenger-15-padel-kadin-pembe-1042a296-100 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:11:54.647Z"
   },
   "50669": {
     "id": 50669,
     "success": false,
-    "error": "Primary: productDetailModel not found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:34:38.505Z"
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/p-gel-resolution-x-padel-kadin-lacivert-1042a285-400 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:11:54.659Z"
   },
   "50688": {
     "id": 50688,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: Variable 'productDetailModel' NOT found",
-    "lastUpdated": "2026-12-30T13:34:44.421Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://bayramoglushoes.com/asics-gel-challenger-15-padel-a101041a511-800 | Secondary: Navigation Error: net::ERR_TIMED_OUT at https://www.hepsiburada.com/asics-gel-challenger-15-padel-erkek-white-traditional-tenis-ayakkabisi-1041a511-100-pm-HBC0000A0JZ6Z",
+    "lastUpdated": "2026-12-30T23:12:02.722Z"
   },
   "50716": {
     "id": 50716,
@@ -14259,31 +13712,15 @@
   },
   "51468": {
     "id": 51468,
-    "success": true,
-    "stocks": {
-      "36": 0,
-      "38": 0,
-      "39": 0,
-      "40": 0,
-      "41": 0,
-      "42": 0,
-      "35.5": 0,
-      "36.5": 0,
-      "37.5": 0,
-      "38.5": 0,
-      "40.5": 0
-    },
-    "regular_price": 8500,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:35:04.010Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-vapor-12-sert-kort-kadin-tenis-ayakkabisi-summit-white | Secondary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nike-vapor-12-sert-kort-tenis-ayakkabisi-fv5554-101",
+    "lastUpdated": "2026-12-30T23:12:20.869Z"
   },
   "51492": {
     "id": 51492,
-    "success": true,
-    "stocks": {},
-    "regular_price": 6900,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:35:02.738Z"
+    "success": false,
+    "error": "Primary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/nike-vapor-pro-3-sert-kort-tenis-ayakkabisi-2 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:12:12.825Z"
   },
   "51525": {
     "id": 51525,
@@ -15061,99 +14498,45 @@
   },
   "53143": {
     "id": 53143,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 3500,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:35:18.673Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-rafa-dri-fit-adv-erkek-tenis-ustu-volt | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:12:34.955Z"
   },
   "53164": {
     "id": 53164,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 3600,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:35:18.808Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-heritage-erkek-tenis-ceketi-pale-ivory-deep-night-light-crimson | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:12:34.976Z"
   },
   "53175": {
     "id": 53175,
-    "success": true,
-    "stocks": {
-      "S": 1,
-      "M": 1,
-      "L": 1,
-      "XL": 0
-    },
-    "regular_price": 3600,
-    "offer_price": 3060,
-    "lastUpdated": "2026-12-30T13:35:30.599Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-heritage-baskili-erkek-tenis-hoodie-kahverengi | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:12:50.677Z"
   },
   "53188": {
     "id": 53188,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 1,
-      "XL": 1
-    },
-    "regular_price": 3600,
-    "offer_price": 3060,
-    "lastUpdated": "2026-12-30T13:35:30.546Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-heritage-baskili-erkek-tenis-hoodie-krem | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:12:50.710Z"
   },
   "53199": {
     "id": 53199,
-    "success": true,
-    "stocks": {
-      "10": 0,
-      "XS": 1,
-      "S": 1,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 3600,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:35:40.130Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nikecourt-heritage-dri-fit-fleece-erkek-kapusonlu-tenis-ustu-3689 | Secondary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-baskili-erkek-tenis-hoodie-siyah",
+    "lastUpdated": "2026-12-30T23:12:50.943Z"
   },
   "53214": {
     "id": 53214,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 1,
-      "L": 1
-    },
-    "regular_price": 2400,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:35:55.375Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-dri-fit-heritage-fransiz-havlu-kumasi-kadin-tenis-ustu-cherry | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:12:58.772Z"
   },
   "53240": {
     "id": 53240,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 2400,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:35:52.466Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-dri-fit-heritage-fransiz-havlu-kumasi-kadin-tenis-ustu-beyaz | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:13:01.073Z"
   },
   "53264": {
     "id": 53264,
@@ -15197,90 +14580,39 @@
   },
   "53291": {
     "id": 53291,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 0,
-      "L": 1
-    },
-    "regular_price": 3800,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:35:53.257Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-court-heritage-logo-kadin-tenis-ceketi-turuncu | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:13:01.050Z"
   },
   "53314": {
     "id": 53314,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0
-    },
-    "regular_price": 3800,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:36:05.867Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-court-heritage-logo-kadin-tenis-ceketi-football-grey | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:13:11.171Z"
   },
   "53320": {
     "id": 53320,
-    "success": true,
-    "stocks": {
-      "10": 0,
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 4299,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:36:24.547Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nikecourt-heritage-phoenix-fleece-ekstra-bol-kesimli-sifir-yakali-kadin-sweatshirtu-4307 | Secondary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nikecourt-heritage-phoenix-fleece-kadin-sweatshirt",
+    "lastUpdated": "2026-12-30T23:13:19.273Z"
   },
   "53333": {
     "id": 53333,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0
-    },
-    "regular_price": 2900,
-    "offer_price": 2030,
-    "lastUpdated": "2026-12-30T13:36:06.291Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nike-sportswear-phoenix-polar-kapsonlu-sweatshirt | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:13:11.191Z"
   },
   "53343": {
     "id": 53343,
-    "success": true,
-    "stocks": {
-      "63": 0,
-      "XS": 0,
-      "S": 0,
-      "M": 1,
-      "L": 1,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 2900,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:36:43.708Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nike-sportswear-phoenix-fleece-bol-kesimli-kadin-kapusonlu-sweatshirtu-4179 | Secondary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nike-sportswear-phoenix-oversize-kapusonlu-sweatshirt-dq5860-063",
+    "lastUpdated": "2026-12-30T23:13:43.022Z"
   },
   "53357": {
     "id": 53357,
-    "success": true,
-    "stocks": {
-      "10": 1,
-      "XS": 1,
-      "S": 1,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 2800,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:36:36.108Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nike-sportswear-phoenix-fleece-kadin-kapusonlu-sweatshir-4175 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:13:34.964Z"
   },
   "53392": {
     "id": 53392,
@@ -15358,16 +14690,9 @@
   },
   "53538": {
     "id": 53538,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 3100,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:36:55.770Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-fransiz-havlu-kumasi-erkek-tenis-esofman-alti-kahverengi | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:13:55.073Z"
   },
   "53652": {
     "id": 53652,
@@ -15395,163 +14720,75 @@
   },
   "54187": {
     "id": 54187,
-    "success": true,
-    "stocks": {
-      "40": 0,
-      "42": 0,
-      "43": 0,
-      "44": 0,
-      "46": 0,
-      "47": 0,
-      "40.5": 0,
-      "41.5": 1,
-      "42.5": 0,
-      "44.5": 0,
-      "45.5": 0,
-      "46.5": 0
-    },
-    "regular_price": 8799,
-    "offer_price": 6599,
-    "lastUpdated": "2026-12-30T13:37:35.400Z"
+    "success": false,
+    "error": "Primary: Adidas Error: net::ERR_TIMED_OUT at https://www.adidas.com.tr/tr/crazyquick-boost-padel-ayakkabisi/JP7203.html | Secondary: Korayspor Error: net::ERR_TIMED_OUT at https://www.korayspor.com/adidas-ayakkabi-tenis-crazyquick-boost-padel-m-jp7203/?srsltid=AfmBOop3-mfMs--4N4ViAlxkDkwuuPUOz1nnKyhsGFE7hEO4nv5Y4R-1",
+    "lastUpdated": "2026-12-30T23:14:21.248Z"
   },
   "54212": {
     "id": 54212,
     "success": false,
-    "error": "Primary: productDetailModel not found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:37:22.065Z"
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/p-gel-resolution-x-padel-erkek-lacivert-tenis-ayakkabisi-1041a492-402 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:14:13.189Z"
   },
   "54240": {
     "id": 54240,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 1
-    },
-    "regular_price": 4300,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:37:48.122Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-ace-advantage-dri-fit-kadin-tenis-etegi-world-indigo | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:14:31.399Z"
   },
   "54250": {
     "id": 54250,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 0,
-      "L": 1
-    },
-    "regular_price": 4300,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:37:48.039Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-court-advantage-ace-pileli-kadin-tenis-etegi-lacivert | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:14:31.353Z"
   },
   "54265": {
     "id": 54265,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 0,
-      "M": 1,
-      "L": 1
-    },
-    "regular_price": 4000,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:37:47.387Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-summer-advantage-ace-pilili-kadin-tenis-etegi-apricot-agate | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:14:31.373Z"
   },
   "54276": {
     "id": 54276,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 1
-    },
-    "regular_price": 4000,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:38:01.024Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-ace-advantage-dri-fit-pileli-kadin-tenis-etegi-siyah | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:14:41.486Z"
   },
   "54289": {
     "id": 54289,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 1,
-      "L": 1
-    },
-    "regular_price": 4799,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:38:07.799Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-ace-advantage-dri-fit-pileli-kadin-tenis-etegi-beyaz | Secondary: Sportive Error: net::ERR_TIMED_OUT at https://www.sportive.com.tr/nike-court-ace-advantage-dri-fit-pileli-kadin-beyaz-tenis-etegi-fz6512-100-1/",
+    "lastUpdated": "2026-12-30T23:14:49.578Z"
   },
   "54302": {
     "id": 54302,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 1
-    },
-    "regular_price": 3400,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:37:59.788Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-dri-fit-heritage-kadin-tenis-etegi-mavi | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:14:41.499Z"
   },
   "54318": {
     "id": 54318,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 0,
-      "M": 0,
-      "L": 0
-    },
-    "regular_price": 3100,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:38:21.498Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-dri-fit-heritage-kadin-tenis-etegi-siyah | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:15:05.370Z"
   },
   "54331": {
     "id": 54331,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 1,
-      "L": 1
-    },
-    "regular_price": 3100,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:38:19.578Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-dri-fit-heritage-kadin-tenis-etegi-beyaz | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:15:05.347Z"
   },
   "54351": {
     "id": 54351,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0
-    },
-    "regular_price": 3400,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:38:20.516Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-slam-pro-kadin-tenis-etegi-bordo | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:15:05.387Z"
   },
   "54361": {
     "id": 54361,
-    "success": true,
-    "stocks": {
-      "276": 0,
-      "XS": 0,
-      "S": 1,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 4700,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:38:43.834Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nikecourt-heritage-dri-fit-fransiz-havlu-kumasi-erkek-kapusonlu-tenis-sweatshirtu-4438 | Secondary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-heritage-dri-fit-french-terry-erkek-tenis-hoodie-neutral-olive",
+    "lastUpdated": "2026-12-30T23:15:23.550Z"
   },
   "54375": {
     "id": 54375,
@@ -15593,149 +14830,63 @@
   },
   "54414": {
     "id": 54414,
-    "success": true,
-    "stocks": {
-      "661": 0,
-      "XS": 0,
-      "S": 0,
-      "M": 1,
-      "L": 0,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 4700,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:38:44.678Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nikecourt-heritage-dri-fit-fransiz-havlu-kumasi-erkek-kapusonlu-tenis-sweatshirtu-4453 | Secondary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-heritage-dri-fit-french-terry-erkek-tenis-hoodie-bordo",
+    "lastUpdated": "2026-12-30T23:15:23.567Z"
   },
   "54422": {
     "id": 54422,
-    "success": true,
-    "stocks": {
-      "100": 0,
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 4699,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:38:36.746Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nikecourt-heritage-dri-fit-fransiz-havlu-kumasi-erkek-kapusonlu-tenis-sweatshirtu-4447 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:15:15.508Z"
   },
   "54433": {
     "id": 54433,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 1
-    },
-    "regular_price": 4700,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:38:55.323Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-heritage-dri-fit-erkek-tenis-jogger-pantolon-bordo | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:15:33.637Z"
   },
   "54445": {
     "id": 54445,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 4700,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:38:55.691Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-heritage-dri-fit-erkek-tenis-jogger-pantolon-beyaz | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:15:33.644Z"
   },
   "54463": {
     "id": 54463,
-    "success": true,
-    "stocks": {
-      "652": 0,
-      "XS": 0,
-      "S": 1,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 3300,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:39:05.364Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nikecourt-advantage-dri-fit-erkek-tenis-ustu-4404 | Secondary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-advantage-dri-fit-erkek-tenis-ustu-burgundy-crush",
+    "lastUpdated": "2026-12-30T23:15:33.890Z"
   },
   "54475": {
     "id": 54475,
-    "success": true,
-    "stocks": {
-      "386": 0,
-      "XS": 0,
-      "S": 1,
-      "M": 1,
-      "L": 1,
-      "XL": 1,
-      "2XL": 0
-    },
-    "regular_price": 3300,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:39:25.313Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nikecourt-advantage-dri-fit-erkek-tenis-ustu-4383 | Secondary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-advantage-dri-fit-erkek-tenis-ustu-oil-green",
+    "lastUpdated": "2026-12-30T23:15:49.836Z"
   },
   "54488": {
     "id": 54488,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 3300,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:39:16.643Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-advantage-dri-fit-erkek-tenis-ustu-light-lemon | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:15:49.630Z"
   },
   "54500": {
     "id": 54500,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 3300,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:39:16.699Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-advantage-dri-fit-6-15-cm-erkek-tenis-sortu-burgundy-crush | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:15:49.602Z"
   },
   "54514": {
     "id": 54514,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 3200,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:39:37.504Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-dri-fit-advantage-6-15cm-erkek-tenis-sortu-oil-green | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:15:57.671Z"
   },
   "54528": {
     "id": 54528,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 1
-    },
-    "regular_price": 3200,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:39:37.800Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-dri-fit-advantage-6-15cm-erkek-tenis-sortu-beyaz | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:15:59.916Z"
   },
   "54580": {
     "id": 54580,
@@ -15752,83 +14903,39 @@
   },
   "54601": {
     "id": 54601,
-    "success": true,
-    "stocks": {
-      "S": 1,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 1500,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:39:38.514Z"
+    "success": false,
+    "error": "Primary: Korayspor Error: net::ERR_TIMED_OUT at https://www.korayspor.com/nike-giyim-tisort-m-nkct-df-tee-court-hj3470-345/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:15:59.945Z"
   },
   "54648": {
     "id": 54648,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "XXL": 1
-    },
-    "regular_price": 3600,
-    "offer_price": 2520,
-    "lastUpdated": "2026-12-30T13:39:51.234Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.yuxel.com.tr/nikecourt-slam-dri-fit-tenis-t-shirt-fz6857-344 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:16:10.043Z"
   },
   "54825": {
     "id": 54825,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 0
-    },
-    "regular_price": 2900,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:39:49.966Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-heritage-logo-kadin-tenis-esofmani-turuncu | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:16:10.055Z"
   },
   "54839": {
     "id": 54839,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 1
-    },
-    "regular_price": 2900,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:39:49.914Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-heritage-logo-kadin-tenis-esofman-alti-mavi | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:16:10.064Z"
   },
   "54850": {
     "id": 54850,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 1,
-      "M": 1,
-      "L": 1
-    },
-    "regular_price": 2900,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:40:03.123Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-heritage-logo-kadin-tenis-esofmani-beyaz | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:16:25.766Z"
   },
   "54859": {
     "id": 54859,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 1,
-      "L": 0
-    },
-    "regular_price": 4300,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:40:02.360Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-heritage-windrunner-kadin-tenis-pantolonu-yesil | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:16:25.746Z"
   },
   "54973": {
     "id": 54973,
@@ -15901,51 +15008,21 @@
   },
   "55188": {
     "id": 55188,
-    "success": true,
-    "stocks": {
-      "10": 0,
-      "XS": 0,
-      "S": 1,
-      "M": 1,
-      "L": 1,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 3299,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:40:03.068Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nikecourt-advantage-dri-fit-erkek-tenis-ustu-4039 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:16:25.782Z"
   },
   "55201": {
     "id": 55201,
-    "success": true,
-    "stocks": {
-      "100": 0,
-      "XS": 0,
-      "S": 1,
-      "M": 0,
-      "L": 1,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 3299,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:40:14.898Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nikecourt-advantage-dri-fit-erkek-tenis-ustu-3844 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:16:35.875Z"
   },
   "55213": {
     "id": 55213,
-    "success": true,
-    "stocks": {
-      "478": 0,
-      "XS": 0,
-      "S": 1,
-      "M": 0,
-      "L": 1,
-      "XL": 1,
-      "2XL": 0
-    },
-    "regular_price": 3299,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:40:16.433Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/nikecourt-advantage-dri-fit-erkek-tenis-ustu-4101 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:16:35.880Z"
   },
   "55222": {
     "id": 55222,
@@ -16059,8 +15136,8 @@
   "56268": {
     "id": 56268,
     "success": false,
-    "error": "Primary: productDetailModel not found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:40:21.832Z"
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/p-gel-resolution-x-night-energy-erkek-siyah-tenis-ayakkabisi-1041a526-960 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:16:35.906Z"
   },
   "56301": {
     "id": 56301,
@@ -16164,8 +15241,8 @@
   "56563": {
     "id": 56563,
     "success": false,
-    "error": "Primary: productDetailModel not found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:40:40.518Z"
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/p-graphic-cap-unisex-yesil-3043a118-300 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:16:45.965Z"
   },
   "56568": {
     "id": 56568,
@@ -16583,35 +15660,15 @@
   },
   "57506": {
     "id": 57506,
-    "success": true,
-    "stocks": {
-      "100": 0,
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 2199,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:40:52.849Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/en/nikecourt-erkek-dri-fit-max90-tisort-4432 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:16:56.060Z"
   },
   "57519": {
     "id": 57519,
-    "success": true,
-    "stocks": {
-      "323": 0,
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 2199,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:40:52.159Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/en/nikecourt-erkek-dri-fit-max90-tisort-4431 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:16:56.099Z"
   },
   "57556": {
     "id": 57556,
@@ -16655,83 +15712,33 @@
   },
   "57595": {
     "id": 57595,
-    "success": true,
-    "stocks": {
-      "323": 0,
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 3299,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:40:54.732Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/en/nikecourt-advantage-dri-fit-15-cm-erkek-tenis-sortu-4408 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:16:56.081Z"
   },
   "57609": {
     "id": 57609,
-    "success": true,
-    "stocks": {
-      "371": 0,
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 2799,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:41:10.109Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/en/nikecourt-victory-dri-fit-18-cm-erkek-tenis-sortu-4322 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:17:11.837Z"
   },
   "57623": {
     "id": 57623,
-    "success": true,
-    "stocks": {
-      "451": 0,
-      "XS": 0,
-      "S": 0,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 2049,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:41:08.075Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/en/nikecourt-erkek-tenis-tisortu-4364 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:17:11.798Z"
   },
   "57635": {
     "id": 57635,
-    "success": true,
-    "stocks": {
-      "100": 0,
-      "XS": 0,
-      "S": 1,
-      "M": 0,
-      "L": 0,
-      "XL": 0,
-      "2XL": 0
-    },
-    "regular_price": 2049,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:41:10.645Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/en/nikecourt-erkek-tenis-tisortu-4365 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:17:11.829Z"
   },
   "57649": {
     "id": 57649,
-    "success": true,
-    "stocks": {
-      "441": 0,
-      "XS": 0,
-      "S": 1,
-      "M": 1,
-      "L": 0,
-      "XL": 1,
-      "2XL": 0
-    },
-    "regular_price": 2049,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:41:22.392Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.tenisshop.com/en/nikecourt-erkek-tenis-tisortu-4370 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:17:21.893Z"
   },
   "57948": {
     "id": 57948,
@@ -16776,86 +15783,86 @@
   "58134": {
     "id": 58134,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:41:19.426Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://racketshop.ae/adidas-padel-racket-metalbone-2026/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:17:21.916Z"
   },
   "58143": {
     "id": 58143,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:41:38.340Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://racketshop.ae/adidas-padel-racket-cross-it-ctrl-2026/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:17:32.001Z"
   },
   "58152": {
     "id": 58152,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:41:38.362Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://racketshop.ae/adidas-padel-racket-adipower-carbon-ctrl-2025/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:17:32.031Z"
   },
   "58164": {
     "id": 58164,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:41:38.391Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://racketshop.ae/adidas-padel-racket-metalbone-team-light-2026/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:17:32.010Z"
   },
   "58172": {
     "id": 58172,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:41:54.017Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://racketshop.ae/adidas-padel-racket-metalbone-team-2026/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:17:42.115Z"
   },
   "58178": {
     "id": 58178,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:41:54.036Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://racketshop.ae/adidas-padel-racket-cross-it-team-ctrl-2026/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:17:42.160Z"
   },
   "58186": {
     "id": 58186,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:41:54.043Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://racketshop.ae/adidas-padel-racket-cross-it-team-light-2026/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:17:42.134Z"
   },
   "58196": {
     "id": 58196,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:42:08.760Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://racketshop.ae/adidas-padel-racket-match-black-green-2026/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:17:57.857Z"
   },
   "58208": {
     "id": 58208,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:42:08.849Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://racketshop.ae/adidas-padel-racket-match-black-orange-2026/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:17:57.846Z"
   },
   "58216": {
     "id": 58216,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:42:08.835Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://racketshop.ae/adidas-padel-racket-match-light-2026/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:17:57.873Z"
   },
   "58233": {
     "id": 58233,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:42:23.989Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://racketshop.ae/adidas-padel-racket-rx-series-light-2026/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:18:08.036Z"
   },
   "58251": {
     "id": 58251,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:42:24.000Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://racketshop.ae/adidas-padel-racket-rx-series-2026/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:18:08.056Z"
   },
   "58254": {
     "id": 58254,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:42:17.714Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://racketshop.ae/adidas-padel-racket-metalbone-carbon-ctrl-2026/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:18:08.080Z"
   },
   "58294": {
     "id": 58294,
     "success": false,
-    "error": "Primary: Variable 'productDetailModel' NOT found | Secondary: No Secondary URL",
-    "lastUpdated": "2026-12-30T13:42:35.300Z"
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://racketshop.ae/adidas-padel-racket-metalbone-carbon-2026/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:18:18.140Z"
   },
   "58518": {
     "id": 58518,
@@ -17205,11 +16212,9 @@
   },
   "63943": {
     "id": 63943,
-    "success": true,
-    "stocks": {},
-    "regular_price": null,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:42:43.221Z"
+    "success": false,
+    "error": "Primary: Adidas Error: net::ERR_TIMED_OUT at https://www.adidas.com.tr/tr/crazyquick-boost-padel-ayakkabisi/JP7228.html | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:18:18.164Z"
   },
   "64129": {
     "id": 64129,
@@ -17555,11 +16560,9 @@
   },
   "65834": {
     "id": 65834,
-    "success": true,
-    "stocks": {},
-    "regular_price": 899,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:43:10.597Z"
+    "success": false,
+    "error": "Primary: Intersport Error: net::ERR_TIMED_OUT at https://www.intersport.com.tr/urun/nike-dri-fit-home-away-unisex-siyah-beyaz-cift-tarafli-bileklik/nnnb0-022/?_gl=1*101ioq3*_up*MQ..*_gs*NA..&gclid=EAIaIQobChMI1LL6v-y-lAMVeqWDBx2mmAf2EAQYAiABEgIiLvD_BwE&gbraid=0AAAAAqEUWH1X8W5K5K7RKPSTDX0lGsN4Y | Secondary: Sportive Error: net::ERR_TIMED_OUT at https://www.sportive.com.tr/nike-dri-fit-home-away-unisex-siyah-kafa-ve-bileklik-bandi-n-nn-b0-022-os/",
+    "lastUpdated": "2026-12-30T23:18:42.283Z"
   },
   "66103": {
     "id": 66103,
@@ -17591,51 +16594,27 @@
   },
   "66186": {
     "id": 66186,
-    "success": true,
-    "stocks": {
-      "m": 1
-    },
-    "regular_price": 2699,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:43:28.048Z"
+    "success": false,
+    "error": "Primary: Raketci Error: net::ERR_TIMED_OUT at https://www.raketci.com/urun/nike-court-heritage-kisa-kollu-crop-polo-yaka-kadin-tenis-ustu/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:19:01.963Z"
   },
   "66195": {
     "id": 66195,
-    "success": true,
-    "stocks": {
-      "m": 1,
-      "s": 1,
-      "xs": 1
-    },
-    "regular_price": 3300,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:43:28.887Z"
+    "success": false,
+    "error": "Primary: Raketci Error: net::ERR_TIMED_OUT at https://www.raketci.com/urun/nike-court-advantage-dri-fit-kisa-kollu-kadin-tenis-tisortu-5/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:19:01.984Z"
   },
   "66208": {
     "id": 66208,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 0,
-      "M": 1,
-      "L": 1
-    },
-    "regular_price": 3600,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:43:58.401Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-advantage-dri-fit-kadin-tenis-ustu-white | Secondary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nikecourt-advantage-dri-fit-kadin-tenis-ustu",
+    "lastUpdated": "2026-12-30T23:19:20.179Z"
   },
   "66213": {
     "id": 66213,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 1,
-      "L": 1
-    },
-    "regular_price": 3600,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:43:58.674Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nikecourt-advantage-dri-fit-kisa-kollu-kadin-tenis-ustu-white | Secondary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nikecourt-advantage-dri-fit-tenis-t-shirt-3138",
+    "lastUpdated": "2026-12-30T23:19:20.202Z"
   },
   "66232": {
     "id": 66232,
@@ -18000,17 +16979,9 @@
   },
   "66668": {
     "id": 66668,
-    "success": true,
-    "stocks": {
-      "S": 0,
-      "M": 1,
-      "L": 1,
-      "XL": 0,
-      "2XL": 1
-    },
-    "regular_price": 1550,
-    "offer_price": 1162,
-    "lastUpdated": "2026-12-30T13:43:42.145Z"
+    "success": false,
+    "error": "Primary: Korayspor Error: net::ERR_TIMED_OUT at https://www.korayspor.com/nike-giyim-tisort-court-hf6217-100/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:19:12.122Z"
   },
   "66807": {
     "id": 66807,
@@ -18123,220 +17094,111 @@
   },
   "67151": {
     "id": 67151,
-    "success": true,
-    "stocks": {
-      "S": 1,
-      "M": 1,
-      "L": 1,
-      "XL": 0
-    },
-    "regular_price": 3900,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:44:16.373Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/rafa-challenger-nike-dri-fit-kisa-kollu-erkek-tenis-ustu-mor | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:19:30.297Z"
   },
   "67168": {
     "id": 67168,
-    "success": true,
-    "stocks": {
-      "S": 1
-    },
-    "regular_price": 1800,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:44:18.069Z"
+    "success": false,
+    "error": "Primary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/men-nike-tshirt | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:19:30.318Z"
   },
   "67185": {
     "id": 67185,
-    "success": true,
-    "stocks": {
-      "S": 1,
-      "M": 0,
-      "L": 0,
-      "XL": 0
-    },
-    "regular_price": 2999,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:44:16.387Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nike-court-dri-fit-advantage-3063 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:19:30.308Z"
   },
   "67197": {
     "id": 67197,
-    "success": true,
-    "stocks": {
-      "S": 1,
-      "M": 1,
-      "L": 1
-    },
-    "regular_price": 4300,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:44:36.526Z"
+    "success": false,
+    "error": "Primary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/nikecourt-slam-dri-fit-adv-erkek-tenis-tisortu-l | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:19:40.382Z"
   },
   "67292": {
     "id": 67292,
-    "success": true,
-    "stocks": {},
-    "regular_price": null,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:44:35.885Z"
+    "success": false,
+    "error": "Primary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/nikecourt-advantage-dri-fit-18-cm-erkek-tenis-sortu-3 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:19:40.385Z"
   },
   "67300": {
     "id": 67300,
-    "success": true,
-    "stocks": {},
-    "regular_price": 5000,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:44:37.756Z"
+    "success": false,
+    "error": "Primary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/nikecourt-advantage-dri-fit-15-cm-erkek-tenis-sortu-10 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:19:40.428Z"
   },
   "67309": {
     "id": 67309,
-    "success": true,
-    "stocks": {
-      "xl": 1,
-      "S": 1,
-      "M": 1,
-      "L": 1,
-      "XL": 0
-    },
-    "regular_price": 3000,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:45:07.747Z"
+    "success": false,
+    "error": "Primary: Raketci Error: net::ERR_TIMED_OUT at https://www.raketci.com/urun/nike-court-dri-fit-victory-7-inc-erkek-tenis-sortu-2/ | Secondary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nike-court-victory-7in-shorts",
+    "lastUpdated": "2026-12-30T23:20:04.228Z"
   },
   "67328": {
     "id": 67328,
-    "success": true,
-    "stocks": {
-      "xl": 1
-    },
-    "regular_price": 3200,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:44:52.539Z"
+    "success": false,
+    "error": "Primary: Raketci Error: net::ERR_TIMED_OUT at https://www.raketci.com/urun/nike-court-slam-dri-fit-erkek-tenis-sortu-6/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:19:56.187Z"
   },
   "67340": {
     "id": 67340,
-    "success": true,
-    "stocks": {
-      "m": 1
-    },
-    "regular_price": 4300,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:44:51.961Z"
+    "success": false,
+    "error": "Primary: Raketci Error: net::ERR_TIMED_OUT at https://www.raketci.com/urun/nike-court-slam-dri-fit-erkek-tenis-tisortu-8/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:19:56.174Z"
   },
   "67352": {
     "id": 67352,
-    "success": true,
-    "stocks": {
-      "m": 1,
-      "s": 1
-    },
-    "regular_price": 3400,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:45:21.568Z"
+    "success": false,
+    "error": "Primary: Raketci Error: net::ERR_TIMED_OUT at https://www.raketci.com/urun/nike-court-slam-dri-fit-adv-erkek-tenis-ustu-2/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:20:14.287Z"
   },
   "67363": {
     "id": 67363,
-    "success": true,
-    "stocks": {
-      "xs": 1
-    },
-    "regular_price": 2900,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:45:20.596Z"
+    "success": false,
+    "error": "Primary: Raketci Error: net::ERR_TIMED_OUT at https://www.raketci.com/urun/nike-court-dri-fit-slam-erkek-tenis-tisortu/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:20:14.305Z"
   },
   "67506": {
     "id": 67506,
-    "success": true,
-    "stocks": {
-      "S": 1,
-      "M": 1,
-      "L": 1,
-      "XL": 1,
-      "2XL": 1
-    },
-    "regular_price": 2399,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:45:34.704Z"
+    "success": false,
+    "error": "Primary: Korayspor Error: net::ERR_TIMED_OUT at https://www.korayspor.com/adidas-tenis-giyim-club-pique-polo-jf8425/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:20:24.355Z"
   },
   "67516": {
     "id": 67516,
-    "success": true,
-    "stocks": {
-      "S": 1,
-      "M": 1,
-      "L": 1,
-      "XL": 1,
-      "2XL": 1
-    },
-    "regular_price": 1939,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:45:48.034Z"
+    "success": false,
+    "error": "Primary: Korayspor Error: net::ERR_TIMED_OUT at https://www.korayspor.com/adidas-tenis-giyim-club-pique-polo-is8104/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:20:34.430Z"
   },
   "67531": {
     "id": 67531,
-    "success": true,
-    "stocks": {
-      "S": 1,
-      "M": 1,
-      "L": 1,
-      "XL": 1,
-      "2XL": 1
-    },
-    "regular_price": 3049,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:45:48.325Z"
+    "success": false,
+    "error": "Primary: Korayspor Error: net::ERR_TIMED_OUT at https://www.korayspor.com/adidas-giyim-polo-tisort-club-pique-polo-jf8424/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:20:34.447Z"
   },
   "67542": {
     "id": 67542,
-    "success": true,
-    "stocks": {
-      "S": 1,
-      "M": 1,
-      "L": 1,
-      "XL": 1,
-      "2XL": 1
-    },
-    "regular_price": 2399,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:45:47.700Z"
+    "success": false,
+    "error": "Primary: Korayspor Error: net::ERR_TIMED_OUT at https://www.korayspor.com/adidas-giyim-polo-tisort-club-pique-polo-jd8644/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:20:34.482Z"
   },
   "67554": {
     "id": 67554,
-    "success": true,
-    "stocks": {
-      "S": 1,
-      "M": 1,
-      "L": 1,
-      "XL": 1,
-      "2XL": 1
-    },
-    "regular_price": 3449,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:46:01.736Z"
+    "success": false,
+    "error": "Primary: Korayspor Error: net::ERR_TIMED_OUT at https://www.korayspor.com/adidas-tenis-giyim-freelift-polo-jw9849/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:20:50.184Z"
   },
   "67567": {
     "id": 67567,
-    "success": true,
-    "stocks": {
-      "S": 1,
-      "M": 1,
-      "L": 1,
-      "XL": 1,
-      "2XL": 1
-    },
-    "regular_price": 2199,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:46:01.961Z"
+    "success": false,
+    "error": "Primary: Korayspor Error: net::ERR_TIMED_OUT at https://www.korayspor.com/adidas-tenis-giyim-club-polo-jy2898/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:20:50.192Z"
   },
   "67586": {
     "id": 67586,
-    "success": true,
-    "stocks": {
-      "S": 1,
-      "M": 1,
-      "L": 1,
-      "XL": 1,
-      "2XL": 1
-    },
-    "regular_price": 2449,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:46:01.343Z"
+    "success": false,
+    "error": "Primary: Korayspor Error: net::ERR_TIMED_OUT at https://www.korayspor.com/adidas-giyim-polo-tisort-club-polo-kb9713/ | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:20:50.216Z"
   },
   "67613": {
     "id": 67613,
@@ -18430,45 +17292,33 @@
   },
   "67936": {
     "id": 67936,
-    "success": true,
-    "stocks": {},
-    "regular_price": 1000,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:46:20.401Z"
+    "success": false,
+    "error": "Primary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/nike-everyday-plus-cushion-crew-antrenman-corabi-3-lu | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:21:00.298Z"
   },
   "67947": {
     "id": 67947,
-    "success": true,
-    "stocks": {
-      "42-46": 1
-    },
-    "regular_price": 1000,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:46:20.101Z"
+    "success": false,
+    "error": "Primary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/nike-everyday-cotton-cushioned-crew-unisex-6-li-corap | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:21:00.342Z"
   },
   "67957": {
     "id": 67957,
-    "success": true,
-    "stocks": {},
-    "regular_price": 1000,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:46:22.387Z"
+    "success": false,
+    "error": "Primary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/nike-everyday-max-3lu-beyaz-antrenman-corabi-sx5547-100-1 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:21:00.320Z"
   },
   "67964": {
     "id": 67964,
-    "success": true,
-    "stocks": {},
-    "regular_price": 750,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:46:40.468Z"
+    "success": false,
+    "error": "Primary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/nike-everyday-plus-cush-crew-siyah-stil-corap-3-cift | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:21:10.405Z"
   },
   "67970": {
     "id": 67970,
-    "success": true,
-    "stocks": {},
-    "regular_price": 950,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:46:41.909Z"
+    "success": false,
+    "error": "Primary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/everyday-plus-cush-crew-corap | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:21:10.422Z"
   },
   "68028": {
     "id": 68028,
@@ -19562,51 +18412,27 @@
   },
   "73639": {
     "id": 73639,
-    "success": true,
-    "stocks": {
-      "S": 1
-    },
-    "regular_price": 12150,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:47:10.119Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/sporty-rich-crown-tenis-koyu-yesil-crop-sweatshirt | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:21:30.484Z"
   },
   "73703": {
     "id": 73703,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 1,
-      "L": 1
-    },
-    "regular_price": 4490,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:47:27.891Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nike-victory-kadin-dri-fit-tenis-elbisesi-fq1780-417 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:21:46.180Z"
   },
   "73721": {
     "id": 73721,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 0
-    },
-    "regular_price": 4100,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:47:28.134Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nike-victory-dri-fit-kadin-elbisesi-fq1780-666 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:21:46.164Z"
   },
   "73737": {
     "id": 73737,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 0,
-      "M": 0,
-      "L": 1
-    },
-    "regular_price": 5499,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:47:28.256Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nikecourt-advantage-dri-fit-kadin-tenis-elbisesi-io0475-100-tenisburada | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:21:46.193Z"
   },
   "73764": {
     "id": 73764,
@@ -19714,43 +18540,21 @@
   },
   "73957": {
     "id": 73957,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 1,
-      "L": 0
-    },
-    "regular_price": 2899,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:47:45.995Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/tenisburadacom/nike-victory-dri-fit-kadin-tenis-tisortu-ib3776-417https//tenisburadacom/nike-victory-dri-fit-kadin-tenis-tisortu-ib3776-417 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:21:56.282Z"
   },
   "73966": {
     "id": 73966,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "L": 1
-    },
-    "regular_price": 3599,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:47:46.123Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/tenisburadacom/nike-victory-dri-fit-kadin-tenis-etegi-hv9951-417https//tenisburadacom/nike-victory-dri-fit-kadin-tenis-etegi-hv9951-417 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:21:56.323Z"
   },
   "73980": {
     "id": 73980,
-    "success": true,
-    "stocks": {
-      "38": 1,
-      "39": 1,
-      "40": 1,
-      "37.5": 1,
-      "38.5": 1,
-      "40.5": 1,
-      "36.5": 0
-    },
-    "regular_price": 9990,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:48:02.161Z"
+    "success": false,
+    "error": "Primary: OpsarSport Error: net::ERR_TIMED_OUT at https://www.opsarsport.com/urun/nike-vapor-12-toprak-kort-clay-kadin-tenis-ayakkabisi-3-36-5 | Secondary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nike-vapor-12-prm-kadin-toprak-kort-tenis-ayakkabisi-ih1705-601",
+    "lastUpdated": "2026-12-30T23:21:56.532Z"
   },
   "74054": {
     "id": 74054,
@@ -19903,16 +18707,9 @@
   },
   "74317": {
     "id": 74317,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 1,
-      "L": 0
-    },
-    "regular_price": 4199,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:48:19.891Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nikecourt-court-collection-dri-fit-kadin-atleti-iu1829-102 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:22:04.365Z"
   },
   "74332": {
     "id": 74332,
@@ -19929,42 +18726,21 @@
   },
   "74348": {
     "id": 74348,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 1,
-      "M": 1,
-      "L": 0
-    },
-    "regular_price": 4199,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:48:20.003Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nikecourt-court-collection-dri-fit-kadin-atleti-iu1829-417 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:22:06.640Z"
   },
   "74382": {
     "id": 74382,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 1,
-      "M": 1,
-      "L": 0
-    },
-    "regular_price": 3599,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:48:20.068Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nikecourt-advantage-dri-fit-kadin-tenis-atleti-im9409-417 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:22:06.620Z"
   },
   "74393": {
     "id": 74393,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 0,
-      "M": 1,
-      "L": 1
-    },
-    "regular_price": 6899,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:48:37.819Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nike-court-slam-dri-fit-kadin-tenis-elbisesi | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:22:22.326Z"
   },
   "74408": {
     "id": 74408,
@@ -19981,63 +18757,33 @@
   },
   "74427": {
     "id": 74427,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 1
-    },
-    "regular_price": 3999,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:48:37.983Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nike-victory-dri-fit-kadin-tenis-elbisesi-fq1780-017 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:22:22.359Z"
   },
   "74437": {
     "id": 74437,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 1
-    },
-    "regular_price": 5799,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:48:37.870Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nikecourt-slam-dri-fit-kadin-tenis-elbisesi | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:22:22.353Z"
   },
   "74452": {
     "id": 74452,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 1
-    },
-    "regular_price": 5798,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:48:55.715Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nikecourt-slam-dri-fit-kadin-tenis-elbisesi-fz6463-379 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:22:32.456Z"
   },
   "74478": {
     "id": 74478,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 0
-    },
-    "regular_price": 4490,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:48:55.764Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nike-victory-dri-fit-kadin-tenis-elbisesi-fq1780-010 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:22:32.475Z"
   },
   "74488": {
     "id": 74488,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 1
-    },
-    "regular_price": 4399,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:48:55.813Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nike-victory-womens-dri-fit-tennis-dress | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:22:32.495Z"
   },
   "74502": {
     "id": 74502,
@@ -20056,40 +18802,21 @@
   },
   "74521": {
     "id": 74521,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 0,
-      "M": 0
-    },
-    "regular_price": 3599,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:49:13.548Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/tenisburadacom/nike-victory-dri-fit-kadin-tenis-etegi-hv9951-654https//tenisburadacom/nike-victory-dri-fit-kadin-tenis-etegi-hv9951-654 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:22:42.581Z"
   },
   "74528": {
     "id": 74528,
-    "success": true,
-    "stocks": {
-      "XS": 0,
-      "S": 1,
-      "M": 1,
-      "L": 0
-    },
-    "regular_price": 5399,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:49:13.585Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nikecourt-advantage-dri-fit-kadin-tenis-etegi-im9404-417 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:22:42.590Z"
   },
   "74542": {
     "id": 74542,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 1
-    },
-    "regular_price": 5199,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:49:13.692Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/tenisburadacom/nike-court-slam-high-rise-kadin-pembe-tenis-etegi-ii3472-503https//tenisburadacom/nike-court-slam-high-rise-kadin-pembe-tenis-etegi-ii3472-503 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:22:42.614Z"
   },
   "74551": {
     "id": 74551,
@@ -20147,28 +18874,15 @@
   },
   "74636": {
     "id": 74636,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 1,
-      "L": 1
-    },
-    "regular_price": 3599,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:49:31.345Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nike-victory-dri-fit-kadin-tenis-etegi-hv9951-010 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:22:58.317Z"
   },
   "74647": {
     "id": 74647,
-    "success": true,
-    "stocks": {
-      "XS": 1,
-      "S": 1,
-      "M": 1
-    },
-    "regular_price": 2499,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:49:31.411Z"
+    "success": false,
+    "error": "Primary: TenisBurada Error: net::ERR_TIMED_OUT at https://www.tenisburada.com/nike-victory-dri-fit-firfirli-kadin-tenis-etegi-fd6528-223 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:22:58.320Z"
   },
   "74659": {
     "id": 74659,
@@ -20811,125 +19525,51 @@
   },
   "76333": {
     "id": 76333,
-    "success": true,
-    "stocks": {
-      "LACİVERT": 1,
-      "2XL": 1,
-      "L": 1,
-      "M": 1,
-      "S": 1,
-      "XL": 1,
-      "XS": 1
-    },
-    "regular_price": 2879,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:49:18.883Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/game-ss-top-866 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:22:58.338Z"
   },
   "76358": {
     "id": 76358,
-    "success": true,
-    "stocks": {
-      "LACİVERT": 1,
-      "L": 1,
-      "M": 1,
-      "S": 1,
-      "XS": 1
-    },
-    "regular_price": 3599,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:49:37.886Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/court-core-graphic-half-zip-sweatshirt-862 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:23:08.433Z"
   },
   "76375": {
     "id": 76375,
-    "success": true,
-    "stocks": {
-      "MAVİ": 0,
-      "2XL": 1,
-      "L": 1,
-      "M": 1,
-      "S": 1,
-      "XL": 0
-    },
-    "regular_price": 4299,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:49:36.546Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/match-ls-top-1004 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:23:08.446Z"
   },
   "76394": {
     "id": 76394,
-    "success": true,
-    "stocks": {
-      "YEŞİL": 1,
-      "2XL": 1,
-      "3XL": 1,
-      "L": 1,
-      "M": 1,
-      "S": 1,
-      "XL": 1,
-      "XS": 1
-    },
-    "regular_price": 2749,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:49:38.331Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/court-polo-1687 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:23:08.475Z"
   },
   "76417": {
     "id": 76417,
-    "success": true,
-    "stocks": {
-      "YEŞİL": 1,
-      "L": 1,
-      "M": 1,
-      "S": 1,
-      "XL": 1,
-      "XS": 1
-    },
-    "regular_price": 4299,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:49:43.383Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/match-jacket007 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:23:18.585Z"
   },
   "76435": {
     "id": 76435,
-    "success": true,
-    "stocks": {
-      "LACİVERT": 1,
-      "L": 1,
-      "M": 1,
-      "S": 1,
-      "XL": 1,
-      "XS": 1
-    },
-    "regular_price": 4299,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:49:44.044Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/match-jacket-1507 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:23:18.563Z"
   },
   "76473": {
     "id": 76473,
-    "success": true,
-    "stocks": {
-      "MOR": 1,
-      "L": 1,
-      "M": 1,
-      "S": 1,
-      "XL": 1,
-      "XS": 1
-    },
-    "regular_price": 5299,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:49:45.092Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/match-jacket-1819 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:23:18.601Z"
   },
   "76491": {
     "id": 76491,
-    "success": true,
-    "stocks": {
-      "LACİVERT": 0,
-      "2XL": 1,
-      "L": 0,
-      "M": 1,
-      "S": 0,
-      "XL": 0
-    },
-    "regular_price": 3599,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:49:51.390Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/court-core-graphic-half-zip-sweatshirt-1497 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:23:34.290Z"
   },
   "76509": {
     "id": 76509,
@@ -20955,35 +19595,15 @@
   },
   "76534": {
     "id": 76534,
-    "success": true,
-    "stocks": {
-      "MAVİ": 1,
-      "2XL": 1,
-      "L": 0,
-      "M": 1,
-      "S": 1,
-      "XL": 0,
-      "XS": 1
-    },
-    "regular_price": 4299,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:49:51.741Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/match-jacket-981 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:23:34.308Z"
   },
   "76577": {
     "id": 76577,
-    "success": true,
-    "stocks": {
-      "SOFT OAT HEATHER": 0,
-      "2XL": 1,
-      "L": 1,
-      "M": 1,
-      "S": 0,
-      "XL": 1,
-      "XS": 0
-    },
-    "regular_price": 3999,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:49:51.443Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/court-core-graphic-half-zip-sweatshirt-1950 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:23:34.332Z"
   },
   "76595": {
     "id": 76595,
@@ -21008,116 +19628,45 @@
   },
   "76632": {
     "id": 76632,
-    "success": true,
-    "stocks": {
-      "LACİVERT": 1,
-      "2XL": 1,
-      "L": 1,
-      "M": 1,
-      "S": 1,
-      "XL": 1,
-      "XS": 1
-    },
-    "regular_price": 5299,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:49:56.870Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/match-jacket-1811 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:23:44.415Z"
   },
   "76652": {
     "id": 76652,
-    "success": true,
-    "stocks": {
-      "GRİ": 1,
-      "2XL": 1,
-      "L": 1,
-      "M": 1,
-      "S": 1,
-      "XL": 1,
-      "XS": 1
-    },
-    "regular_price": 5299,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:49:58.567Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/match-jacket-1810 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:23:44.425Z"
   },
   "76673": {
     "id": 76673,
-    "success": true,
-    "stocks": {
-      "TURKUAZ": 1,
-      "2XL": 1,
-      "L": 1,
-      "M": 1,
-      "S": 1,
-      "XL": 1,
-      "XS": 1
-    },
-    "regular_price": 4449,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:49:57.175Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/match-jacquard-polo-ss-top-1813 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:23:44.451Z"
   },
   "76691": {
     "id": 76691,
-    "success": true,
-    "stocks": {
-      "MOR": 1,
-      "2XL": 1,
-      "L": 1,
-      "M": 1,
-      "S": 1,
-      "XL": 1,
-      "XS": 1
-    },
-    "regular_price": 4449,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:50:07.143Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/match-jacquard-polo-ss-top-1814 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:23:54.557Z"
   },
   "76842": {
     "id": 76842,
-    "success": true,
-    "stocks": {
-      "YEŞİL": 1,
-      "2XL": 1,
-      "3XL": 1,
-      "L": 1,
-      "M": 0,
-      "S": 1,
-      "XL": 1,
-      "XS": 1
-    },
-    "regular_price": 2199,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:50:03.846Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/court-ss-top-1948 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:23:54.530Z"
   },
   "76906": {
     "id": 76906,
-    "success": true,
-    "stocks": {
-      "SOFT OAT": 1,
-      "2XL": 1,
-      "L": 1,
-      "M": 1,
-      "S": 1,
-      "XL": 1,
-      "XS": 1
-    },
-    "regular_price": 2199,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:50:06.094Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/game-seasonal-graphic-tee-2057 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:23:54.571Z"
   },
   "76924": {
     "id": 76924,
-    "success": true,
-    "stocks": {
-      "MOR": 1,
-      "2XL": 1,
-      "L": 1,
-      "M": 1,
-      "S": 1,
-      "XL": 1,
-      "XS": 1
-    },
-    "regular_price": 3999,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:50:12.739Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/match-jacquard-ss-top-1812 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:24:10.257Z"
   },
   "76980": {
     "id": 76980,
@@ -21379,51 +19928,21 @@
   },
   "77491": {
     "id": 77491,
-    "success": true,
-    "stocks": {
-      "MAVİ": 1,
-      "2XL": 1,
-      "L": 0,
-      "M": 0,
-      "S": 1,
-      "XL": 1,
-      "XS": 1
-    },
-    "regular_price": 3599,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:50:13.026Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/match-laser-cut-7in-short-984 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:24:10.290Z"
   },
   "77509": {
     "id": 77509,
-    "success": true,
-    "stocks": {
-      "BEYAZ": 1,
-      "2XL": 1,
-      "L": 1,
-      "M": 1,
-      "S": 1,
-      "XL": 1,
-      "3XL": 1,
-      "XS": 1
-    },
-    "regular_price": 2599,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:50:13.153Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/court-9in-short-835 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:24:10.299Z"
   },
   "77531": {
     "id": 77531,
-    "success": true,
-    "stocks": {
-      "YEŞİL": 1,
-      "2XL": 1,
-      "L": 1,
-      "M": 0,
-      "S": 1,
-      "XL": 1
-    },
-    "regular_price": 2159,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:50:20.653Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/court-7in-short-1052 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:24:20.365Z"
   },
   "77582": {
     "id": 77582,
@@ -21672,68 +20191,27 @@
   },
   "78076": {
     "id": 78076,
-    "success": true,
-    "stocks": {
-      "MOR": 1,
-      "2XL": 1,
-      "L": 1,
-      "M": 1,
-      "S": 1,
-      "XL": 1,
-      "XS": 1
-    },
-    "regular_price": 3449,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:50:18.552Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/game-7in-short-1954 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:24:20.387Z"
   },
   "78094": {
     "id": 78094,
-    "success": true,
-    "stocks": {
-      "YEŞİL": 1,
-      "2XL": 1,
-      "L": 1,
-      "M": 0,
-      "S": 1,
-      "XL": 1,
-      "XS": 1
-    },
-    "regular_price": 3449,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:50:19.150Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/game-7in-short-2274 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:24:20.415Z"
   },
   "78118": {
     "id": 78118,
-    "success": true,
-    "stocks": {
-      "YEŞİL": 1,
-      "2XL": 1,
-      "3XL": 1,
-      "L": 1,
-      "M": 0,
-      "S": 1,
-      "XL": 1,
-      "XS": 1
-    },
-    "regular_price": 2599,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:50:27.142Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/court-7in-short-2503 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:24:30.497Z"
   },
   "78145": {
     "id": 78145,
-    "success": true,
-    "stocks": {
-      "MIDNIGHT": 1,
-      "2XL": 1,
-      "L": 1,
-      "M": 1,
-      "S": 1,
-      "XL": 1,
-      "XS": 1
-    },
-    "regular_price": 2199,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:50:25.889Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/game-seasonal-graphic-tee-2566 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:24:30.533Z"
   },
   "78166": {
     "id": 78166,
@@ -21901,63 +20379,33 @@
   },
   "78480": {
     "id": 78480,
-    "success": true,
-    "stocks": {
-      "PEMBE": 0,
-      "M": 1,
-      "S": 1,
-      "XS": 0
-    },
-    "regular_price": 1599,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:50:27.792Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/performance-visor-2375 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:24:30.510Z"
   },
   "78495": {
     "id": 78495,
-    "success": true,
-    "stocks": {
-      "YEŞİL": 1,
-      "M": 1,
-      "S": 1,
-      "XS": 1
-    },
-    "regular_price": 1849,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:50:43.200Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/court-core-graphic-visor-2278 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:24:46.228Z"
   },
   "78537": {
     "id": 78537,
-    "success": true,
-    "stocks": {
-      "KIRMIZI": 0,
-      "L": 0
-    },
-    "regular_price": 1849,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:50:41.417Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/performance-cap-1696 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:24:46.248Z"
   },
   "78553": {
     "id": 78553,
-    "success": true,
-    "stocks": {
-      "MOR": 1,
-      "L": 1,
-      "M": 1
-    },
-    "regular_price": 1849,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:50:42.004Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/performance-cap-1695 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:24:46.267Z"
   },
   "78571": {
     "id": 78571,
-    "success": true,
-    "stocks": {
-      "PEMBE": 1,
-      "Standart": 1
-    },
-    "regular_price": 599,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:50:47.919Z"
+    "success": false,
+    "error": "Primary: Asics Error: net::ERR_TIMED_OUT at https://www.asics.com.tr/wrist-band-pair-1698 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:24:56.362Z"
   },
   "78598": {
     "id": 78598,
@@ -22210,53 +20658,33 @@
   },
   "79496": {
     "id": 79496,
-    "success": true,
-    "stocks": {
-      "Standart": 1
-    },
-    "regular_price": 1649,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:50:55.370Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-club-futura-swoosh-tenis-sapkasi1 | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:24:56.369Z"
   },
   "79508": {
     "id": 79508,
-    "success": true,
-    "stocks": {
-      "Standart": 1
-    },
-    "regular_price": 1649,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:50:55.453Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-club-futura-swoosh-tenis-sapkasi | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:24:56.390Z"
   },
   "79522": {
     "id": 79522,
-    "success": true,
-    "stocks": {
-      "Standart": 1
-    },
-    "regular_price": 1850,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:51:07.235Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-dri-fit-adv-club-yumusak-tenis-sapkasi1?utm_source=chatgpt.com | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:25:06.487Z"
   },
   "79576": {
     "id": 79576,
-    "success": true,
-    "stocks": {
-      "Standart": 1
-    },
-    "regular_price": 1850,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:51:06.778Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-dri-fit-adv-club-yumusak-tenis-sapkasi?utm_source=chatgpt.com | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:25:06.497Z"
   },
   "79597": {
     "id": 79597,
-    "success": true,
-    "stocks": {
-      "Standart": 1
-    },
-    "regular_price": 1450,
-    "offer_price": null,
-    "lastUpdated": "2026-12-30T13:51:07.468Z"
+    "success": false,
+    "error": "Primary: Navigation Error: net::ERR_TIMED_OUT at https://www.meritspor.com.tr/nike-dri-fit-club-yumusak-metal-swoosh-cocuk-sapkasi | Secondary: No Secondary URL",
+    "lastUpdated": "2026-12-30T23:25:06.506Z"
   },
   "79706": {
     "id": 79706,
